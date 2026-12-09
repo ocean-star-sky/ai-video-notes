@@ -102,8 +102,14 @@ python3 -m http.server 8765
 - `rating`（必見 / 標準 / 短尺・軽め）は AI による視聴優先度の目安です。
 - 字幕の全文は著作物のため、リポジトリにもサイトにも含めません。
 
+## 定期実行
+
+2026-12-09 から、Claude の定期タスク（週1回）が上記「新着動画を取り込む」の手順を通しで実行し、`main` に push します。
+要約できなかった動画（字幕なしで概要欄も乏しいもの、処理が止まったもの）は要約なしで掲載され、次回以降に手動で補えます。
+Mac がスリープ中・外付けドライブ未接続のときは実行されないか途中で止まるので、その場合は手順を手動で回してください。
+
 ## 旧ボットについて
 
-以前は `youtube_summarizer_bot.py`（launchd で1時間ごと）が `index.html` と各ノート HTML を生成・push していました。
-このボットは `index.html` を丸ごと上書きするため、再開する場合はポータル生成（`rebuild_portal_dashboard`）を止め、
-上記の手順（メタデータ取得 → 要約 → `build_site.py`）に置き換えてください。
+以前は `youtube_summarizer_bot.py`（launchd ジョブ `com.user.youtube.intelligence`、1時間ごと）が `index.html` と各ノート HTML を生成・push していました。
+2026-12-09 にこのジョブを停止しました（`launchctl bootout` 済み。plist は削除せず `~/Library/LaunchAgents/disabled/` に退避）。
+このボットは `index.html` を丸ごと上書きするため、再び読み込まないでください。追跡チャンネルと選定ルールは `tools/channels.json` に引き継いでいます。

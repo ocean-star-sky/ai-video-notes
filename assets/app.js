@@ -213,13 +213,16 @@
       </div></article>`;
   }
   function renderGrid(append) {
-    const grid = $('#grid');
+    const grid = $('#grid'); grid.removeAttribute('aria-busy');
     const from = append ? grid.children.length : 0;
     const html = current.slice(from, shown).map(cardHTML).join('');
     if (append) grid.insertAdjacentHTML('beforeend', html); else grid.innerHTML = html;
     grid.classList.toggle('list', prefs.view === 'list');
     $('#more').hidden = shown >= current.length;
-    $('#empty').hidden = current.length > 0;
+    // 要約本文がまだ届いていない間は、検索結果が増える可能性があるので「0件」と断定しない
+    const pending = !!state.q && !detailsReady && !detailsFailed;
+    $('#empty').hidden = current.length > 0 || pending;
+    $('#searching').hidden = !(pending && !current.length);
     if (!append) { cursor = -1; }
   }
   function renderChips() {
@@ -254,7 +257,7 @@
     renderFacets(counts); renderChips(); renderDigest(); renderGrid(false);
     if (!opts.skipPicks) renderPicks();
     const total = videos.length;
-    $('#resultCount').innerHTML = current.length === total ? `<b>${total}</b> 本` : `<b>${current.length}</b> 本 <span>/ 全${total}本</span>`;
+    $('#resultCount').innerHTML = (current.length === total ? `<b>${total}</b> 本` : `<b>${current.length}</b> 本 <span>/ 全${total}本</span>`) + (state.q && !detailsReady && !detailsFailed ? ' <span>・要約本文も検索中…</span>' : '');
     $('#filtersApply').textContent = `${current.length} 本を表示`;
     const sortSel = $('#sort'); sortSel.value = state.sort; sortSel.querySelector('[value="rel"]').disabled = !terms.pos.length;
     writeURL();
@@ -328,6 +331,7 @@
         ${v.summary ? '<button class="btn" type="button" id="dSpeak">読み上げ</button>' : ''}
         <button class="btn" type="button" id="dCopy">Markdown でコピー</button>
       </div>
+      ${!detailsReady && v.rating ? `<div class="nosum" id="dWait" role="status">${detailsFailed ? '要約の本文を読み込めませんでした。 <button class="btn" type="button" id="dRetry">再試行</button>' : '要約の本文を読み込み中…'}</div>` : ''}
       ${v.summary ? `<section class="d-sec"><h3>要約</h3><p>${esc(v.summary)}</p></section>` : ''}
       ${v.points && v.points.length ? `<section class="d-sec"><h3>要点</h3><ol class="d-points">${v.points.map(p => `<li>${esc(p)}</li>`).join('')}</ol></section>` : ''}
       ${v.moments && v.moments.length ? `<section class="d-sec"><h3>見どころ（押すとその位置から再生）</h3><div class="moments">${v.moments.map(m => `<button class="moment" type="button" data-play="${m[0]}"><span class="t">${fmtDur(m[0]) || '0:00'}</span><span>${esc(m[1])}</span></button>`).join('')}</div></section>` : ''}
@@ -419,7 +423,7 @@
   function exportMd() {
     const list = videos.filter(v => starred.has(v.id));
     if (!list.length) { toast('保存した動画がまだありません'); return; }
-    copyText(`# AI動画ノート 保存リスト（${new Date().toISOString().slice(0, 10)}）\n\n` + list.map(mdOf).join('\n\n---\n\n') + '\n', `${list.length} 本分を Markdown でコピーしました`);
+    whenDetails(() => copyText(`# AI動画ノート 保存リスト（${new Date().toISOString().slice(0, 10)}）\n\n` + list.map(mdOf).join('\n\n---\n\n') + '\n', `${list.length} 本分を Markdown でコピーしました`));
   }
   function backup() {
     const blob = new Blob([JSON.stringify({ app: 'ai-video-notes', version: 1, exportedAt: new Date().toISOString(), starred: [...starred], read: [...read], memos }, null, 2)], { type: 'application/json' });
@@ -512,7 +516,8 @@
       const sr = e.target.closest('[data-search]'); if (sr) { closeDetail(); for (const f of FACETS) state[f.id].clear(); state.q = '"' + sr.dataset.search + '"'; $('#q').value = state.q; state.sort = 'rel'; update(); return; }
       const tp = e.target.closest('[data-topic]'); if (tp) { closeDetail(); for (const f of FACETS) state[f.id].clear(); state.q = ''; $('#q').value = ''; state.topic.add(tp.dataset.topic); update(); return; }
       if (e.target.id === 'dSpeak') toggleSpeak();
-      if (e.target.id === 'dCopy') copyText(mdOf(byId.get(openId)) + '\n', 'Markdown でコピーしました');
+      if (e.target.id === 'dRetry') loadDetails();
+      if (e.target.id === 'dCopy') { const id = openId; whenDetails(() => copyText(mdOf(byId.get(id)) + '\n', 'Markdown でコピーしました')); }
     });
     $('#dBody').addEventListener('input', e => { if (e.target.id !== 'dMemo') return; $('#dMemoState').textContent = '入力中…'; clearTimeout(memoTimer); memoTimer = setTimeout(() => { flushMemo(); syncItem(openId); }, 600); });
     window.addEventListener('hashchange', onHash);
@@ -558,13 +563,46 @@
   }
 
   /* ---------- 起動 ---------- */
+  // 検索用の文字列。要約本文（details.json）が届く前は題名・ひとこと要約・キーワードだけで作り、届いたら作り直す
+  function indexVideo(v) {
+    v._title = norm(v.title + ' ' + v.orig); v._tldr = norm(v.tldr); v._ent = norm((v.entities || []).join(' ')); v._org = norm(v.org + ' ' + v.channel);
+    v._all = [v._title, v._tldr, v._ent, v._org, norm(v.summary), norm((v.points || []).join(' ')), norm((v.moments || []).map(m => m[1]).join(' ')), norm(v.topics.map(t => topicLabel[t]).join(' ')), norm(kindLabel[v.kind] || '')].join('\n');
+  }
+  // 要約本文・要点・見どころ・チャプターは一覧より重いので、一覧を表示したあとに別ファイルで読み込む
+  let detailsReady = false, detailsFailed = false, detailsP = null;
+  function loadDetails() {
+    detailsFailed = false; const w = $('#dWait'); if (w) w.textContent = '要約の本文を読み込み中…';
+    detailsP = fetch('data/details.json', { cache: 'no-cache' }).then(res => { if (!res.ok) throw new Error(res.status); return res.json(); }).then(d => {
+      for (const v of videos) { const x = d[v.id]; if (x) { Object.assign(v, x); indexVideo(v); } }
+      detailsReady = true;
+      if (state.q) update({ keepShown: true, skipPicks: true });
+      refreshDetail();
+    }).catch(() => { detailsFailed = true; if (state.q) update({ keepShown: true, skipPicks: true }); refreshDetail(); });
+    return detailsP;
+  }
+  function whenDetails(fn) {
+    if (detailsReady) { fn(); return; }
+    if (detailsFailed || !detailsP) loadDetails();
+    detailsP.then(() => { if (detailsReady) fn(); else toast('要約の本文を読み込めませんでした。通信状況を確認してください'); });
+  }
+  // 開いている詳細を、プレーヤーの再生とスクロール位置を保ったまま描き直す
+  function refreshDetail() {
+    if (!openId || !dlg.open) return;
+    const v = byId.get(openId); if (!v) return;
+    flushMemo();
+    const body = $('#dBody'), top = body.scrollTop, old = $('#player'), playing = old && old.querySelector('iframe') ? old : null;
+    const focusMemo = document.activeElement && document.activeElement.id === 'dMemo';
+    renderDetail(v);
+    if (playing) $('#player').replaceWith(playing);
+    body.scrollTop = top;
+    if (focusMemo) { const ta = $('#dMemo'); ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); }
+  }
   function prepare(data) {
     DB = data; videos = data.videos || [];
     DB.topics.forEach(t => topicLabel[t.id] = t.label); DB.kinds.forEach(k => kindLabel[k.id] = k.label);
     for (const v of videos) {
       v.topics = v.topics || []; v.rating = v.rating || 0;
-      v._title = norm(v.title + ' ' + v.orig); v._tldr = norm(v.tldr); v._ent = norm((v.entities || []).join(' ')); v._org = norm(v.org + ' ' + v.channel);
-      v._all = [v._title, v._tldr, v._ent, v._org, norm(v.summary), norm((v.points || []).join(' ')), norm((v.moments || []).map(m => m[1]).join(' ')), norm(v.topics.map(t => topicLabel[t]).join(' ')), norm(kindLabel[v.kind] || '')].join('\n');
+      indexVideo(v);
       byId.set(v.id, v);
     }
     const secs = videos.reduce((n, v) => n + (v.duration || 0), 0), must = videos.filter(v => v.rating === 3).length, withSum = videos.filter(v => v.rating).length, noCap = videos.filter(v => v.rating && v.basis === 'description').length;
@@ -585,6 +623,7 @@
       return;
     }
     readURL(); update(); onHash();
+    loadDetails();
   }
   init();
 })();

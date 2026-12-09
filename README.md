@@ -18,7 +18,7 @@ AI 関連の公式動画・長尺対談を、YouTube の字幕をもとに日本
 | パス | 役割 |
 |---|---|
 | `index.html`, `assets/app.css`, `assets/app.js` | 画面本体。`data/videos.json` を読み込んで描画 |
-| `data/videos.json`, `feed.xml` | 生成物（`tools/build_site.py` が出力） |
+| `data/videos.json`, `data/details.json`, `feed.xml` | 生成物（`tools/build_site.py` が出力）。一覧は軽い `videos.json` だけで表示し、要約本文・要点・見どころは `details.json` を後から読み込む |
 | `content/meta.json` | YouTube の実メタデータ（原題・公開日・長さ・再生数・チャプター） |
 | `content/summaries/<動画ID>.json` | 字幕ベースの日本語要約（1動画1ファイル） |
 | `content/digests.json` | テーマ別ダイジェスト（任意） |

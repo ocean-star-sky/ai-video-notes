@@ -299,3 +299,12 @@ details.chapters > summary { cursor: pointer; font-size: 13.5px; color: var(--li
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @media print { .topbar, .filters, .toolbar, .foot, .picks { display: none !important; } }
+
+/* 読み込み中のプレースホルダー */
+.skel { pointer-events: none; overflow: hidden; }
+.skel-thumb { aspect-ratio: 16 / 9; background: var(--line); }
+.skel-line { height: 12px; margin: 12px 14px 0; border-radius: 6px; background: var(--line); }
+.skel-line.w80 { width: 80%; height: 16px; }
+.skel-line.w60 { width: 60%; margin-bottom: 16px; }
+@media (prefers-reduced-motion: no-preference) { .skel { animation: skel 1.2s ease-in-out infinite alternate; } }
+@keyframes skel { from { opacity: 1; } to { opacity: .55; } }

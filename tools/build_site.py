@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ポータル用データ (data/videos.json, feed.xml) を組み立てる。依存ライブラリなし。
+"""ポータル用データ (data/videos.json, data/details.json, feed.xml) を組み立てる。依存ライブラリなし。
 
     python3 tools/build_site.py [--cache /path/to/cache]
 
@@ -9,7 +9,7 @@
   content/digests.json         テーマ別ダイジェスト（任意）
   notes_index.json / 旧ノートHTML  収集日・旧ファイル名の引き継ぎ用
 出力:
-  data/videos.json, feed.xml
+  data/videos.json（一覧用）, data/details.json（要約本文など）, feed.xml
 """
 import argparse, glob, html, json, os, re, sys
 from datetime import datetime, timezone
@@ -31,6 +31,9 @@ TOPICS = [
     ("startup", "スタートアップ・経営"),
     ("creative", "画像・動画・デザイン"),
 ]
+# 詳細を開くまで要らない重い項目（data/details.json に分ける）
+HEAVY = ("summary", "points", "moments", "chapters", "audience")
+
 KINDS = [
     ("interview", "対談・インタビュー"),
     ("talk", "講演・基調講演"),
@@ -195,8 +198,13 @@ def main():
         "digests": digests,
         "videos": videos,
     }
+    # 一覧は軽い videos.json だけで描画できるようにし、要約本文など重い項目は details.json に分ける
+    # （画面は一覧を表示したあとで details.json を読み込む）
+    details = {v["id"]: {k: v.pop(k) for k in HEAVY if k in v} for v in videos}
     out = os.path.join(ROOT, "data", "videos.json")
     json.dump(data, open(out, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    out_d = os.path.join(ROOT, "data", "details.json")
+    json.dump(details, open(out_d, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # Atom フィード（新しい順に 60 件）
     def esc(x):

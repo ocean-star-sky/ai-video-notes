@@ -20,7 +20,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def load_db():
     with open(os.path.join(ROOT, "data", "videos.json"), encoding="utf-8") as f:
-        return json.load(f)
+        db = json.load(f)
+    # 要点（points）などは details.json 側にあるので合わせておく
+    dpath = os.path.join(ROOT, "data", "details.json")
+    if os.path.exists(dpath):
+        with open(dpath, encoding="utf-8") as f:
+            details = json.load(f)
+        for v in db["videos"]:
+            v.update(details.get(v["id"], {}))
+    return db
 
 
 def prepare(work):

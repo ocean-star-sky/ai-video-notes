@@ -1,0 +1,28 @@
+{
+  "id": "ylSrbsZXc54",
+  "title_ja": "MCP認証：登録をやめてClient ID Metadata Documentsでリンクする",
+  "tldr": "MCPクライアントのclient_id取得を、DCRからClient ID Metadata Documents（CIMD）へ移す理由と動作をデモ付きで説明する。",
+  "summary": "Auth0のSam Bellen氏が、MCPクライアントがサーバーに接続する際のclient_idの取り方を解説する。Dynamic Client Registrationは接続のたびにクライアントが登録されてID数が増え、検証がなく、サーバーごとの秘密情報の管理が要る。CIMDではclient_idをクライアントが公開するJSONのURLにし、認可サーバーが必要時に取得して検証するため、状態を保持せず、ドメインで出所も確認できる。MCP Inspectorで両方式を試し、認可サーバー側に残るアプリケーションの違いを示す。MCP仕様はCIMDを推奨し、DCRも使ってよいとする。",
+  "points": [
+    "DCRは/registerへのPOSTでclient_idと秘密情報を発行する。登録が積み上がり、誰でも登録できて検証も弱い",
+    "CIMDではclient_idがメタデータJSONのURLそのもの。HTTPSでパス付きとし、共有秘密を持たない",
+    "認可サーバーは状態を保持せず、ドメイン所有で出所を確認でき、同意画面にホスト名が表示される",
+    "デモではDCRは接続のたびに新しいアプリが作られ得るが、CIMDは同じアプリを使い続ける",
+    "MCP仕様はCIMDを推奨（should）、DCRも可（may）。CIMDはIETFのドラフトで完成間近だと述べる"
+  ],
+  "moments": [
+    {"t": 62, "label": "接続時の401、発見、client_id取得の流れ"},
+    {"t": 125, "label": "DCRの仕組み（RFC 7591）"},
+    {"t": 245, "label": "DCRの問題点：ID増加と検証の欠如"},
+    {"t": 336, "label": "CIMDの仕組み：client_idをURLにする"},
+    {"t": 593, "label": "MCP InspectorでDCRとCIMDを比較するデモ"},
+    {"t": 892, "label": "CIMDのベストプラクティスと推奨度"}
+  ],
+  "kind": "talk",
+  "topics": ["agents", "coding", "safety"],
+  "audience": "MCPサーバーやクライアントの認証を実装する開発者",
+  "rating": 2,
+  "rating_reason": "新しい仕様の要点を比較とデモで示すが、実装手順の詳細までは扱わない",
+  "entities": ["MCP", "Dynamic Client Registration", "Client ID Metadata Documents", "OAuth 2.1", "MCP Inspector", "Auth0"],
+  "basis": "transcript"
+}

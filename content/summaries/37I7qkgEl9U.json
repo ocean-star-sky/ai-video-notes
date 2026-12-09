@@ -1,0 +1,26 @@
+{
+  "id": "37I7qkgEl9U",
+  "title_ja": "GitHub Copilotのコンテキストとトークンを最適化する",
+  "tldr": "コンテキストとトークンの考え方を学び、/context・/init・/compactでCopilotの結果を良くしつつ消費を抑える入門動画。",
+  "summary": "Microsoftのエンジニア2人が、GitHub Copilotのコンテキストとトークンを扱う方法を実演する。コンテキストはプロンプト、会話履歴、読み込んだファイル、保存済みの指示を含み、容量の限られたスーツケースに例えられる。プロジェクトの情報を与えずにキャンパスのリサイクル事例ページを作らせると汎用的な内容になるが、ファイルを追加して/initを実行すると、データやグラフを含むページが生成された。/contextで使用率を確認し、/compactで会話を要約して使用率を13%から8%に下げる流れも示す。",
+  "points": [
+    "コンテキストの目標は最大量を渡すことではなく、タスクに必要な最小限の情報を渡すこと",
+    "プロジェクト情報なしだと汎用的なページになり、ファイル追加後は参照データやグラフ入りの結果になった",
+    "/initでcopilot-instructions.mdが作られ、プロジェクトの内容や読むべきファイル、想定読者を伝える",
+    "/contextで使用率を確認でき、ファイル追加で7%から13%に増えた。/compactで会話を要約すると8%に下がった",
+    "タスクが変わる、または古い情報がほぼ無関係になったときは新しいセッションを始めるのが推奨される"
+  ],
+  "moments": [
+    {"t": 38, "label": "トークンと/contextの説明、スーツケースの例え"},
+    {"t": 127, "label": "プロジェクト情報なしでケーススタディページを生成"},
+    {"t": 237, "label": "/initでcopilot-instructions.mdを生成"},
+    {"t": 408, "label": "/compactで使用率を13%から8%に削減"}
+  ],
+  "kind": "tutorial",
+  "topics": ["coding", "howto"],
+  "audience": "GitHub Copilotを使い始めた学生や初心者",
+  "rating": 2,
+  "rating_reason": "コマンドの使い方を実演で示す初心者向けシリーズの一本で、内容は基本的",
+  "entities": ["GitHub Copilot", "/context", "/init", "/compact", "copilot-instructions.md", "Microsoft Developer"],
+  "basis": "transcript"
+}

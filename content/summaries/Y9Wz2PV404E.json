@@ -1,0 +1,24 @@
+{
+  "id": "Y9Wz2PV404E",
+  "title_ja": "Claude Fable 5の紹介",
+  "tldr": "AnthropicがMythosクラスのFable 5を一般公開した理由と、高リスク依頼をOpus 4.8へ回す安全策を説明する発表。",
+  "summary": "AnthropicがClaude Fable 5を一般提供すると発表した動画。Mythosクラスのモデルで、前身のClaude Mythos previewは数千件のサイバーセキュリティ脆弱性を見つけたため広くは出さず、重要ソフトを守る関係者に託したと説明する。Fable 5では、サイバーや生物学など高リスクの依頼を自動で検出し、Opus 4.8へ回す安全装置を設けた。この安全策は今後、安全な依頼をより通すよう改良するという。数日間人手を介さず動ける自律性を挙げ、コーディング以外に金融、研究、法務への適用も示す。",
+  "points": [
+    "Fable 5はMythosクラスのモデルで、Anthropicが一般向けに出した中で最も高性能と位置づけられる",
+    "前身のMythos previewは数千件の脆弱性を発見し、悪用の恐れから広くは公開されなかった",
+    "サイバーや生物学など高リスクの依頼は自動で見分け、Opus 4.8に振り向ける仕組みを採用する",
+    "数日間、介入なしで動ける自律性があり、金融・研究・経済・法務の案件も扱えるとする"
+  ],
+  "moments": [
+    {"t": 0, "label": "Fable 5発表とMythos previewを出さなかった理由"},
+    {"t": 40, "label": "高リスク依頼をOpus 4.8へ回す安全策"},
+    {"t": 90, "label": "数日間自律稼働し、コード以外にも対応"}
+  ],
+  "kind": "announcement",
+  "topics": ["models", "safety"],
+  "audience": "Fable 5の提供方針と安全策の考え方を知りたい人",
+  "rating": 2,
+  "rating_reason": "公開の経緯と安全策の方針が分かる公式発表だが、性能の数値や実演はない",
+  "entities": ["Claude Fable 5", "Claude Mythos preview", "Opus 4.8", "Anthropic"],
+  "basis": "transcript"
+}

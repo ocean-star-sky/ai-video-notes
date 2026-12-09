@@ -1,0 +1,30 @@
+{
+  "id": "vagyIcmIGOQ",
+  "title_ja": "DHH対談：Rails、AI時代のプログラミング、小さなチーム経営",
+  "tldr": "Ruby on Rails作者DHHが、Rubyの設計思想、AIとの付き合い方、クラウド離脱、Apple批判、レース、家族観まで語る長尺対談。",
+  "summary": "Lex FridmanがRuby on Rails作者のDHHと約6時間話す。DHHはRubyの可読性とメタプログラミング、動的型付けの擁護、TypeScript嫌いを語り、AIは別ウィンドウで補助として使い、自分で打鍵して技能を保つと述べる。37signalsの少人数・マネージャー不在・週40時間の働き方、AWSからの離脱による年間約200万ドルの削減、Appleとの30%手数料を巡る対立、Tim SweeneyのEpic訴訟への評価、ル・マン参戦、父親としての経験、WordPress騒動への見解も扱う。",
+  "points": [
+    "Rubyはセミコロンや括弧を省き、5.timesや5.daysのように人間が読む表現を優先する言語だとDHHは説明する",
+    "静的型付けやIDEを拒み、AIは別ウィンドウで使う。打鍵しないと学べないとして自分で書くことを重視する",
+    "37signalsは2人1組の小チームでマネージャーを置かず、BasecampとHEYを各約10万行のコードで運営している",
+    "クラウド費用が最大約340万ドルに達したため2023年にオンプレへ移行し、年約200万ドルを削減したと語る",
+    "iOSのHEYアプリで30%手数料に反発した経緯を述べ、Epic対Appleの結果を受けた外部決済導線の計画に触れる"
+  ],
+  "moments": [
+    {"t": 2838, "label": "RubyとPythonの書き味の違い、条件式の例"},
+    {"t": 5207, "label": "AIとの協働、自分で打鍵して学ぶ意義"},
+    {"t": 7125, "label": "Railsの原則：設計の既定値とモノリス"},
+    {"t": 8591, "label": "マネージャーが不要だという主張"},
+    {"t": 11678, "label": "AWSを離れた経緯とコスト削減の話"},
+    {"t": 13405, "label": "HEYを巡るAppleとの30%手数料の対立"},
+    {"t": 16324, "label": "レースを始めた経緯とル・マン参戦"},
+    {"t": 20506, "label": "WordPressとWP Engineの騒動への見解"}
+  ],
+  "kind": "interview",
+  "topics": ["coding", "startup", "infra"],
+  "audience": "Rails開発者や、少人数開発・AI時代の技能維持に関心がある人",
+  "rating": 3,
+  "rating_reason": "本人の語りが濃いが6時間超でAI関連は一部。関心のある章を選んで視聴する向き",
+  "entities": ["DHH", "Ruby on Rails", "37signals", "Basecamp", "HEY", "Omakub", "Matz"],
+  "basis": "transcript"
+}

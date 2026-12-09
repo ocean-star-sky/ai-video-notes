@@ -1,0 +1,14 @@
+{
+  "name": "AI動画ノート",
+  "short_name": "AI動画ノート",
+  "description": "AI公式動画・対談を字幕から日本語要約。検索と絞り込みで、見るべき1本がすぐ見つかる。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ja",
+  "background_color": "#f6f4ee",
+  "theme_color": "#1f3a6e",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

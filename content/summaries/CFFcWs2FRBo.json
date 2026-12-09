@@ -1,0 +1,66 @@
+{
+ "id": "CFFcWs2FRBo",
+ "title_ja": "GitHub Copilotで作る学生向けポートフォリオ全10回講座",
+ "tldr": "GitHub Copilotアプリで履歴書から公開サイトを作り、Git、MCP、スキル、モデル持ち込みまで学ぶ全10回の講座。",
+ "summary": "Microsoft社員が学生向けに行う全10回の連続講座をまとめた動画。GitHub Student Developer Packの申請とCopilotアプリの導入から始め、履歴書PDFをもとにプロンプトだけでポートフォリオサイトを作る。続いてGitとGitHub Pagesでの公開、Interactive・Plan・Autopilotの各モード、コンテキストとトークン、Playwright MCP、スキルとプラグイン、Foundryによるモデル持ち込み、Bootstrapでの改修、スマホからの遠隔操作を実演する。",
+ "points": [
+  "Student Developer Packを申請すると、GitHub Proや限定的なCopilot利用が無料で使える",
+  "履歴書PDFを渡し、Copilotに質問させてから構築させる手順で、単一ページのサイトを作った",
+  "差分、コミット、ブランチ、マージ、プルリクエストを図解し、GitHub Pagesで無料公開した",
+  "/init、/context、/compactでコンテキストを管理し、文脈を足すと生成ページの質が上がった",
+  "ブログ作成の手順をスキル化し、マーケットプレイスから別のスキルも導入した"
+ ],
+ "moments": [
+  {
+   "t": 65,
+   "label": "GitHub Student Developer Packの申請手順"
+  },
+  {
+   "t": 645,
+   "label": "履歴書からポートフォリオサイトを作る回"
+  },
+  {
+   "t": 1422,
+   "label": "Gitの差分・コミット・ブランチをホワイトボードで解説"
+  },
+  {
+   "t": 2869,
+   "label": "GitHub Pagesでサイトを公開する"
+  },
+  {
+   "t": 3383,
+   "label": "Interactive・Plan・Autopilotの3モード"
+  },
+  {
+   "t": 4268,
+   "label": "Playwright MCPサーバーの導入と実行"
+  },
+  {
+   "t": 5030,
+   "label": "ブログ作成の流れをスキルにする"
+  },
+  {
+   "t": 6043,
+   "label": "Azure MCPでFoundryを作りモデルを持ち込む"
+  }
+ ],
+ "kind": "tutorial",
+ "topics": [
+  "howto",
+  "coding",
+  "agents"
+ ],
+ "audience": "コーディング未経験でCopilotを使い始めたい学生",
+ "rating": 2,
+ "rating_reason": "約2時間と長いが、手順が具体的で初学者の入門教材として有用",
+ "entities": [
+  "GitHub Copilot",
+  "GitHub Pages",
+  "GitHub Student Developer Pack",
+  "MCP",
+  "Playwright",
+  "Microsoft Foundry",
+  "Bootstrap"
+ ],
+ "basis": "transcript"
+}

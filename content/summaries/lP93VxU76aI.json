@@ -1,0 +1,28 @@
+{
+  "id": "lP93VxU76aI",
+  "title_ja": "MCPの現状：2026-07-28版仕様と今後のロードマップ",
+  "tldr": "MCPコアメンテナーが、ステートレス化など2026年7月版の変更点と、エージェント向けメッセージング拡張を含む今後の方針を説明する講演。",
+  "summary": "MCPコアメンテナーのCaitie McCaffreyが、2026年7月28日公開のMCP 2.0仕様の要点を説明する。initializeハンドシェイクとセッションを廃止してステートレス化した理由、拡張（extensions）の3分類、ガバナンスの整備を順に述べる。後半は2026年8月のロードマップを扱い、tasksのコア化、イベント配信、中間結果やsteeringといったエージェント向けメッセージングの構想、HTTPネイティブなトランスポート統一の検討を紹介する。最後に作業部会への参加方法を案内する。",
+  "points": [
+    "従来はプロトコルメッセージが5割以上を占める例があり、initializeを廃止して各リクエストが自己記述する方式に変更した",
+    "セッションは範囲が曖昧でホスト間で挙動が違ったため廃止。代替としてbasket IDを返すexplicit state handlerパターンを推奨する",
+    "elicitationとsamplingは、追加入力要求を返してクライアントが再送するmulti round-trip requestsでステートレスに実現する",
+    "新機能は最低12か月サポートする方針で、samplingは非推奨になった。新規機能にはconformance testが必須となる",
+    "今後はtasksのコア化、ポーリング・push・ストリームのイベント配信、HTTPネイティブなトランスポート統一を検討する"
+  ],
+  "moments": [
+    {"t": 304, "label": "ステートレス・セッションレス化の理由"},
+    {"t": 492, "label": "initialize廃止とserver discover、自己記述リクエスト"},
+    {"t": 612, "label": "multi round-trip requestsと購読の仕組み"},
+    {"t": 795, "label": "拡張の3分類：公式・実験的・ベンダー固有"},
+    {"t": 1040, "label": "ライフサイクル方針と適合性テスト、RC期間"},
+    {"t": 1315, "label": "エージェント向けメッセージングの方針"}
+  ],
+  "kind": "talk",
+  "topics": ["agents", "coding"],
+  "audience": "MCPサーバーやホストを開発・運用している開発者",
+  "rating": 3,
+  "rating_reason": "メンテナー本人による破壊的変更の理由と今後の方針の説明で、MCP実装者に直結する一次情報",
+  "entities": ["MCP", "Caitie McCaffrey", "MCP 2.0", "MCP tasks", "explicit state handler", "Streamable HTTP", "Microsoft"],
+  "basis": "transcript"
+}

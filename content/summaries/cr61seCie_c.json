@@ -1,0 +1,39 @@
+{
+ "id": "cr61seCie_c",
+ "title_ja": "NVLink FusionでカスタムAIインフラを構築",
+ "tldr": "NVIDIAがNVLink Fusionで、独自のXPUやCPUをNVIDIAのAI基盤につなぐ仕組みと利点を説明する。",
+ "summary": "NVIDIAがNVLink Fusionを説明する動画。独自XPUを設計しても、AIファクトリーの展開には基盤全体が必要だという立場で話が進む。NVLink FusionはカスタムのXPUやCPUを、NVLinkのスケールアップネットワーク、Photonics、NVHBM、XPUとCPU間のNVLink-C2Cなどにつなぐ。MGXラックスケール構成の上に作られ、性能向上、市場投入の短縮、標準化されたラック設計を提供するとしている。途中のパートナー各社の発言部分は、字幕に含まれていない。",
+ "points": [
+  "NVLink Fusionは独自のXPUやCPUをNVIDIAのAI基盤につなぐ仕組みだと説明される",
+  "構成要素はNVLinkのスケールアップ網、Photonics、NVHBM、NVLink-C2Cである",
+  "MGXラックスケール構成を土台に、標準化されたラック設計を提供するとしている",
+  "導入リスクの低減と市場投入の短縮、XPUとGPUの混在対応を利点に挙げる"
+ ],
+ "moments": [
+  {
+   "t": 32,
+   "label": "MGX上のラック設計と利点"
+  },
+  {
+   "t": 121,
+   "label": "垂直統合と水平開放のまとめ"
+  }
+ ],
+ "kind": "announcement",
+ "topics": [
+  "infra"
+ ],
+ "audience": "独自チップでAIインフラを構築するハードウェア・基盤担当者",
+ "rating": 2,
+ "rating_reason": "製品構成と利点を整理した公式解説。途中のパートナー発言は字幕に無い",
+ "entities": [
+  "NVLink Fusion",
+  "NVIDIA",
+  "XPU",
+  "NVLink-C2C",
+  "NVHBM",
+  "MGX",
+  "AI factory"
+ ],
+ "basis": "transcript"
+}

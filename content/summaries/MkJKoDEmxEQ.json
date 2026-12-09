@@ -1,0 +1,26 @@
+{
+ "id": "MkJKoDEmxEQ",
+ "title_ja": "Project Genie：Ruin Rover",
+ "tldr": "Google DeepMindのProject Genieで生成した、遺跡をRC車で探索する世界を見せる20秒の映像。",
+ "summary": "Google DeepMindによる20秒の映像。Project Genieはテキストや画像のプロンプトから、遊びながらリアルタイムで構築される対話型の環境を生成する研究プロトタイプだと概要欄に書かれている。ユーザーが遊んだりリミックスしたりできる事前作成ワールドのギャラリーもあり、この世界ではRC車として謎めいた記念碑の遺跡を探索できる。字幕はなく、概要欄のみに基づく。",
+ "points": [
+  "Project Genieはテキストや画像のプロンプトから遊べる世界を作る研究プロトタイプ",
+  "環境はプレイ中にリアルタイムで構築されると、概要欄で説明されている点が特徴",
+  "事前作成ワールドのギャラリーがあり、ユーザーは遊んだりリミックスしたりできる"
+ ],
+ "moments": [],
+ "kind": "promo",
+ "topics": [
+  "models",
+  "creative"
+ ],
+ "audience": "世界生成モデルの最新デモを手短に見たい人",
+ "rating": 1,
+ "rating_reason": "20秒で字幕もなく、概要欄以外の情報が得られないティザー",
+ "entities": [
+  "Project Genie",
+  "Google DeepMind",
+  "Ruin Rover"
+ ],
+ "basis": "description"
+}

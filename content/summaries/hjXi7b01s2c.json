@@ -1,0 +1,38 @@
+{
+ "id": "hjXi7b01s2c",
+ "title_ja": "ChatGPT Work：営業担当の1日計画と会議準備を支援",
+ "tldr": "OpenAI社内の営業アシスタントが、予定整理から顧客向け資料の生成、Slack共有までを担う様子を見せる短いデモ。",
+ "summary": "OpenAIが自社の営業担当に配備した個人向けアシスタントのデモ。Slack、Google Calendar、Salesforceなどの情報から優先行動を挙げ、翌日のCatalystワークショップ向けに、案件情報や関係者整理を載せたコマンドセンターサイトを自動作成する。さらに顧客別のモバイルモックを含むPowerPointと紹介用のナラティブ動画を生成し、顧客のSlackチャンネルへ投稿するまでを示す。新しい営業施策の実行を日常業務に組み込む狙いだと説明する。",
+ "points": [
+  "Slack、Google Calendar、Salesforceなどの文脈から、担当者の優先アクションを洗い出す",
+  "新施策Catalystワークショップ向けに、案件文脈と関係者マップを載せたコマンドセンターサイトを自動で作る",
+  "顧客別のモバイルモックを含むPowerPointと、事前に共有できるナラティブ動画を生成する",
+  "資料一式を顧客のSlackチャンネルに投稿し、アカウントチーム全体で翌日の会議に備える"
+ ],
+ "moments": [
+  {
+   "t": 30,
+   "label": "Catalystワークショップ向けのコマンドセンターサイトを作成"
+  },
+  {
+   "t": 61,
+   "label": "PowerPointやナラティブ動画などの資料を生成"
+  }
+ ],
+ "kind": "demo",
+ "topics": [
+  "business",
+  "agents"
+ ],
+ "audience": "営業組織にAIアシスタントを導入したいセールスリーダー",
+ "rating": 1,
+ "rating_reason": "約2分の製品デモで、設定方法や効果の数値などの詳細は示されない",
+ "entities": [
+  "ChatGPT Work",
+  "Salesforce",
+  "Slack",
+  "Google Calendar",
+  "Catalyst workshop"
+ ],
+ "basis": "transcript"
+}

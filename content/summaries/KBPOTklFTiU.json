@@ -1,0 +1,28 @@
+{
+  "id": "KBPOTklFTiU",
+  "title_ja": "AIについて誰も問わない最重要の問い：AnthropicとDoWの対立から",
+  "tldr": "Dwarkesh Patelが、AnthropicとDepartment of Warの対立を題材に、AIの整合先と政府による統制の危うさを論じる解説。",
+  "summary": "Dwarkesh Patelが自身のエッセイを読み上げる形で、Department of WarがAnthropicをサプライチェーンリスクに指定した件を論じる。政府が取引を断るのは妥当だが、事業を潰すと脅すのは別問題だと述べる。AIは大規模監視のコストを急速に下げ、モデルが拡散すれば企業の拒否だけでは防げないとし、「AIは誰に整合すべきか」が未回答の核心だと指摘する。AI規制の枠組みは政府に濫用され得るため、用途ごとの規制と政府の利用を縛る法律が必要だと主張する。",
+  "points": [
+    "政府がAnthropicとの取引を拒むこと自体は妥当だが、事業の破壊を脅す点を問題視している",
+    "米国のCCTV約1億台を1フレーム10秒ごとに処理する費用を300億ドルと試算し、毎年10分の1になるとして監視の障壁低下を示す",
+    "モデルの整合先が企業か利用者か法か自らの道徳かは未回答の問いで、軍や政府がAI労働力に依存する前に議論すべきだとする",
+    "「破滅的リスク」「自律性リスク」など曖昧な規制概念は権力者に濫用されるとして、包括的なAI規制機構に懸念を示す",
+    "核兵器の類推は退け、産業化の例に倣い、特定の破壊的用途と政府の利用方法を法で規制すべきだと主張する"
+  ],
+  "moments": [
+    {"t": 0, "label": "AnthropicのサプライチェーンリスクDoW指定"},
+    {"t": 256, "label": "大規模監視を阻んでいた人手の壁をAIが外す"},
+    {"t": 354, "label": "AIは誰に整合すべきかという問い"},
+    {"t": 735, "label": "Petrov中佐の例とモデルの道徳観"},
+    {"t": 835, "label": "AI規制が政府に濫用される懸念"},
+    {"t": 1098, "label": "核兵器との類推への反論"}
+  ],
+  "kind": "talk",
+  "topics": ["safety", "society"],
+  "audience": "AI規制と国家による利用の論点を整理したい人",
+  "rating": 3,
+  "rating_reason": "著者の一次的な論考で、論点と反対意見への応答が具体的に示されている。意見色は強い",
+  "entities": ["Dwarkesh Patel", "Anthropic", "Department of War", "supply chain risk", "Defense Production Act", "Snowden", "Ben Thompson"],
+  "basis": "transcript"
+}

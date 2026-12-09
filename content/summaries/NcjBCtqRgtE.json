@@ -1,0 +1,30 @@
+{
+ "id": "NcjBCtqRgtE",
+ "title_ja": "次世代計算とエージェントAIが変える金融サービス",
+ "tldr": "E.SUN FHCの登壇者が、エージェントAIと次世代GPUで金融業務を改善する方針を語るNVIDIA GTCのセッション。",
+ "summary": "NVIDIA GTCのセッションで、E.SUN FHCのJyh-Shing Jang氏が、エージェントAIと次世代計算で金融サービスをどう変えるかを話す。概要欄によると、題材は報告業務、センチメント分析、業務支援、経営層の意思決定の改善。Blackwellなど新世代GPUは推論の効率や遅延を高めるとし、市場や世論を監視するAIエージェントが手作業を減らすとする。字幕なし。",
+ "points": [
+  "エージェントAIが情報を集めて整理し、報告と意思決定支援に使えるとしている",
+  "BlackwellなどのGPUで推論の効率、遅延、拡張性が改善できるとしている",
+  "市場や世論のセンチメントを監視するAIエージェントで、手作業を減らせるとしている"
+ ],
+ "moments": [],
+ "kind": "talk",
+ "topics": [
+  "business",
+  "agents",
+  "infra"
+ ],
+ "audience": "金融機関でエージェントAIの導入を検討する経営層・企画担当",
+ "rating": 2,
+ "rating_reason": "字幕はないが、概要欄から題材と主張が分かる約39分の講演",
+ "entities": [
+  "E.SUN FHC",
+  "Jyh-Shing Jang",
+  "NVIDIA Blackwell",
+  "Agentic AI",
+  "RAG",
+  "NVIDIA GTC"
+ ],
+ "basis": "description"
+}

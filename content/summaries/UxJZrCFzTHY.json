@@ -1,0 +1,23 @@
+{
+  "id": "UxJZrCFzTHY",
+  "title_ja": "Model Hardware Standard: AIが物理機器を操作する",
+  "tldr": "AIエージェントが研究・製造現場の機器を安全に操作するための標準MHSの仕組みと、初期の事例を紹介。",
+  "summary": "AnthropicがHHMI Janelia Research Campusとの取り組みから生まれたModel Hardware Standard(MHS)を紹介する動画。機器ごとにカスタム連携を作る手間をなくし、各デバイスが一度つなぐだけで相互に通信できるとする。ClaudeがLeica顕微鏡を自律的に操作する例や、GenentechでPDFの実験計画をClaudeが実行し、夜間の不具合からも回復した例が示される。現在は一部パートナー向けのリサーチプレビュー。",
+  "points": [
+    "MHSは任意のAIモデルが機器を操作するための共通の接続方法で、デバイスは一度つなげば足りる",
+    "従来はカメラと顕微鏡ステージの連携にも個別のソフト統合が必要で、複雑な実験では数週間かかった",
+    "Claudeが顕微鏡のピント合わせや細菌の探索、撮影対象の判断を自律的に行う",
+    "Genentechでは、PDFで設計した実験をClaudeが実行し、トラブルから夜間でも復旧した"
+  ],
+  "moments": [
+    {"t": 31, "label": "機器ごとの個別連携とMHSの仕組み"},
+    {"t": 61, "label": "Claudeが顕微鏡を自律操作、Genentechの例"}
+  ],
+  "kind": "announcement",
+  "topics": ["science", "agents", "robotics"],
+  "audience": "実験機器や製造設備へのAI導入を考える研究者・技術者",
+  "rating": 2,
+  "rating_reason": "新標準の位置づけと実例が分かるが、2分の紹介で技術仕様の説明は浅い",
+  "entities": ["Model Hardware Standard", "MHS", "Claude", "HHMI Janelia", "Genentech", "Leica"],
+  "basis": "transcript"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "MSiAd36bGeQ",
+ "title_ja": "ChatGPT WorkのData agent",
+ "tldr": "OpenAIがChatGPT Workに加えたData agentを紹介する1分ほどの告知動画。",
+ "summary": "OpenAIによる告知動画。ChatGPT Workに新しいData agentを導入し、社内データを回答や対話型ダッシュボード、アクションに変えられると紹介する。ChatGPT WorkでData Pluginを追加し、すでに使っているデータソースやコンテキストに接続して会話を始める流れだと概要欄に書かれている。字幕はなく、概要欄のみに基づく。",
+ "points": [
+  "ChatGPT Workに新しいData agentが加わるという発表である",
+  "社内のデータを回答、対話型ダッシュボード、アクションに変えられるとしている",
+  "Data Pluginを追加し、既存のデータソースやコンテキストに接続して使う流れ"
+ ],
+ "moments": [],
+ "kind": "announcement",
+ "topics": [
+  "agents",
+  "business"
+ ],
+ "audience": "ChatGPT Workでデータ活用を始めたい業務担当者",
+ "rating": 1,
+ "rating_reason": "字幕がなく、概要欄の説明以上の具体的な情報が得られない",
+ "entities": [
+  "ChatGPT Work",
+  "Data agent",
+  "Data Plugin",
+  "OpenAI"
+ ],
+ "basis": "description"
+}

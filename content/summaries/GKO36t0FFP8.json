@@ -1,0 +1,27 @@
+{
+  "id": "GKO36t0FFP8",
+  "title_ja": "Meta Neural Bandと表面筋電：ユタ大学NeuroRobotics Lab所長に聞く",
+  "tldr": "ユタ大学のJacob George氏が、Meta Neural Bandを神経筋疾患のある人向けに検証する共同研究の狙いと、表面筋電の仕組みを語る。",
+  "summary": "Metaのブログ担当者が、ユタ大学NeuroRobotics Lab所長のJacob A. George氏に聞くインタビュー。同氏の研究は末梢神経の信号を使った支援技術で、筋電を機械学習で動作に変換する表面筋電の仕組みを説明する。共同研究では、神経筋疾患のある人にNeural Bandが箱出しで機能するかを調べ、利用者と共同設計する。計画はPC操作、病院の病室のスマートホーム機器操作、Tetra Skiの操作の3つ。将来は診断への応用にも触れる。",
+  "points": [
+    "研究室は脳ではなく末梢神経・筋の信号を使い、動作の意図を読むため「心を読む」ものではないと説明する",
+    "表面筋電は皮膚上の微小な電気信号を増幅し、多数のユーザーのデータで学習したAIモデルが手の動作に変換する",
+    "共同研究は、筋ジストロフィーやALS、脊髄損傷のある人に箱出しで機能するかと、共同設計による調整を検証する",
+    "試験は3段階。PC操作、病室のスマートホーム機器操作、息の吸う・吐くで操作するTetra Skiの制御への応用",
+    "症状の変化に合わせた自動適応や、病状の進行を捉える診断・リハビリへの応用の可能性にも言及する"
+  ],
+  "moments": [
+    {"t": 125, "label": "研究の3本柱：リハビリロボット・神経インターフェース・AI"},
+    {"t": 339, "label": "末梢神経を使う理由と意図の読み取り"},
+    {"t": 735, "label": "表面筋電の仕組みの説明"},
+    {"t": 1016, "label": "共同研究の3つの課題：PC・スマートホーム・Tetra Ski"},
+    {"t": 1471, "label": "共同設計と今後の可能性、診断への応用"}
+  ],
+  "kind": "interview",
+  "topics": ["science", "robotics", "society"],
+  "audience": "支援技術やEMG型ウェアラブルのアクセシビリティに関心がある人",
+  "rating": 2,
+  "rating_reason": "研究者本人による計画と技術背景の説明は有用だが、Meta公式の対談で製品への好意的な語りが中心",
+  "entities": ["Meta Neural Band", "Jacob A. George", "Utah NeuroRobotics Lab", "表面筋電(sEMG)", "Meta Ray-Ban Display", "Tetra Ski", "University of Utah"],
+  "basis": "transcript"
+}

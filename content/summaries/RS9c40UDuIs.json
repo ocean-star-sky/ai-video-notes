@@ -1,0 +1,58 @@
+{
+  "id": "RS9c40UDuIs",
+  "title_ja": "GTC Taipei 2026で紹介されたInception注目スタートアップ6社",
+  "tldr": "NVIDIA Inceptionの6社が、物理AIやソブリンAIで成果を上げる様子を数値つきで紹介する。",
+  "summary": "GTC Taipei 2026で、NVIDIA Inceptionの注目スタートアップ6社を紹介する動画。Tricussは物理シミュレーションで実験を70%減らし、FindingsTechは脂肪肝の定量でダイス係数90%超を示す。Nexuniは四足・溶接ロボット、RLWRLDは器用な操作の基盤モデル、Quantum Brillianceは量子チップ、SynaXGはAI-RANを扱う。最後にInceptionへの参加を呼びかけて終わる。各社の成果は数値で示されるが、検証方法の説明はない。",
+  "points": [
+    "Tricussは物理シミュレーションを1000倍速くし、実験を70%減らして数週間の研究開発を数分に圧縮",
+    "FindingsTechはMONAIと3Dモデルで、脂肪肝の定量でダイス係数90%超を達成したと紹介",
+    "Nexuniは四足ロボットで人手を65%減らし、溶接ロボットで生産効率を50%高めたとする",
+    "Quantum BrillianceはGrace Hopperで量子シミュレーション容量を3倍にし、最大140量子ビットまで到達",
+    "SynaXGは5GとAI処理を同一基盤で動かすAI-RANを提供し、物理AIの通信を支えるとする"
+  ],
+  "moments": [
+    {
+      "t": 32,
+      "label": "Tricuss: 物理AIでR&Dを高速化"
+    },
+    {
+      "t": 65,
+      "label": "FindingsTech: 脂肪肝の定量にMONAI"
+    },
+    {
+      "t": 98,
+      "label": "Nexuni: Isaac GR00Tで現場の自動化"
+    },
+    {
+      "t": 132,
+      "label": "RLWRLD: 器用な操作の基盤モデル"
+    },
+    {
+      "t": 165,
+      "label": "Quantum Brilliance: CUDA-Qで量子拡張"
+    },
+    {
+      "t": 198,
+      "label": "SynaXG: AI-RANで5GとAIを両立"
+    }
+  ],
+  "kind": "promo",
+  "topics": [
+    "business",
+    "robotics",
+    "startup"
+  ],
+  "audience": "NVIDIA環境のスタートアップ事例を探している人",
+  "rating": 1,
+  "rating_reason": "各社約30秒の紹介PRで、成果の数値は出るが根拠や詳細は示されない",
+  "entities": [
+    "NVIDIA Inception",
+    "GTC Taipei 2026",
+    "Isaac Lab",
+    "MONAI",
+    "CUDA-Q",
+    "AI Aerial",
+    "RLWRLD"
+  ],
+  "basis": "transcript"
+}

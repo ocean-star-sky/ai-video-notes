@@ -1,0 +1,26 @@
+{
+ "id": "XpXImenrSPI",
+ "title_ja": "Slackから使えるClaude Code",
+ "tldr": "Slack上の会話からClaude Codeへ作業を任せられる新機能を紹介する41秒の映像。",
+ "summary": "AnthropicによるClaude Code in Slackの紹介映像。概要欄によると、Slackからタスクを委任でき、Slackの会話の文脈をコーディングのセッションへ引き継ぎやすくなる。対象はSlackワークスペースにClaudeアプリを入れ、Web版Claude Codeを使えるチーム。字幕は音楽のみで、映像の中身は確認できない。",
+ "points": [
+  "Slackから直接Claude Codeにタスクを委任できる（概要欄の説明による）",
+  "Slackの会話の文脈をコーディングのセッションへ移しやすくなると説明している",
+  "利用条件はClaudeアプリ導入済みのSlackと、Web版Claude Codeの利用権"
+ ],
+ "moments": [],
+ "kind": "promo",
+ "topics": [
+  "coding",
+  "agents"
+ ],
+ "audience": "SlackでClaude Codeを使いたい開発チーム",
+ "rating": 1,
+ "rating_reason": "41秒の告知で字幕も音楽のみ。詳細は概要欄のリンク先に委ねている",
+ "entities": [
+  "Claude Code",
+  "Slack",
+  "Anthropic"
+ ],
+ "basis": "description"
+}

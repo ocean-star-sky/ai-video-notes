@@ -1,0 +1,28 @@
+{
+  "id": "KT89PEe9d7U",
+  "title_ja": "NVIDIAとOpenAIが語る、10年のAIインフラ構築と次世代設計",
+  "tldr": "NVIDIAのIan BuckとOpenAIのSachin Kattiが、ギガワット級データセンター設計とAstraの最適化を語る。",
+  "summary": "Bloombergのモデレーターが、NVIDIAのIan BuckとOpenAIのSachin Kattiに聞く炉辺対談。GPU単体からデータセンター全体の設計へ規模が移ったこと、Ohioの大規模データセンターで電力を動的に配分し、GPUを30〜40%多く載せられる可能性を語る。AstraをBlackwell向けコードのままVera Rubinで動かすとスループットが3倍になり、モデル自身が72時間で推論を最適化してさらに2倍になったという。NVIDIA社内でのAI活用も話す。",
+  "points": [
+    "Buckは、電力を動的に配分する設計ならデータセンターに30〜40%多くGPUを置けると述べる",
+    "Ohioの計画は全体で8ギガワット規模。需給の変動に合わせて負荷を調整し、電気料金の低減に寄与し得るとKattiは語る",
+    "AstraはBlackwell向けの実装のままRubinで3倍、モデル自身による72時間の推論最適化でさらに2倍になったという",
+    "Kattiは、安全性と整合性のためにも追加の計算資源が必要になるとの見方を示す",
+    "NVIDIAはコード提出前のAI事前チェックを導入し、開発者が許容する待ち時間は15分程度だと話す"
+  ],
+  "moments": [
+    {"t": 30, "label": "モデルはラック、データセンター単位の設計へ"},
+    {"t": 205, "label": "Ohioのデータセンターと電力の動的配分"},
+    {"t": 515, "label": "Astraを週末でRubin向けに最適化した話"},
+    {"t": 749, "label": "Hopperから72GPUラックへの転換の経緯"},
+    {"t": 872, "label": "NVIDIA社内でのAI活用とコード事前チェック"},
+    {"t": 1194, "label": "異種混在環境のオーケストレーション"}
+  ],
+  "kind": "interview",
+  "topics": ["infra", "models", "business"],
+  "audience": "AI向け計算基盤と電力設計の動向を知りたい技術者・事業担当者",
+  "rating": 2,
+  "rating_reason": "具体的な数値と協業の経緯があるが、短い対談で議論は広く浅め",
+  "entities": ["Ian Buck", "Sachin Katti", "OpenAI", "NVIDIA", "Astra", "Vera Rubin", "Blackwell", "Dina Bass"],
+  "basis": "transcript"
+}

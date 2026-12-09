@@ -1,0 +1,28 @@
+{
+ "id": "UAmKyyZ-b9E",
+ "title_ja": "Cowork登場: 仕事全般のためのClaude Code",
+ "tldr": "Anthropicが、タスクを任せて成果物を受け取れるClaude Coworkを紹介する動画。有料会員のDesktop版で提供中。",
+ "summary": "Anthropicの1分9秒の紹介動画。概要欄によれば、Coworkは時間のかかる作業をClaudeに任せ、完成した成果物を受け取る仕組みだ。ローカルファイル、クラウドツール、Webから情報を集め、表計算、プレゼン、文書、PDFなどにまとめる。複数のタスクを並行で走らせることもできる。有料会員向けにDesktopで提供中。字幕は無く概要欄の範囲に限る。",
+ "points": [
+  "やりたいことを伝えて情報源を示せば、完成した成果物を後で受け取れる",
+  "ローカルファイル、クラウドツール、Webから情報を集めて分析する",
+  "表計算、プレゼン、文書、PDFなどの成果物にまとめて出力する",
+  "複数のタスクを1つずつではなく並行で実行できる",
+  "Desktop版で全有料サブスクライバーが利用できる"
+ ],
+ "moments": [],
+ "kind": "announcement",
+ "topics": [
+  "agents",
+  "business"
+ ],
+ "audience": "業務の定型作業をAIに任せたい人",
+ "rating": 2,
+ "rating_reason": "字幕は無いが、概要欄に機能と提供範囲が具体的にある",
+ "entities": [
+  "Claude Cowork",
+  "Anthropic",
+  "Claude Code"
+ ],
+ "basis": "description"
+}

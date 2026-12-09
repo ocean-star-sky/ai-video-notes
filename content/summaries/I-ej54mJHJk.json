@@ -1,0 +1,23 @@
+{
+  "id": "I-ej54mJHJk",
+  "title_ja": "Frontier Tuningの紹介：MAIモデルを自社向けに調整",
+  "tldr": "MicrosoftのMAIモデルを自社データでRL調整できるFrontier Tuningの利用方法と考え方を説明する紹介動画。",
+  "summary": "Microsoft AI（MAI）のモデルを、自社の知識・データ・タスクに合わせて調整するFrontier Tuningの紹介。MAI-Thinkingなどを、安全でコンプライアンスを満たす自社のMicrosoftテナント内で扱え、独自のRL環境は社外から見えないという。使い方は二通りが語られ、開発者向けにはFoundryの低レベルAPIとfine tuning APIがあり、ノーコードではMicrosoft 365のCopilotがSharePoint上のデータからツールとタスクを選んで進める。継続学習のhill-climbingで、少ないトークンでフロンティア級の性能を狙う。",
+  "points": [
+    "MAI-Thinkingのようなモデルを、自社のMicrosoftテナント内で自社データを使って調整できる",
+    "開発者はFoundryの低レベルAPIとfine tuning APIで、独自のRL環境を構築できる",
+    "ノーコードの場合はCopilot in Microsoft 365で、SharePointのデータからツールとタスクを選ぶ",
+    "hill-climbingで新しいデータに継続学習させ、少ないトークンでフロンティア級性能に近づけるとする"
+  ],
+  "moments": [
+    {"t": 39, "label": "開発者向けAPIとノーコードの利用方法"},
+    {"t": 72, "label": "hill-climbingによる継続的な学習の説明"}
+  ],
+  "kind": "explainer",
+  "topics": ["models", "business"],
+  "audience": "自社データでモデルを調整したい企業のAI担当者",
+  "rating": 2,
+  "rating_reason": "利用経路と仕組みの概要は分かるが、具体的な手順や性能数値は示されない",
+  "entities": ["Frontier Tuning", "MAI-Thinking", "Microsoft Foundry", "Copilot in Microsoft 365", "hill-climbing"],
+  "basis": "transcript"
+}

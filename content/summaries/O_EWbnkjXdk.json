@@ -1,0 +1,28 @@
+{
+  "id": "O_EWbnkjXdk",
+  "title_ja": "AIが変える天気予報：WeatherNext 3とハリケーン予測",
+  "tldr": "DeepMindのPeter BattagliaがHannah Fryに、AI天気予報の仕組み、確率予測、WeatherNext 3を語る対談。",
+  "summary": "Google DeepMindのPeter Battagliaが、2025年10月のハリケーンMelissaでの予測事例から話を始める。数値予報とAI予報の違い、GraphCastからGenCast、WeatherNext 3への流れ、確率予測の手法を説明する。WeatherNext 3は衛星の生データを入力し、気象観測所の値を直接予測、1時間ごとに更新する。再生可能エネルギーや農業への応用、評価の重要性、物理学から離れるわけではないという見方も語られる。",
+  "points": [
+    "Melissaは約1週間前から強い勢力になるとモデルが予測し、米国立ハリケーンセンターの判断に影響したという",
+    "熱帯低気圧予測では、従来の2日予報と同等の精度を3日先で出せるケースが多く、約1日分の精度向上",
+    "GraphCastは全球を一括で扱い、GenCastは多数のシナリオを出す確率予測で、拡散モデルと独自の関数型生成ネットワークを使う",
+    "WeatherNext 3は衛星生データから観測所の値まで単一モデルで予測し、更新は6時間ごとから1時間ごとへ",
+    "AI予報は誤差が出ると平均的な天気に寄る傾向があり、数値予報のように発散しにくい"
+  ],
+  "moments": [
+    {"t": 38, "label": "ハリケーンMelissaの予測事例"},
+    {"t": 854, "label": "従来の数値予報とAI予報の違い"},
+    {"t": 1315, "label": "確率予測とGenCast、拡散モデル"},
+    {"t": 1573, "label": "WeatherNext 3の新機能と衛星データ入力"},
+    {"t": 1980, "label": "従来手法との精度比較と極端現象への強さ"},
+    {"t": 2280, "label": "今後の展望と物理シミュレーションの行方"}
+  ],
+  "kind": "interview",
+  "topics": ["science", "models"],
+  "audience": "AIの科学応用や気象予測に関心がある人",
+  "rating": 3,
+  "rating_reason": "開発責任者がモデルの仕組みと実例を具体的に語る、天気予報AIの一次情報",
+  "entities": ["WeatherNext 3", "GraphCast", "GenCast", "Hurricane Melissa", "Peter Battaglia", "Hannah Fry", "National Hurricane Center"],
+  "basis": "transcript"
+}

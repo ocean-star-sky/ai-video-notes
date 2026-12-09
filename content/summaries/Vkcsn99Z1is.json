@@ -1,0 +1,60 @@
+{
+  "id": "Vkcsn99Z1is",
+  "title_ja": "音声AIライトニングトーク：MoE、TTS、ガードレール、評価",
+  "tldr": "Scale AI主催の音声AI勉強会で、Zyphra、Mistral AI、Vapi、Scale AIが各8〜10分で研究と実装を語る。",
+  "summary": "2026年3月31日にScale AI本社で開かれた音声AIミートアップの4本のライトニングトーク。Zyphraは音声生成へのMoE導入とオートエンコーダの課題、Mistral AIは自社の音声モデルとTTSの構成およびDPOによる改善を紹介した。Vapiは60ミリ秒以内で動く小型モデルとLoRAによる業務別ガードレールの初期実験を示し、Scale AIは実音声のベンチマークとアリーナ形式の評価、全二重モデルの課題を語った。各講演のあとに質疑応答の時間が設けられている。",
+  "points": [
+    "Zyphra: MoEはSonic MoEとMeta Linguaで少ない手順で実装でき、1B活性・10B総パラメータで4〜5B規模の密モデル相当になる",
+    "Mistral AIのTTSはデコーダLMとフローマッチングを組み合わせ、初回音声までは約70ミリ秒。軽いDPOでドイツ語の単語誤り率が約4から1未満に下がった",
+    "Vapi: 10トークンごとの送出で約60ミリ秒の猶予があり、LoRA付き小型モデルなら100件前後のラベルでF1が90台に届いた",
+    "Scale AI: 実人間の発話で作った音声ベンチマークで、音声入力のモデルは文字起こし経由の構成より低い傾向にある",
+    "全二重の課題は音声品質より会話の振る舞い。音声ルーブリックの判定はGeminiと人間の一致が約60%にとどまる"
+  ],
+  "moments": [
+    {
+      "t": 42,
+      "label": "Zyphra: MoEの利点と音声生成での使いどころ"
+    },
+    {
+      "t": 183,
+      "label": "MoEを数ステップで実装する方法"
+    },
+    {
+      "t": 622,
+      "label": "Mistral AI: 音声モデル群とTTSの構成"
+    },
+    {
+      "t": 1120,
+      "label": "Vapi: 音声エージェントのガードレールの要件"
+    },
+    {
+      "t": 1645,
+      "label": "Scale AI: 実音声ベンチマークと評価の課題"
+    },
+    {
+      "t": 1930,
+      "label": "実利用の音声で好みを集めるVoice Showdown"
+    }
+  ],
+  "kind": "talk",
+  "topics": [
+    "models",
+    "agents",
+    "business"
+  ],
+  "audience": "音声AIのモデル開発や評価、運用に関わる研究者・エンジニア",
+  "rating": 2,
+  "rating_reason": "短い登壇が4本並び、実装や数値は具体的だが、各話題の深掘りは限られるため",
+  "entities": [
+    "Zyphra",
+    "Mistral AI",
+    "Vapi",
+    "Scale AI",
+    "MoE",
+    "DPO",
+    "LoRA",
+    "Voice Showdown",
+    "Audio MultiChallenge"
+  ],
+  "basis": "transcript"
+}

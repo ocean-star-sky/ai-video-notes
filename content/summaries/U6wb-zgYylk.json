@@ -1,0 +1,26 @@
+{
+ "id": "U6wb-zgYylk",
+ "title_ja": "Project Genie: 銀色の球",
+ "tldr": "Project Genieのサンプル世界の一つで、黄色い球に当たり銀の球の映り込みを楽しめる様子を紹介。",
+ "summary": "Google DeepMindの21秒の動画。Project Genieはテキストか画像のプロンプトから、遊ぶと同時にリアルタイムで生成される遊べる世界を作る研究プロトタイプだと概要欄にある。既成ワールドのギャラリーを遊ぶことも改変することもできる。この世界では黄色い球に当たって跳ねたり、滑らかな銀の球への映り込みを見られる。字幕は無く、概要欄の範囲に限る。",
+ "points": [
+  "Project Genieはテキストか画像から遊べる世界を生成する研究プロトタイプ",
+  "この世界では黄色い球に当たって跳ね返る遊び方が紹介されている",
+  "滑らかな銀の球に映り込む反射を確認できると概要欄にある"
+ ],
+ "moments": [],
+ "kind": "promo",
+ "topics": [
+  "models",
+  "creative"
+ ],
+ "audience": "世界生成モデルの実例を軽く見たい人",
+ "rating": 1,
+ "rating_reason": "21秒の紹介映像で、仕組みや性能の情報はほぼ無い",
+ "entities": [
+  "Project Genie",
+  "Google DeepMind",
+  "world model"
+ ],
+ "basis": "description"
+}

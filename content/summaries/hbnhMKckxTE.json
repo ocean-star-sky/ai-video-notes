@@ -1,0 +1,49 @@
+{
+  "id": "hbnhMKckxTE",
+  "title_ja": "エージェント優先コンピューティングの新構想 Project Solara",
+  "tldr": "Microsoftが、エージェントを複数の専用デバイスに広げる基盤Project Solaraと、据え置き型・バッジ型の試作機を紹介した。",
+  "summary": "Microsoft BuildでSteven Bathicheが、Project Solaraの初期像を発表した。次のコンピューターは単一の端末ではなく、デバイス群が一つのシステムとして動くものだという考え方だ。基盤はAOSPベースのデバイス基盤、フォームファクターに合わせたJust-in-timeのUI、独自エージェントの持ち込みを柱とし、Azureが全体を結ぶ。机上用のMediaTek搭載機と、Qualcomm搭載のバッジ型ウェアラブルを提示し、バッジで撮影から編集依頼までを実演した。医療での利用例も挙げた。",
+  "points": [
+    "三本柱は、AOSPベースのMicrosoft device ecosystem platform、エージェント主導のJust-in-time UI、独自エージェントの持ち込み",
+    "据え置き機はMediaTek製、Hello for Businessで認証し、Microsoft 365 CopilotやWindows 365にも接続する",
+    "バッジ型ウェアラブルはQualcomm製で、指紋で解除し、撮影した映像の整理と共有をエージェントに任せるデモを行った",
+    "看護師向けの音声記録、バイタルや薬剤の確認など、医療現場の利用例を示した",
+    "AccuWeather、Best Buy、Target、Levi'sなどが利用の検討を進めている"
+  ],
+  "moments": [
+    {
+      "t": 62,
+      "label": "単一端末でなくデバイス群という考え方"
+    },
+    {
+      "t": 128,
+      "label": "Solaraの三本柱の説明"
+    },
+    {
+      "t": 249,
+      "label": "バッジ型デバイスの試作機デモ"
+    },
+    {
+      "t": 312,
+      "label": "医療現場での活用例（看護師の記録）"
+    }
+  ],
+  "kind": "announcement",
+  "topics": [
+    "agents",
+    "infra"
+  ],
+  "audience": "エージェント対応デバイスの動向を追う企業のIT担当者",
+  "rating": 2,
+  "rating_reason": "新構想の概要と試作機デモは分かるが、早期プレビューで仕様や提供時期は示されない",
+  "entities": [
+    "Project Solara",
+    "Steven Bathiche",
+    "Microsoft Build 2026",
+    "AOSP",
+    "MediaTek",
+    "Qualcomm",
+    "Azure"
+  ],
+  "basis": "transcript"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "E-AO0-1Ig74",
+ "title_ja": "この開発でAIが価値を出す場所と誇大な場所",
+ "tldr": "Davide Mauriが、開発者向けリソース検索サイトに自然言語検索を加えた実例を短く語る。",
+ "summary": "Microsoft DeveloperのDavide Mauriが、SQL向けのリソースやサンプルを集めて開発者に見せるサイトを作った経験を語る短い動画。資料が増えすぎたため、開発者が自然言語で目的のものを探せるAI機能をサイトに加える必要が出たという。データベースにAIを加えた結果、検索はキーワード型ではなく自然言語型になり、サイトの操作性と使い勝手が高まったと述べる。アプリ本来の目的は変えていない。",
+ "points": [
+  "サンプルやリソースが多く、開発者が目的の物を見つけにくくなっていた",
+  "AIをデータベースに加え、検索がキーワード型から自然言語型に変わった",
+  "サイトのナビゲーションと使い勝手が上がったと評価している"
+ ],
+ "moments": [],
+ "kind": "case",
+ "topics": [
+  "business",
+  "coding"
+ ],
+ "audience": "検索機能にAIを足す価値を知りたい開発者",
+ "rating": 1,
+ "rating_reason": "38秒で具体的な構成や数値の説明が無い",
+ "entities": [
+  "Davide Mauri",
+  "Azure SQL",
+  "natural language search",
+  "Microsoft Developer"
+ ],
+ "basis": "transcript"
+}

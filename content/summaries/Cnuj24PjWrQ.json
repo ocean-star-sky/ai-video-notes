@@ -1,0 +1,23 @@
+{
+  "id": "Cnuj24PjWrQ",
+  "title_ja": "AIで薬剤耐性菌に立ち向かう",
+  "tldr": "ケンブリッジ大の研究者が、AlphaFoldやGeminiを薬剤耐性研究にどう使っているかを語る短い紹介映像。",
+  "summary": "ケンブリッジ大学のBen Luisiらが、構造生物学とAlphaFold、Gemini、Co-Scientistを組み合わせて細菌の防御機構を調べる様子を紹介する。新しい抗菌薬を作ってもすぐ耐性が現れるため、追いかけ続ける構図が問題だと説明する。以前は構造の解明に何年もかかったが、AlphaFoldでは数分になった。Co-Scientistは尋ねていない発想も出すと語り、DeepMindのツールを大きな変化だと評価する。新しい生物学の理解が急速に進むという。",
+  "points": [
+    "抗菌薬を作っても耐性がすぐ生じ、研究者は問題を追い続ける状況にあると説明",
+    "実験で構造を解くのに数年かかったものが、AlphaFoldでは数分になるという",
+    "GeminiやCo-Scientistが、依頼していない発想や過去の質問のつながりを示すことがある",
+    "AIが人の目に直感的でないパターンを拾い、感染症の新しい治療法の手がかりになる"
+  ],
+  "moments": [
+    {"t": 34, "label": "新薬を作っても耐性が生じる問題"},
+    {"t": 67, "label": "GeminiとCo-Scientistが出す意外な発想"}
+  ],
+  "kind": "case",
+  "topics": ["science", "models"],
+  "audience": "AIの科学・医療分野での活用例を知りたい人",
+  "rating": 1,
+  "rating_reason": "約2分の紹介映像で、手法や成果の具体的な数値・詳細がほぼない",
+  "entities": ["AlphaFold", "Gemini", "Co-Scientist", "Ben Luisi", "University of Cambridge", "Google DeepMind"],
+  "basis": "transcript"
+}

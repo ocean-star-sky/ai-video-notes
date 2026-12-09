@@ -1,0 +1,28 @@
+{
+  "id": "yRKScx-TLmg",
+  "title_ja": "VS CodeでMCPサーバーを作る：ツール呼び出しの先へ",
+  "tldr": "VS Codeのライブデモで、MCPをツール呼び出しから、確認UI、MCP Apps、ステートレスHTTP、プラグイン配布へ広げる方法を示す。",
+  "summary": "Microsoftの登壇者が、エージェントの利用度を記録する「実績トラッカー」MCPサーバーを題材に、MCPの進化を実演する。最初はローカルのstdioサーバーとツール2つで、デバッグも行う。続いて、ユーザーに確認を求めるelicitation、インタラクティブなスキルツリーを出すMCP Apps、進捗通知、ステートレスなHTTPを追加する。最後に、MCPとスキルを一つにまとめて配布できるAgent Pluginsを紹介し、ツール呼び出しにとどまらない設計を促す。",
+  "points": [
+    "初期のMCPはローカルのstdioサーバーとツール数個が中心で、配布や認証が課題だった。ツールの説明文の設計が重要だと強調する",
+    "elicitationにより、削除や再分類などの操作をエージェント任せにせず、ユーザーに確認や選択のUIを出せる",
+    "MCP Appsは、サンドボックス化したiframe内のHTMLでスキルツリーを表示し、既存のツールにつなげる仕組み",
+    "最新のMCP仕様ではサーバーがステートレスになり、複数インスタンスへの配備が容易になる。セッション管理や認証は別途必要",
+    "Agent Pluginsは配布の仕組みで、MCPサーバーとスキルをまとめて提供できる。VS Codeから導入できる"
+  ],
+  "moments": [
+    {"t": 245, "label": "実績トラッカーMCPの基本版を実演"},
+    {"t": 610, "label": "elicitationでユーザーに確認を求める"},
+    {"t": 891, "label": "MCP Appsでスキルツリーを表示"},
+    {"t": 1140, "label": "進捗通知でツール表示を更新する"},
+    {"t": 1200, "label": "ステートレスHTTPへの移行"},
+    {"t": 1386, "label": "Agent PluginsでMCPとスキルを配布"}
+  ],
+  "kind": "talk",
+  "topics": ["coding", "agents"],
+  "audience": "MCPサーバーの設計や配布を検討する開発者",
+  "rating": 2,
+  "rating_reason": "MCPの新機能を実演つきで整理しているが、実装の詳細は限定的で入門から中級向け",
+  "entities": ["MCP", "VS Code", "elicitation", "MCP Apps", "stateless HTTP", "Agent Plugins", "GitHub Copilot"],
+  "basis": "transcript"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "Hjth_qL6ok8",
+ "title_ja": "すべてがエージェント化する今、何を学ぶべきか",
+ "tldr": "Filisha Shahが、エージェント時代に学ぶべきは可観測性と評価（evaluator）だと説く1分の短編。",
+ "summary": "Microsoft DeveloperのFilisha Shahが、アプリのロジックがエージェントに移る中で何を学ぶべきかに答える。結論は、可観測性と、評価・evaluatorの仕組みを理解すること。エージェントは非決定的で、従来の長時間稼働・ステートレスの複雑さも加わるため、テストと健全性の維持に別の知識が要る。AI Foundryはデータ資産、評価、可観測性を一つの基盤にまとめていると紹介する。字幕は約1分の発言で、具体的な手順は示されない。",
+ "points": [
+  "学ぶべきことは、可観測性と、評価・evaluatorの仕組みだと述べる",
+  "非決定的なエージェントに長時間稼働・ステートレス特有の複雑さが加わり、理解すべき点が増える",
+  "AI Foundryは内側と外側のループをつなぐ単一の可観測性基盤を持つ",
+  "データ資産と評価の管理が組み込まれ、業界標準と独自方式の両方に対応する"
+ ],
+ "moments": [
+  {
+   "t": 0,
+   "label": "エージェント時代に学ぶべきは可観測性と評価"
+  },
+  {
+   "t": 30,
+   "label": "AI Foundryの単一の可観測性基盤"
+  }
+ ],
+ "kind": "explainer",
+ "topics": [
+  "agents",
+  "howto"
+ ],
+ "audience": "エージェントを本番運用する開発者や設計担当者",
+ "rating": 2,
+ "rating_reason": "1分で学習の方向性を明確に示す。ただし手順や実例は無く、AI Foundryの紹介も簡潔",
+ "entities": [
+  "Filisha Shah",
+  "AI Foundry",
+  "observability",
+  "evaluations",
+  "evaluators",
+  "Microsoft Developer"
+ ],
+ "basis": "transcript"
+}

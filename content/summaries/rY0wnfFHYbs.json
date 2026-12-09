@@ -1,0 +1,28 @@
+{
+  "id": "rY0wnfFHYbs",
+  "title_ja": "オープンモデルがAIの経済性を変える：Ollama CEO",
+  "tldr": "Ollama共同創業者のJeffrey Morganが、オープンモデルへの移行とOllamaの創業の経緯をYCのLightconeで語る対談。",
+  "summary": "Y CombinatorのLightconeに、Ollama共同創業者でCEOのJeffrey Morganが出演。Ollama Cloudのトークン利用が年初から150倍に増えた背景として、コーディングエージェントやOpenClawの普及、コスト、DeepSeek Flashなど低価格モデルの台頭を挙げる。オープンとクローズドの併用、ローカルとクラウドの使い分け、中国発モデルがクラウドで多い現状にも触れる。後半はDocker出身の2人が試行錯誤を経て2023年にOllamaを公開した経緯と、収益化の考え方を語る。",
+  "points": [
+    "Ollama Cloudのトークン利用は年初から150倍。コーディングエージェントとOpenClawが2つの転換点になったという",
+    "AT&Tはトークン消費の40%をオープンモデルへ移したと紹介。導入の障壁は主にセキュリティと安全性だと述べる",
+    "企業のトークンの8〜9割はオープンモデルになり、費用は1〜2割に収まるとの見立て。最難関の課題はフロンティアに残る",
+    "クラウドのコーディング用途は中国発モデルが大半。ローカルは米中欧のモデルが拮抗しているとグラフで示す",
+    "Docker出身の2人はYC後も約2年迷走し、2023年に2週間の期限を切ってOllamaを公開。収益化は今年のCloudから"
+  ],
+  "moments": [
+    {"t": 211, "label": "開発者当たりトークン利用の2つの転換点"},
+    {"t": 509, "label": "新モデルのDay 0公開に向けた準備の流れ"},
+    {"t": 1048, "label": "オープンとクローズドの最終的な比率の見通し"},
+    {"t": 1275, "label": "ローカルモデルとクラウドモデルの使い分け"},
+    {"t": 1756, "label": "DeepSeek Flashなど低価格モデルの役割"},
+    {"t": 2535, "label": "Ollamaを2週間で公開した判断"}
+  ],
+  "kind": "interview",
+  "topics": ["models", "startup", "coding"],
+  "audience": "オープンモデルの導入やAI開発ツール事業に関心がある開発者・起業家",
+  "rating": 3,
+  "rating_reason": "利用データに基づく動向と創業経緯の両方を、約57分かけて具体的に語る濃い対談",
+  "entities": ["Ollama", "Jeffrey Morgan", "Y Combinator", "OpenClaw", "DeepSeek Flash", "Nemotron", "DGX Spark"],
+  "basis": "transcript"
+}

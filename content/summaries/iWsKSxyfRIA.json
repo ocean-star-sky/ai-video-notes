@@ -1,0 +1,28 @@
+{
+  "id": "iWsKSxyfRIA",
+  "title_ja": "GTC SJ 2026：AIネイティブなデジタルヘルス開発スタック入門",
+  "tldr": "NVIDIAの担当者3人が、医療向けエージェント開発に使うNemotron 3、NIMによる推論、音声エージェントの技術を紹介する。",
+  "summary": "GTC SJ 2026のDigital Health Developer Dayの前半。Brad Generuが医療現場の人手不足と燃え尽きを背景に、知覚・推論・行動のエージェント構成とブループリントを説明する。続いてArunがオープンなNemotron 3(Nano/Super/Ultra、100万トークン文脈)と、NIM 2.0および分散推論NIMDを解説。Adiはカスケード型音声エージェントと全二重の音声対音声モデルを比較し、医療用語向けの3段階チューニングを示した。",
+  "points": [
+    "エージェントは知覚・推論・行動の3段階で、診察から記録・予約までを1秒未満の応答でつなぐブループリントを示した",
+    "Nemotron 3はNano/Super/Ultraの3サイズ。ハイブリッドMoEで文脈長は約7倍の100万トークン、Ultraは2〜3か月後の予定",
+    "NIM 2.0は単一バックエンドのコンテナ。分散推論ではKVルーティングでTTFTが約2倍改善する例を示した",
+    "音声は部品を連結するカスケード型が当面の本番向きで、全二重モデルは咳や間などを聞き取れるが知能は小型LLM相当",
+    "医療用語対応は用語ブースト、言語モデル追加テキスト、音響の微調整の3層で行う"
+  ],
+  "moments": [
+    {"t": 710, "label": "Nemotron 3の3サイズと100万トークン文脈"},
+    {"t": 1146, "label": "NIMの仕組みとデプロイ性"},
+    {"t": 1331, "label": "NIM 2.0と分散推論NIMDの発表"},
+    {"t": 1545, "label": "音声エージェントのカスケード構成と課題"},
+    {"t": 1731, "label": "全二重の音声対音声モデルによる診察デモ"},
+    {"t": 2100, "label": "医療用語に合わせた音声モデルの3段階チューニング"}
+  ],
+  "kind": "talk",
+  "topics": ["science", "agents", "infra"],
+  "audience": "医療向けエージェントや音声AIの技術選定をする開発者",
+  "rating": 2,
+  "rating_reason": "NVIDIA製品の概観としては整理されているが、医療実装の詳細は浅く製品紹介が中心",
+  "entities": ["NVIDIA", "Nemotron 3", "NIM", "NIMD", "Brad Generu", "Personaplex", "Nemotron voice chat", "digital health"],
+  "basis": "transcript"
+}

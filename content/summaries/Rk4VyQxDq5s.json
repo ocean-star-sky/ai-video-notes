@@ -1,0 +1,49 @@
+{
+  "id": "Rk4VyQxDq5s",
+  "title_ja": "ChatGPT Workの始め方とGmail・Slack連携",
+  "tldr": "ChatGPT Workの導入から、GmailとSlackを連携して返信を作るまでの手順を示す。",
+  "summary": "OpenAIがChatGPT Workの基本操作を実例で示す。ChatとWorkの違いを説明し、デスクトップアプリを入れてWorkを選び、プラグインでGmailとSlackを連携する。チームディナーの例で、レストランのメールとSlackの人数・食事制限をまとめて返信案を作らせ、静かな席の希望を足して承認するまでを実演する。送信は承認するまで行われず、完了通知の設定にも触れる。メール、メッセージ、ファイル、予定を一か所で扱える利点を強調する。",
+  "points": [
+    "Chatは質問への回答向け、Workは連携アプリの情報を使い作業を完了させる用途と整理する",
+    "プラグインからGmailとSlackを選んで権限を確認し、初回に一度だけ連携する",
+    "Gmailの店のメールとSlackの最新人数・食事制限を突き合わせ、返信案を作成する",
+    "返信案に静かな席の希望を足してから承認し、承認まで送信されない設計だと強調する",
+    "Wake Petを有効にすると、作業の完了や確認待ちを通知で把握できる"
+  ],
+  "moments": [
+    {
+      "t": 3,
+      "label": "ChatとWorkの違いを説明"
+    },
+    {
+      "t": 95,
+      "label": "プラグインでGmailとSlackを連携"
+    },
+    {
+      "t": 125,
+      "label": "メールとSlackを集約して返信案を作成"
+    },
+    {
+      "t": 189,
+      "label": "Wake Petで完了通知を受け取る"
+    }
+  ],
+  "kind": "tutorial",
+  "topics": [
+    "howto",
+    "agents",
+    "business"
+  ],
+  "audience": "ChatGPT Workを初めて使う業務利用者",
+  "rating": 2,
+  "rating_reason": "初期設定から実作業までの流れが分かる入門動画だが、内容は基本操作に限られる",
+  "entities": [
+    "ChatGPT Work",
+    "Gmail",
+    "Slack",
+    "プラグイン",
+    "Wake Pet",
+    "OpenAI"
+  ],
+  "basis": "transcript"
+}

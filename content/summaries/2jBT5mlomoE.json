@@ -1,0 +1,28 @@
+{
+  "id": "2jBT5mlomoE",
+  "title_ja": "GoogleのヘルスAI：新アプリ、Fitbit Air、Health Coach",
+  "tldr": "Google Healthアプリ、画面なしのFitbit Air、Gemini搭載のHealth Coachの設計意図を、担当の製品責任者が語る。",
+  "summary": "Made by Googleポッドキャストで、FitbitとヘルスのプロダクトヘッドAndy Abramsonが、新しいGoogle Healthアプリ、画面のないFitbit Air、Geminiで作ったGoogle Health Coachについて話す。アプリはApple Watchなど他社機器のデータも読み込み、一か所にまとめる。Fitbit Airは軽さと着け心地を重視した設計で、バンド仕様も公開された。コーチは朝などの節目に要点を伝える設計で、Stephen Curryの睡眠データで睡眠判定を改善した逸話も語られる。",
+  "points": [
+    "Google Healthアプリは、Fitbit以外の機器やアプリ、医療記録のデータも集約し、Apple HealthKit経由でApple Watchのデータも読む",
+    "Fitbit Airは、本体のpebbleとバンドの2部品で、約5年かけて薄型化。バンドの仕様は約1週間で公開された",
+    "Health CoachはGeminiで構築。朝や運動後など「節目の瞬間」を軸に、睡眠や当日の行動の要点を伝える設計",
+    "Stephen Curryの睡眠が検出されない不具合は、バイタルが良すぎたことが原因で、アスリートのデータで改善したと語る",
+    "会話によるログ機能では、ジムのホワイトボードや食事の写真を撮るだけで記録できるとして、推奨している"
+  ],
+  "moments": [
+    {"t": 91, "label": "新Google Healthアプリの狙い"},
+    {"t": 247, "label": "なぜ画面なしのFitbit Airか"},
+    {"t": 398, "label": "バンド仕様の公開とユーザーの工夫"},
+    {"t": 663, "label": "Gemini搭載Google Health Coach"},
+    {"t": 989, "label": "Stephen Curryと睡眠アルゴリズム"},
+    {"t": 1112, "label": "写真や音声で記録する会話ログ"}
+  ],
+  "kind": "interview",
+  "topics": ["business", "science"],
+  "audience": "GoogleのヘルスケアAIや新デバイスの方向性を知りたい人",
+  "rating": 2,
+  "rating_reason": "開発側の意図や逸話が聞けるが、自社製品の紹介色が強く技術的な深さは限られる",
+  "entities": ["Google Health", "Fitbit Air", "Google Health Coach", "Gemini", "Andy Abramson", "Stephen Curry", "Pixel Watch"],
+  "basis": "transcript"
+}

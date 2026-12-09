@@ -1,0 +1,28 @@
+{
+  "id": "8TQYkjViaBQ",
+  "title_ja": "自律エージェントを安全に導入する: AI Factory Insider 第3回",
+  "tldr": "NVIDIAのAnne Hechtが、エージェントの定義、CFOやIT部門の視点、OpenShellと機密コンピューティング、オープンモデルの位置づけを語る。",
+  "summary": "NVIDIAのKaushik ShirhattiがAnne Hechtと、企業でのエージェント導入を議論する。エージェントを持続的・自律的・自己進化的と整理し、ハーネス・モデル・スキルの組み合わせとして説明する。CFOはトークンと限界コスト、IT・CISOは従業員と同様の権限管理が論点だという。セキュリティではポリシーをサンドボックスの外に置くOpenShellと、利用中のデータやモデルを守る機密コンピューティング、参照設計Secure Agent Workspaceを紹介する。モデルはフロンティアとオープンの併用が前提だと述べる。",
+  "points": [
+    "エージェントの特徴は持続的(文脈を記憶)・自律的(許可の範囲で行動)・自己進化的(スキルを取り込む)の3語で示される。",
+    "エージェントはハーネス・モデル・スキルの組み合わせで、複数のモデルを使う。入力は単一モデルでなくシステム全体への指示と説明する。",
+    "IT側はエージェントを従業員同様に扱う。NVIDIAは当初厳しく制限し、段階的に権限を広げた。他人のカレンダーへの操作は人が行う。",
+    "OpenShellはエージェントごとのサンドボックスで、ポリシーは外側に置く。エージェントが書き換えられないようにする設計。",
+    "オープンモデルは微調整で精度と効率を上げコストを下げられる。フロンティアとの併用が前提で、NVIDIAはNemotronを提供する。"
+  ],
+  "moments": [
+    {"t": 437, "label": "持続的・自律的・自己進化的の3語"},
+    {"t": 665, "label": "CFOの視点: トークンと限界コスト"},
+    {"t": 856, "label": "IT・CISOの視点: 従業員と同様に管理"},
+    {"t": 1262, "label": "エージェント=ハーネス+モデル+スキル"},
+    {"t": 1644, "label": "OpenShellとSecure Agent Workspace"},
+    {"t": 1763, "label": "機密コンピューティングの説明"}
+  ],
+  "kind": "interview",
+  "topics": ["agents", "safety", "infra"],
+  "audience": "企業でエージェント導入を担うIT・セキュリティ担当者",
+  "rating": 2,
+  "rating_reason": "導入論点の整理には役立つが、自社製品の紹介色が強く新規の技術詳細は少ない",
+  "entities": ["OpenShell", "Secure Agent Workspace", "Nemotron", "confidential computing", "OpenClaw", "CUDA-X", "Open Secure AI Alliance"],
+  "basis": "transcript"
+}

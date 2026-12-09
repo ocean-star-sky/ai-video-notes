@@ -1,0 +1,26 @@
+{
+  "id": "pdBSgV2SRcM",
+  "title_ja": "数行のPythonでAIエージェントを作る：Microsoft Foundry入門",
+  "tldr": "Microsoft FoundryのSDKでプロンプトエージェントを作り、MCPツールでカップケーキ注文まで行う実演。",
+  "summary": "Azure CLIでリソースグループとFoundryリソース、プロジェクト、モデルのデプロイを用意し、Pythonでプロンプトエージェントを作る流れを実演する。最初は指示のないエージェントで通常のモデル呼び出しと変わらないことを確認し、次に会話の流れや安全面を定めた指示と、カップケーキ店を呼び出すツールを追加する。顧客ID確認から、バウチャーコードを使ったテスト注文までを会話で進め、画面で注文を確認した。",
+  "points": [
+    "Azure CLIでリソースグループ、Foundryリソース、プロジェクトを作成し、モデルをデプロイしてから開始する",
+    "agent.pyでAzure AI projectとidentityのライブラリを使い、.envのプロジェクトエンドポイントで接続する",
+    "指示とツールのないエージェントは、通常のモデル呼び出しと同じでデータを持たない",
+    "指示に出力スタイル、会話の流れ、安全と入力処理を書き、店舗と連携するツールを定義に加えると注文まで進む",
+    "顧客IDがなければ姓名で登録し、バウチャーコードを渡してテスト注文を完了する"
+  ],
+  "moments": [
+    {"t": 36, "label": "Foundryの環境をAzure CLIで構築"},
+    {"t": 101, "label": "agent.pyを作成しエージェントを定義"},
+    {"t": 152, "label": "指示とMCPツールを追加"},
+    {"t": 200, "label": "顧客IDとバウチャーでテスト注文"}
+  ],
+  "kind": "tutorial",
+  "topics": ["agents", "howto", "coding"],
+  "audience": "Azureでエージェント開発を始めたいPython開発者",
+  "rating": 2,
+  "rating_reason": "短いが環境構築から注文完了まで一通り見られる入門。深い解説はない。",
+  "entities": ["Microsoft Foundry", "Azure CLI", "Python", "MCP", "prompt agent", "Azure AI project"],
+  "basis": "transcript"
+}

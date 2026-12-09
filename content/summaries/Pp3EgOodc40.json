@@ -1,0 +1,26 @@
+{
+  "id": "Pp3EgOodc40",
+  "title_ja": "ZoomIt for Mac：AI支援コーディングで2日で移植",
+  "tldr": "Mark RussinovichがAI支援コーディングでZoomItをmacOSへ約2日で移植した経緯と、新機能Demo Mirrorを実演する。",
+  "summary": "Sysinternalsの共同作者Mark Russinovichが、画面の拡大と注釈ツールZoomItの成り立ちを振り返り、Mac版を作った経緯を語る。Mac開発の知識が必要なため以前なら着手しなかったが、土曜の朝にWindows版のコードを参照させながら段階的に指示し、日曜の夜には9割以上動く高忠実度の複製ができたという。後半はMac版の機能を紹介し、PowerPointの発表者ビューを閉じずに画面の一部だけを映すDemo Mirrorを、AIへの指示も見せながら実演する。",
+  "points": [
+    "ZoomItは週末に作った画面拡大と注釈の道具が出発点で、休憩タイマーや録画、編集まで20年以上かけて機能が増えた",
+    "AIに既存のWindows版コードを読ませつつ、機能を少しずつ足す方式で進めた",
+    "最初の拡大と描画は約30分、十数回のプロンプトで完成し、日曜の夜には基本機能が揃った",
+    "Mac版はオープンソースで公開され、Control+6の領域指定でスクリーンショットをクリップボードに取れる",
+    "Demo MirrorはPowerPointの発表者ビューを保ったまま、画面全体や一部を聴衆側に映す新機能"
+  ],
+  "moments": [
+    {"t": 196, "label": "MacユーザーからZoomIt移植の要望があった経緯"},
+    {"t": 261, "label": "AIとの段階的な移植作業の進め方"},
+    {"t": 423, "label": "ZoomIt for Macの機能ツアー"},
+    {"t": 556, "label": "Demo Mirrorの紹介と実演"}
+  ],
+  "kind": "demo",
+  "topics": ["coding", "agents"],
+  "audience": "AI支援コーディングによる移植の実例を知りたい開発者",
+  "rating": 2,
+  "rating_reason": "開発者本人による実体験と実演があり具体的だが、題材はZoomIt固有で適用範囲は限られる",
+  "entities": ["ZoomIt", "Mark Russinovich", "Sysinternals", "Demo Mirror", "macOS", "VS Code", "agentic coding"],
+  "basis": "transcript"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Q_MEaNdMpZw",
+  "title_ja": "OpenAIのIT部門がChatGPTで業務を作り直す",
+  "tldr": "OpenAIのIT部門が、ChatGPTで問い合わせ対応やソフトウェア棚卸しなどを作り直した取り組みを紹介する事例動画。",
+  "summary": "OpenAIのグローバルIT責任者Kunal Malikが、ChatGPTによる業務の作り直しを語る事例動画。個人、チーム、全社の3層で考え、個人のスループットが5〜10倍になった例があるという。社内IT agentが問い合わせに即答し、人手の窓口へ文脈付きで引き継ぐ。ソフトウェア棚卸しではChatGPTが約30分類に整理し、3分の1ずつ見直し・継続・保留の助言を出した。必要の約7割は既存ソフトで満たせる見込みで、通常は数か月かかる分析だったと話す。チケット処理のskillも共有している。",
+  "points": [
+    "AIは部分導入では足りず、個人・チーム・全社の3層で工程ごと作り直す考え方を示した",
+    "ChatGPTの利用で、個人のスループットが5〜10倍に増えた例があると述べた",
+    "IT agentは問い合わせに即答し、解決するか、文脈を付けて人の窓口へ回す",
+    "ソフトウェアを約30分類に整理し、約7割の需要は既存ソフトで満たせる見込みを得た",
+    "優先度や SLA 超過に基づき5件を割り当てるticket dispenser skillを、チームで共有している"
+  ],
+  "moments": [
+    {"t": 35, "label": "個人・チーム・全社の3層で考える"},
+    {"t": 50, "label": "IT agentが問い合わせを即時に処理"},
+    {"t": 100, "label": "ソフトウェア棚卸しをChatGPTで評価"},
+    {"t": 160, "label": "ticket dispenser skillの共有"}
+  ],
+  "kind": "case",
+  "topics": ["business", "agents"],
+  "audience": "社内IT業務にAIを導入したい情報システム担当者",
+  "rating": 2,
+  "rating_reason": "社内IT業務の具体例と数値が示される事例だが、手法の詳細は少ない",
+  "entities": ["ChatGPT", "OpenAI", "Kunal Malik", "IT agent", "ticket dispenser skill"],
+  "basis": "transcript"
+}

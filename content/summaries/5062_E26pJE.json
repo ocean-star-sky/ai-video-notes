@@ -1,0 +1,28 @@
+{
+  "id": "5062_E26pJE",
+  "title_ja": "Copilotのスキルとエージェントで作業を再利用する",
+  "tldr": "GitHub Copilotで、ブログ公開の手順をスキル化し、rubber duckエージェントでの確認やマーケットプレイス活用までを実演する。",
+  "summary": "学生向け連載の第7回。Kaleb ColeとKurt Emrichが、ポートフォリオサイトのブログ投稿を題材に、Copilotのエージェントスキル、エージェントペルソナ、プラグイン、マーケットプレイスを説明する。メモから下書きを作り、rubber duckエージェントに批評させ、HTML化してGitHubへ公開する手順を手動で行ってから、create blogスキルに変換する。新しいセッションで再利用し、マーケットプレイスから履歴書とサイトの同期スキルも導入して使う。",
+  "points": [
+    "スキルは手順をまとめたskill.mdを含むフォルダで、フォルダごと共有できる。ペルソナは役割や思考の姿勢を定める",
+    "rubber duckエージェントは前提を信用しない立場で、下書きの穴や誤りを指摘する。最初の確認に向くと説明する",
+    "手動で行った下書き、批評、HTML化、公開の流れを、そのまま「create blog」スキルとして作成させた",
+    "スキルは、関連する依頼をすれば明示せずとも使われる場合がある。スラッシュ指定でも呼び出せる",
+    "スキルはリポジトリ単位とグローバル単位があり、マーケットプレイスの導入スキルは全リポジトリで使える"
+  ],
+  "moments": [
+    {"t": 75, "label": "エージェントスキルとは何か"},
+    {"t": 220, "label": "rubber duckエージェントで下書きを批評"},
+    {"t": 424, "label": "手動の流れをスキルに変換する"},
+    {"t": 572, "label": "新セッションでcreate blogを再利用"},
+    {"t": 903, "label": "プラグインマーケットプレイスの追加"},
+    {"t": 1050, "label": "履歴書同期スキルでサイトを更新"}
+  ],
+  "kind": "tutorial",
+  "topics": ["coding", "agents", "howto"],
+  "audience": "Copilotのスキルやエージェントを使い始めたい学生や初学者",
+  "rating": 2,
+  "rating_reason": "スキル作成から再利用までを一通り実演する入門向けで、有用だが内容は基本的",
+  "entities": ["GitHub Copilot", "agent skill", "skill.md", "rubber duck agent", "plugin marketplace", "Kaleb Cole", "Kurt Emrich"],
+  "basis": "transcript"
+}

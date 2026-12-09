@@ -1,0 +1,24 @@
+{
+ "id": "DOm7VDEPcI0",
+ "title_ja": "MAI-Voice-2の紹介",
+ "tldr": "Microsoft AIが、表現力と自然さを高めた音声合成モデルMAI-Voice-2を紹介する23秒の動画。",
+ "summary": "Microsoftによる23秒の紹介動画。概要欄は、MAI-Voice-2を同社がこれまでに作った中で最も表現力があり自然に聞こえるテキスト読み上げモデルと説明し、詳細は公式ニュースへ誘導している。字幕は無く、映像の内容は入力から確認できないため、概要欄の範囲に限った要約となる。",
+ "points": [
+  "MAI-Voice-2は同社がこれまでに作った中で最も表現力のある音声合成モデルと説明",
+  "詳細は概要欄のmicrosoft.aiニュース記事に掲載されている"
+ ],
+ "moments": [],
+ "kind": "promo",
+ "topics": [
+  "models"
+ ],
+ "audience": "Microsoftの音声合成モデルの新作を把握したい人",
+ "rating": 1,
+ "rating_reason": "23秒のティザーで字幕も無く、仕様などの情報が無い",
+ "entities": [
+  "MAI-Voice-2",
+  "Microsoft AI",
+  "text-to-speech"
+ ],
+ "basis": "description"
+}

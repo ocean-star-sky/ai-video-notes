@@ -1,0 +1,23 @@
+{
+  "id": "YJIBPHqHznU",
+  "title_ja": "TypeScript・Chakra・.NET・VS Codeをオープンソース化した経緯",
+  "tldr": "Amanda Silverが、MicrosoftでのオープンソースをjQuery対応からTypeScript、Chakraまで振り返る短い談話。",
+  "summary": "Microsoft DeveloperのAmanda Silverが、自身のキャリアの大きな部分を占めるオープンソース化の歩みを語る。始まりはASP.NETによるjQueryの再配布で、その後TypeScriptを開発者コミュニティの支持を得るため公開した。承認に約6か月かかったTypeScriptに対し、数年後のChakraはけた違いに短い期間で承認され、社内の文化変化を示すと述べる。.NETやVisual Studio Codeも同様で、開発者向け製品は公開の場で作るほど支持者が増え良くなると結ぶ。",
+  "points": [
+    "オープンソースの始まりは、ASP.NETがjQueryを再配布して開発者の利便を図ったことだった",
+    "TypeScriptはJavaScriptコミュニティの支持を得るため公開が必須とされ、承認に約6か月かかった",
+    "数年後のChakra公開の承認は、TypeScriptより桁違いに短く、社内の文化変化を表すと説明した",
+    "開発者向け製品は公開の場で作るほどファンが増え、製品も良くなるというのが彼女の考え方"
+  ],
+  "moments": [
+    {"t": 30, "label": "TypeScript公開の承認に約6か月かかった話"},
+    {"t": 62, "label": "Chakraの承認は桁違いに速く、文化が変わった"}
+  ],
+  "kind": "talk",
+  "topics": ["coding"],
+  "audience": "開発者向け製品のオープンソース戦略に関心がある人",
+  "rating": 1,
+  "rating_reason": "約1分半の短い談話で、具体的な手順や数値は少なく経緯の概観にとどまる",
+  "entities": ["Amanda Silver", "TypeScript", "Chakra", ".NET", "Visual Studio Code", "jQuery"],
+  "basis": "transcript"
+}

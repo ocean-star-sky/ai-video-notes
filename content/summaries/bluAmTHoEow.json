@@ -1,0 +1,29 @@
+{
+ "id": "bluAmTHoEow",
+ "title_ja": "Claudeの中でつないだツールが操作可能に",
+ "tldr": "接続したツールがClaude内でインタラクティブになったと告げる、Anthropicの54秒の告知動画。",
+ "summary": "Anthropicの短い告知動画。接続済みのツールがClaudeの中で対話的に使えるようになったと紹介する。概要欄では、Asanaでのプロジェクト管理、Slackでのメッセージ下書き、Amplitudeでのグラフ作成、Figmaでの図の作成を、タブを切り替えずに行えるとしている。字幕はなく、概要欄の情報のみに基づく。",
+ "points": [
+  "接続したツールがClaudeの中で対話的に使えるようになったという告知である",
+  "例としてAsanaでの案件管理、Slackでの下書き、Amplitudeでのグラフ作成が挙げられている",
+  "Figmaでの図の作成も含め、タブを切り替えずに作業できる点が概要欄で強調されている"
+ ],
+ "moments": [],
+ "kind": "promo",
+ "topics": [
+  "agents",
+  "business"
+ ],
+ "audience": "Claudeと外部ツールの連携に関心がある人",
+ "rating": 1,
+ "rating_reason": "字幕がなく、概要欄以上の情報がほぼ得られない短い告知",
+ "entities": [
+  "Claude",
+  "Anthropic",
+  "Asana",
+  "Slack",
+  "Amplitude",
+  "Figma"
+ ],
+ "basis": "description"
+}

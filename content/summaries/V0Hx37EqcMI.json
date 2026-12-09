@@ -1,0 +1,35 @@
+{
+ "id": "V0Hx37EqcMI",
+ "title_ja": "NVIDIA RTX SparkでAdobe Premiereの編集を高速化",
+ "tldr": "RTX Spark搭載の2台のノートPCで、TRT RTX最適化版Premiereの高速化を並べて実演する動画。",
+ "summary": "NVIDIAが、RTX Sparkを搭載した同一のノートPC2台で、標準版とTRT RTX最適化版のAdobe Premiereを並べて比べる。シーン編集検出は最適化版が速く、カット点の修正がしやすい。32ビット浮動小数点GPUパイプラインの新カラーモードは、色補正の操作を実時間で行える。オブジェクトマスクは1クリックで追跡でき、4K 10bit 422 60fpsの複数カメラ素材も、トランスコードやプロキシ無しで同時に再生できると実演する。",
+ "points": [
+  "同一のRTX Sparkノートで、標準版とTRT RTX最適化版のPremiereを比較",
+  "シーン編集検出が最適化版で速く、書き出したクリップのカット点を素早く修正",
+  "32ビット浮動小数点GPUパイプラインにより、色補正がリアルタイムで動く",
+  "オブジェクトマスクは1クリックで被写体を追跡し、従来版より大幅に速い",
+  "4K 10bit 422 60fpsの複数ストリームを、プロキシ無しで同時再生できる"
+ ],
+ "moments": [
+  {
+   "t": 32,
+   "label": "オブジェクトマスクと複数ストリーム再生の実演"
+  }
+ ],
+ "kind": "demo",
+ "topics": [
+  "creative",
+  "infra"
+ ],
+ "audience": "動画編集の高速化を検討するクリエイター",
+ "rating": 2,
+ "rating_reason": "短い製品デモだが、機能ごとの効果が具体的に示される",
+ "entities": [
+  "RTX Spark",
+  "Adobe Premiere",
+  "TensorRT RTX",
+  "NVIDIA",
+  "オブジェクトマスク"
+ ],
+ "basis": "transcript"
+}

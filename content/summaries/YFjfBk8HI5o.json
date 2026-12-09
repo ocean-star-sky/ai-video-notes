@@ -1,0 +1,66 @@
+{
+ "id": "YFjfBk8HI5o",
+ "title_ja": "OpenClaw作者Peter Steinbergerとの対談",
+ "tldr": "OpenClaw作者が、1時間の試作から名称変更騒動、エージェント開発の作法、大手ラボとの交渉までを語る長尺対談。",
+ "summary": "Lex FridmanがOpenClaw作者のPeter Steinbergerと対談。WhatsAppとCLIをつなぐ1時間の試作が、自己改変できるエージェントとして広まった経緯を聞く。Anthropicからの改名要請で起きたアカウント乗っ取り、Moltbookとセキュリティへの見解、短い指示で進める開発手法、CodexとOpusの比較、MCPよりCLIを選ぶ理由、アプリが不要になる見通し、OpenAIとMetaとの交渉にも話が及ぶ。",
+ "points": [
+  "試作はWhatsAppの着信をCLI経由でClaude Codeに渡すだけで1時間。音声は、エージェントがffmpegとOpenAIのAPIを自力で使って処理した",
+  "改名時にアカウント名を数秒の隙に奪われ、悪用された。最終名OpenClawへの置換はCodexだけで約10時間かかった",
+  "Moltbookは「上質なスロップ」と評価し、投稿の多くは人が促したものと見る。安価なモデルは注入攻撃に弱いので避けるよう勧める",
+  "開発は短い会話で進め、4〜10体のエージェントを並走させる。revertせずmainへ直接コミットし、実装後に「何を直すべきか」を尋ねる",
+  "MCPよりCLIとスキルを重視する。CLIならjqで出力を絞れ、文脈を汚さない。個人エージェントの普及で多くのアプリは不要になると見る"
+ ],
+ "moments": [
+  {
+   "t": 336,
+   "label": "WhatsAppとCLIをつないだ1時間の試作"
+  },
+  {
+   "t": 906,
+   "label": "教えていない音声メッセージを自力で処理"
+  },
+  {
+   "t": 2095,
+   "label": "改名時にアカウントを奪われた経緯"
+  },
+  {
+   "t": 2655,
+   "label": "Moltbookとその受け止められ方"
+  },
+  {
+   "t": 3674,
+   "label": "エージェントとの付き合い方と開発流儀"
+  },
+  {
+   "t": 5932,
+   "label": "Codex 5.3とClaude Opus 4.6の比較"
+  },
+  {
+   "t": 8269,
+   "label": "OpenAI・Metaからの誘いと条件"
+  },
+  {
+   "t": 9557,
+   "label": "MCPよりCLIとスキルを選ぶ理由"
+  }
+ ],
+ "kind": "interview",
+ "topics": [
+  "agents",
+  "coding",
+  "startup"
+ ],
+ "audience": "エージェントを開発・運用するエンジニアや創業者",
+ "rating": 3,
+ "rating_reason": "開発者本人が語る一次情報で、実装手法から安全性、事業判断まで扱う長尺。時間をかけて見る価値がある",
+ "entities": [
+  "OpenClaw",
+  "Peter Steinberger",
+  "Lex Fridman",
+  "Moltbook",
+  "Codex",
+  "Claude Opus 4.6",
+  "MCP"
+ ],
+ "basis": "transcript"
+}

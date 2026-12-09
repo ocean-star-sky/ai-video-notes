@@ -1,0 +1,26 @@
+{
+  "id": "sUdEcG824YQ",
+  "title_ja": "NVIDIA GTC Taipei 2026 データセンターパートナー総括",
+  "tldr": "GTC TaipeiでのVera Rubin、Vera CPU、DSXの発表内容と、台湾のシステムパートナーの役割をNVIDIA自身がまとめた動画。",
+  "summary": "NVIDIAによるGTC Taipei 2026の振り返り。Jensen Huangの発言を引き、AIが生成、推論を経てエージェントの段階に入ったと位置づける。GitHubのコミット数が2026年初めに3倍になったことを根拠に挙げる。続いてVera Rubinは量産中でBlackwell比10倍のエージェント処理量、エージェント向けVera CPUは1.8倍高速でAnthropicやOpenAIなどが採用と紹介する。データセンター最適化基盤DSXは電力の過剰確保を最大40%減らせると説明し、Foxconnなど台湾の約150社のパートナーへの謝辞で結ぶ。",
+  "points": [
+    "AIは生成、推論に続いてエージェントの段階に入ったとし、GitHubのコミット数が2026年初めに3倍になった点を根拠にする",
+    "Vera Rubinは量産中で、Blackwell比でエージェント処理量が10倍とされる",
+    "Vera CPUはエージェント向けで、エージェント的ワークフローが1.8倍高速、Anthropic、OpenAI、Oracle、Cohereが採用と述べる",
+    "DSXは電力枠を過剰に確保する運用を最大40%減らし、同じ電力でより多くのGPUを稼働させる",
+    "Foxconn、Quanta、Wistron、ASUSなど台湾の約150社が製造面で支えたと紹介する"
+  ],
+  "moments": [
+    {"t": 99, "label": "エージェントの実利用とGitHubコミットの増加"},
+    {"t": 162, "label": "Vera Rubin: Blackwell比10倍の処理量"},
+    {"t": 194, "label": "エージェント向けVera CPUと採用企業"},
+    {"t": 226, "label": "DSXで電力枠あたりの収益を高める"}
+  ],
+  "kind": "announcement",
+  "topics": ["infra", "agents"],
+  "audience": "AIデータセンター向け計算基盤の動向を追う人",
+  "rating": 2,
+  "rating_reason": "発表の要点を短時間で把握できるが、自社発の総括で詳細な根拠は薄い",
+  "entities": ["NVIDIA Vera Rubin", "Vera CPU", "DSX", "GTC Taipei 2026", "Jensen Huang", "Foxconn", "Blackwell"],
+  "basis": "transcript"
+}

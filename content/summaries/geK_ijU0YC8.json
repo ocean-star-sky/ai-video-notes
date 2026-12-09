@@ -1,0 +1,58 @@
+{
+ "id": "geK_ijU0YC8",
+ "title_ja": "SQL MCP Server：AIエージェントをSQLデータにつなぐ",
+ "tldr": "Microsoftの登壇者が、Data API builder上のSQL MCP Serverで既存DBをAIエージェントへ安全に公開する方法をデモで示す。",
+ "summary": "Microsoftのプリンシパルアーキテクトが、Data API builder(DAB)を基盤にしたSQL MCP Serverを解説する。JSON設定ファイルで公開するテーブル・ビュー・ストアドプロシージャを決め、RBACも掛けられる。モデルはSQLを生成せず、describe entitiesやread recordsなどのツールを呼ぶだけで、クエリはDAB側がパラメータ化して実行する。GitHub CopilotとClaude Opusを使ったデモと、ストアドプロシージャをカスタムツール化して結果が豊かになる例を示す。",
+ "points": [
+  "DABはJSON設定でDBを公開するASP.NETアプリで、REST・GraphQL・MCPを同じ設定から提供する",
+  "モデルにSQLを書かせず、DABが固定のツール経由でパラメータ化クエリを実行する方針を取る",
+  "公開ツールはdescribe entities、read records、aggregate records、create/update/delete、execute entity",
+  "結合はビューかストアドプロシージャで行い、カスタムツール化して説明文を整えると精度が上がる",
+  "設定JSONは手編集せず、DAB CLIかGitHub Copilotで編集することを勧めている"
+ ],
+ "moments": [
+  {
+   "t": 245,
+   "label": "自然言語プロンプトでDBを照会するデモ"
+  },
+  {
+   "t": 547,
+   "label": "Data API builderの仕組みとJSON設定"
+  },
+  {
+   "t": 1308,
+   "label": "設定行の追加でMCPサーバー化できる"
+  },
+  {
+   "t": 2849,
+   "label": "デバッグビューでツール呼び出しを確認"
+  },
+  {
+   "t": 3552,
+   "label": "公開ツール一覧とexecute entity"
+  },
+  {
+   "t": 3826,
+   "label": "ストアドプロシージャをカスタムツール化"
+  }
+ ],
+ "kind": "talk",
+ "topics": [
+  "agents",
+  "coding",
+  "howto"
+ ],
+ "audience": "既存のSQL資産をAIエージェントに安全に公開したい開発者",
+ "rating": 3,
+ "rating_reason": "仕組みから設定、ツール呼び出しの実演、質疑まで含む実務向けの詳しい講演",
+ "entities": [
+  "SQL MCP Server",
+  "Data API builder",
+  "MCP",
+  "GitHub Copilot",
+  "Claude Opus",
+  "AdventureWorks",
+  "Microsoft Agent Framework"
+ ],
+ "basis": "transcript"
+}

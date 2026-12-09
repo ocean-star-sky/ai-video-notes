@@ -1,0 +1,37 @@
+{
+ "id": "fo9WirRIaVs",
+ "title_ja": "Gemini Robotics 2で複数ロボットが協働",
+ "tldr": "Gemini Robotics 2の複数ロボット協調を、ロボットが片付け作業をこなす映像で紹介する。",
+ "summary": "Google DeepMindがGemini Robotics 2のマルチロボット協調を紹介する映像。異なる種類のロボットが通信し、単体では難しい複雑なワークフローを分担すると概要欄にある。字幕ではApolloが洗浄ミットとスプレーを棚へ、おもちゃを青い箱へ片付け、水やりじょうろを灰色の木箱から取る。その後Duoに、工具をキットに入れて閉じ、ビンに戻すよう頼み、Duoが「On it」と応じる。両者の分担作業が映像の中心になっている。映像は約2分で、動作の仕組みの解説はない。",
+ "points": [
+  "異なる種類のロボットが互いに通信して協力する、マルチロボット協調の紹介である",
+  "Apolloが洗浄ミットやスプレー、おもちゃ、じょうろを指示どおりに片付ける",
+  "ApolloがDuoに工具の収納とキットの片付けを頼み、Duoが引き受ける場面がある"
+ ],
+ "moments": [
+  {
+   "t": 6,
+   "label": "Apolloが物を棚や箱へ片付ける"
+  },
+  {
+   "t": 47,
+   "label": "ApolloがDuoに工具の片付けを依頼"
+  }
+ ],
+ "kind": "demo",
+ "topics": [
+  "robotics",
+  "models"
+ ],
+ "audience": "ロボット基盤モデルの協調動作を確認したい研究者・開発者",
+ "rating": 1,
+ "rating_reason": "ロボットの発話が中心で、仕組みや性能の説明は概要欄の数行のみ",
+ "entities": [
+  "Gemini Robotics 2",
+  "Google DeepMind",
+  "Apollo",
+  "Duo",
+  "マルチロボット協調"
+ ],
+ "basis": "transcript"
+}

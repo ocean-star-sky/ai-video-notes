@@ -1,0 +1,20 @@
+{
+  "id": "oXu6JGxW_YM",
+  "title_ja": "法務業界のAI変革: LegoraのJonathan Williams氏",
+  "tldr": "Legora France責任者が、新モデルへの期待と大企業がAI変革に備える際の助言を語る短いインタビュー。",
+  "summary": "RAISE Summit(パリ)でのLegora France責任者Jonathan Williams氏への短いインタビュー。Legoraは法律事務所や企業の法務部向けの法務特化AI企業で、OpenAIのモデルをGPT-4以降ほぼすべて使ってきたと述べる。今後半年は何が起きるか分からない点が楽しみだとし、数万人規模の大企業には、望む将来像と実際の将来像を考え、その差を急いで埋めるよう助言する。顧客には従業員20万人や8万人の企業もあると話す。",
+  "points": [
+    "Legoraは法律事務所や大規模な社内法務チームを顧客とする法務特化のAI企業",
+    "OpenAIのモデルはGPT-4以降、プラットフォームのさまざまな箇所で使ってきたという",
+    "今後6か月で最も楽しみなのは「未知」で、何が起きるか分からないが非常に速く起きると語る",
+    "大企業は資源配分や業務の作り直しで慣性があり、険しい道のりになると述べる"
+  ],
+  "moments": [],
+  "kind": "interview",
+  "topics": ["business", "society"],
+  "audience": "法務分野へのAI導入を検討している企業の担当者",
+  "rating": 1,
+  "rating_reason": "81秒の短い紹介インタビューで、具体的な事例や数値が少ない",
+  "entities": ["Legora", "OpenAI", "Jonathan Williams", "RAISE Summit"],
+  "basis": "transcript"
+}

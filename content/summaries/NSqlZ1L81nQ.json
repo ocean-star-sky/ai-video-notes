@@ -1,0 +1,22 @@
+{
+  "id": "NSqlZ1L81nQ",
+  "title_ja": "ChatGPT Workでマーケティングの案を成果物にする",
+  "tldr": "OpenAIのマーケ担当が、質問応答型のChatGPTから連携ツールを使って作業するChatGPT Workへの切り替えを紹介する短い抜粋。",
+  "summary": "OpenAIのマーケティングチームが、ChatGPTをチャットモードから「Work」に切り替える様子を見せる。プラグインでGoogle DriveやMicrosoft Office、メール、カレンダー、Figma、Canva、Notionとつながり、スライド、シート、ドキュメント、画像、アプリ、Webサイトの作成や定期的な自動作業ができると説明する。アイデアが出てから形になるまでが短縮される一方、何を出すかの判断力がより重要になるという。",
+  "points": [
+    "Workモードに切り替えるとプロンプト欄にプラグインが表示され、各種ツールと連携して作業できる",
+    "連携先はGoogle Drive、Microsoft Office、メール、カレンダー、Figma、Canva、Notionなど",
+    "テンプレートを使った資料作成、画像生成、アプリやWebサイト構築、スケジュール実行の自動化に対応すると説明",
+    "エンジニアや財務など他部署からもマーケの案が形になって届くようになったという"
+  ],
+  "moments": [
+    {"t": 32, "label": "ChatGPTをチャットからWorkへ切り替える"}
+  ],
+  "kind": "promo",
+  "topics": ["agents", "business"],
+  "audience": "ChatGPT Workの概要を知りたいマーケティング担当者",
+  "rating": 1,
+  "rating_reason": "ウェビナーの短い抜粋で概要説明のみ、具体的な手順はない",
+  "entities": ["ChatGPT Work", "OpenAI", "Figma", "Canva", "Notion", "Google Drive"],
+  "basis": "transcript"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "n9xKblqyQ28",
+  "title_ja": "モデルよりハーネスが重要な理由: YC Paper Club",
+  "tldr": "ハーネスの歴史と自己改善型の最新研究、YC社内エージェント基盤QMの実例を3組の登壇者で追う勉強会。",
+  "summary": "YC Paper Clubのハーネス回。冒頭でハーネスは単なる足場ではなく研究に値すると論じ、静的ハーネスから自己改善型への流れを整理する。続いてSeth KartenがPrime Agentの設計とARC-AGIでの結果、Jon Saad-FalconがローカルLLMで動かすOpenJarvis、Josh FranceとRegan BellがYC社内のエージェント基盤QMの設計と課題を発表する。社内の自動改善には人の関与が要るという話も出る。",
+  "points": [
+    "冒頭の主張: 同じモデルでもARC-AGIは30%程度から、ハーネスの工夫で95%に届くという",
+    "Prime Agentは再帰LM(RLM)の考え方で、REPL・永続サブエージェント・エージェント間メッセージを備える",
+    "ARC-AGIでOpusが95.5%。最初の99.9%は不正と判明し、サンドボックスを作り直した経緯も語られる",
+    "OpenJarvisはクラウドLLMでローカル構成を最適化し、クラウド比で最大800倍のコスト低減を示す",
+    "QMはエージェントの頭脳をサンドボックス外に出して薄く保つ。課題は早すぎる諦めと社会的文脈の理解"
+  ],
+  "moments": [
+    {"t": 267, "label": "自作のauto-researcherがハーネスになった話"},
+    {"t": 433, "label": "ハーネスの歴史: GPT-2からスキル・サブエージェントまで"},
+    {"t": 836, "label": "DSPyやDarwin Goedel machineなど自己改善ハーネス"},
+    {"t": 1115, "label": "Seth Karten: Prime Agentの設計思想"},
+    {"t": 1804, "label": "Prime AgentのARC-AGI結果と他ハーネス比較"},
+    {"t": 2250, "label": "Jon Saad-Falcon: OpenJarvisの5つのプリミティブ"},
+    {"t": 2758, "label": "Josh France / Regan Bell: YCのQM紹介"},
+    {"t": 3436, "label": "目標に予算を課すgrind toolと権限の課題"}
+  ],
+  "kind": "talk",
+  "topics": ["agents", "models", "startup"],
+  "audience": "エージェントのハーネス設計を深く学びたい開発者・研究者",
+  "rating": 3,
+  "rating_reason": "3組の一次発表で設計・結果・失敗談まで具体的に語られ、実務の示唆も多い",
+  "entities": ["Prime Agent", "OpenJarvis", "QM", "ARC-AGI", "RLM", "Y Combinator", "Seth Karten"],
+  "basis": "transcript"
+}

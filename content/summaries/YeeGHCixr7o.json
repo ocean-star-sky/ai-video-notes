@@ -1,0 +1,31 @@
+{
+ "id": "YeeGHCixr7o",
+ "title_ja": "Astra for Law：法律実務向けの提供形態",
+ "tldr": "GPT-6 Astraに法務向けの指示と検索インデックスを組み合わせた、OpenAIのAstra for Lawの紹介。",
+ "summary": "OpenAIがGPT-6 Astraを法務向けに整えたAstra for Lawを発表した。概要欄によると、法的分析と文書作成の指示、徹底した作業のための設定、新しいLegal Search Indexを備える。インデックスは米国の判例、制定法、規則、裁判所規則、行政判断を2億3000万超のURLで検索できる。パートナー製26件とコミュニティ製47件のプラグインも用意される。字幕は無い。",
+ "points": [
+  "GPT-6 Astraに法的分析・文書作成の指示と、徹底作業向けの設定を組み合わせる",
+  "Legal Search Indexは米国の判例・法令等を2億3000万超のURLから検索できる",
+  "プラグインはパートナー製26件、コミュニティ製47件（Thomson Reuters、Harvey等）",
+  "当面は選ばれた事務所にTrusted Accessで提供し、API提供は予定"
+ ],
+ "moments": [],
+ "kind": "announcement",
+ "topics": [
+  "business",
+  "models"
+ ],
+ "audience": "法律事務所やリーガルテック企業の担当者",
+ "rating": 2,
+ "rating_reason": "概要欄は具体的な構成と数値を示すが、字幕が無く映像の内容は確認できない",
+ "entities": [
+  "Astra for Law",
+  "GPT-6 Astra",
+  "Legal Search Index",
+  "Thomson Reuters",
+  "Harvey",
+  "Legora",
+  "iManage"
+ ],
+ "basis": "description"
+}

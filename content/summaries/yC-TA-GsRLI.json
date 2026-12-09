@@ -1,0 +1,27 @@
+{
+  "id": "yC-TA-GsRLI",
+  "title_ja": "AzureでつくるエンタープライズAI基盤のエンドツーエンド構成",
+  "tldr": "文書のベクトル検索とRAGを行うAI基盤を、Azureの各サービスでどう構成し、運用と安全性を保つかを説明する講演。",
+  "summary": "Azure MVPのSanaz Eskandari氏が、Cloud Adoption Frameworkに沿ったAIアプリケーションのランディングゾーンとして、パートナーから届く大量の文書を扱う基盤を紹介する。Cosmos DBにベクトルと本文を置き、Azure Functionsが変更フィードで埋め込みを生成し、Container AppsのAPIがRAGで回答する。初期投入と再埋め込みはAKSが担う。API Managementによる統制、マルチリージョン構成、スケーリング、OpenTelemetryでの追跡、ID・ネットワーク・秘密情報管理、検索時のアクセス制御も説明する。",
+  "points": [
+    "文書はCosmos DBに本文・メタデータ・ベクトルを同居させ、変更フィードをAzure Functionsが受けて埋め込みを更新する",
+    "クエリは同じ埋め込みモデルでベクトル化し、上位文書をプロンプトに注入して根拠付きの回答を返す",
+    "API Management経由でFoundryの呼び出しも統制し、レート制限とアクセス制御を一元化する",
+    "可用性はactive-active、active-passive、stampの3パターン。本構成ではactive-passiveが最も低コストと述べる",
+    "セキュリティはprivate endpointやKey Vaultに加え、検索時のアクセス制御、プロンプトインジェクション対策、PII制御も扱う"
+  ],
+  "moments": [
+    {"t": 128, "label": "ベクトル・AIパイプラインの4領域を説明"},
+    {"t": 253, "label": "リファレンスアーキテクチャの全体像"},
+    {"t": 521, "label": "可用性パターンとマルチリージョン構成"},
+    {"t": 635, "label": "コンポーネントごとのスケーリング戦略"},
+    {"t": 747, "label": "AI特有のセキュリティ対策"}
+  ],
+  "kind": "talk",
+  "topics": ["infra", "business", "agents"],
+  "audience": "AzureでRAG基盤を設計するクラウドアーキテクト",
+  "rating": 2,
+  "rating_reason": "構成要素と運用上の論点を一通り押さえた講演だが、実装の詳細や数値は少ない",
+  "entities": ["Azure Cosmos DB", "Azure Functions", "Azure Container Apps", "AKS", "API Management", "Microsoft Foundry", "RAG"],
+  "basis": "transcript"
+}

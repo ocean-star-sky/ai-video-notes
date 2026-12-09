@@ -1,0 +1,26 @@
+{
+  "id": "QhdEJFFaig0",
+  "title_ja": "Gemini Omniの発表（Google I/O 2026基調講演）",
+  "tldr": "Demis HassabisがGoogle I/O 2026で、あらゆる入力から出力を作るGemini Omniと最初のOmni Flashを発表した。",
+  "summary": "Google I/O 2026でDemis Hassabisが、世界モデルへの取り組みの次の一歩としてGemini Omniを発表した。Geminiの知能と生成メディアのモデルを組み合わせ、あらゆる入力から何でも作れるとする。Veo、Nano Banana、Genieの延長で、運動エネルギーや重力のシミュレーションが大きく進んだという。「タンパク質の折りたたみのクレイアニメ解説」を例に示し、会話で動画を編集でき、自撮り動画の場面を変える例も見せた。まず動画から始め、第一弾のOmni Flashは各製品で提供され、Omni Proは後日紹介するという。",
+  "points": [
+    "Gemini Omniは、Geminiの知能と生成メディアのモデルを組み合わせた、あらゆる入力から作れる新モデルとされる",
+    "運動エネルギーや重力など物理のシミュレーションが、大きく進んだと説明した",
+    "タンパク質の折りたたみを解説するクレイアニメ動画を、短い指示から作る例を示した",
+    "会話の言葉で動画を編集でき、自撮り動画の場面を変えたり要素を足したりできる",
+    "第一弾はGemini Omni Flashで各製品に提供し、Omni Proは後日紹介する"
+  ],
+  "moments": [
+    {"t": 36, "label": "世界モデルとGemini Omniの発表"},
+    {"t": 106, "label": "クレイアニメ解説の生成例"},
+    {"t": 136, "label": "会話で動画を編集する機能"},
+    {"t": 225, "label": "Omni Flashの提供開始とOmni Proの予告"}
+  ],
+  "kind": "announcement",
+  "topics": ["models", "creative"],
+  "audience": "Googleの最新の生成モデルの方向性を知りたい人",
+  "rating": 2,
+  "rating_reason": "基調講演の発表部分で方向性は分かるが、仕様や性能の数値は示されない",
+  "entities": ["Gemini Omni", "Gemini Omni Flash", "Demis Hassabis", "Veo", "Nano Banana", "Genie", "Google I/O 2026"],
+  "basis": "transcript"
+}

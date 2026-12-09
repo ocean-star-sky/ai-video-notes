@@ -1,0 +1,28 @@
+{
+  "id": "z1b8DRFwWgo",
+  "title_ja": "GTC SJ 2026: 次世代の知能型手術ロボット",
+  "tldr": "NVIDIAが手術ロボットのデータ中心アーキテクチャ、遅延短縮、手術向け基盤モデル、病院のエージェント化を解説する講演。",
+  "summary": "GTC San Jose 2026のセッション。Mati Azizzian氏は、手術ロボットを独自接続の分散システムからEthernetで結ぶデータ中心設計へ移す案を述べ、Holoscan Sensor Bridgeでセンサー入力をGPUメモリへ直接書き込み、入力から出力までを市販品の最良値約50msから1.2msに縮めたと説明する。Shawn Hoover氏は35組織が参加するOpen-Hデータセット、手術用VLA、Cosmos-H Surgical Simulator、映像トークナイザーを紹介した。後半は手術室を支援する病院内エージェントを扱う。",
+  "points": [
+    "手術ロボットを、Ethernetで全センサーとアクチュエータをつなぐ「車輪付きのデータセンター」型へ移す案を示す。",
+    "従来は最良でも約50msだったイベントから動作までの遅延を、入力をGPUメモリへ直接書く構成で1.2msにしたとする。",
+    "手術ロボットの公開データは約3.5時間のJIGSAWSだけだった。35パートナーのOpen-Hが8種の機体を含む約4TBを公開した。",
+    "Cosmos-H Surgical Simulatorは最初の1フレームとロボットの運動データから映像を生成し、最速版はRTX Pro 6000で約12fps。",
+    "手術の進行を把握し、必要な器具をSPDから運ぶ病院エージェントのブループリントを、Isaac for Healthcareで示した。"
+  ],
+  "moments": [
+    {"t": 62, "label": "手術ロボットの分類と自律レベル"},
+    {"t": 372, "label": "データ中心設計という考え方"},
+    {"t": 764, "label": "遅延を約50msから1.2msに縮める構成"},
+    {"t": 1230, "label": "Open-Hデータセットと手術用VLA"},
+    {"t": 1563, "label": "Cosmos-H手術シミュレーター"},
+    {"t": 1715, "label": "映像トークナイザーと遠隔手術の構想"}
+  ],
+  "kind": "talk",
+  "topics": ["robotics", "science", "infra"],
+  "audience": "医療ロボットやエッジAIの設計に関わる開発者",
+  "rating": 2,
+  "rating_reason": "専門分野に特化した技術講演で、手術ロボット開発者には具体的な数値が有用",
+  "entities": ["NVIDIA", "Holoscan Sensor Bridge", "IGX", "Cosmos-H Surgical Simulator", "Open-H", "Isaac for Healthcare", "GTC"],
+  "basis": "transcript"
+}

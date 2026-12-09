@@ -1,0 +1,23 @@
+{
+ "id": "dPn3GBI8lII",
+ "title_ja": "Claude Opus 4.6の紹介",
+ "tldr": "Anthropicが最上位モデルClaude Opus 4.6を紹介する39秒の短い告知動画。",
+ "summary": "Anthropicによる39秒の紹介動画。概要欄によれば、Claude Opus 4.6はより慎重に計画し、長く作業を続け、より自律的に動くため、やり取りの回数を減らして多くの作業を任せられるという。詳細は公式ブログへの案内となっている。字幕はなく、概要欄のみに基づく。",
+ "points": [
+  "Opus 4.6は計画をより慎重に立て、タスクに長く取り組むと説明されている",
+  "より自律的に動き、往復のやり取りを減らして多くの作業を任せられるとしている"
+ ],
+ "moments": [],
+ "kind": "promo",
+ "topics": [
+  "models"
+ ],
+ "audience": "Claudeの新モデルの位置づけを手早く知りたい人",
+ "rating": 1,
+ "rating_reason": "字幕がなく、概要欄の数行以外に情報がない短いティザー",
+ "entities": [
+  "Claude Opus 4.6",
+  "Anthropic"
+ ],
+ "basis": "description"
+}

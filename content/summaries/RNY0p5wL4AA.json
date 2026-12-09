@@ -1,0 +1,31 @@
+{
+ "id": "RNY0p5wL4AA",
+ "title_ja": "BIO26ヘルスケア特別講演：BioNeMo Agent Toolkit",
+ "tldr": "NVIDIAのBIO26特別講演。AIエージェントに生物・化学の実作業をさせるBioNeMo Agent Toolkitが中心。",
+ "summary": "NVIDIAのBIO26ヘルスケア特別講演（約63分）。概要欄によれば、BioNeMo Agent Toolkitは、AIエージェントが実際の科学ソフトを使い、タンパク質構造の予測、薬剤分子の結合評価、遺伝子配列の解析、次の実験の提案を行えるようにする。Dassault Systèmes、Eli Lilly、Schrödingerなどが採用し、AnthropicとOpenAIも統合を進める。後半はBenchling等のパネル。字幕は無い。",
+ "points": [
+  "BioNeMo Agent Toolkitで、エージェントが科学ソフトを使い生物・化学の実作業を行う",
+  "タンパク質構造予測、薬剤の結合評価、配列解析、次の実験の提案が例に挙がる",
+  "採用企業にDassault Systèmes、Databricks、Eli Lilly、Schrödinger、Snowflake等",
+  "構成は導入、ツールキット紹介、Benchling等3社のパネル（20分頃から）"
+ ],
+ "moments": [],
+ "kind": "announcement",
+ "topics": [
+  "science",
+  "agents"
+ ],
+ "audience": "創薬・ライフサイエンス分野でAI活用を検討する人",
+ "rating": 2,
+ "rating_reason": "約63分の公式講演だが字幕が無く、確認できるのは概要欄の要約と章立てのみ",
+ "entities": [
+  "NVIDIA",
+  "BioNeMo Agent Toolkit",
+  "Eli Lilly",
+  "Schrödinger",
+  "Benchling",
+  "Chai Discovery",
+  "Edison Scientific"
+ ],
+ "basis": "description"
+}

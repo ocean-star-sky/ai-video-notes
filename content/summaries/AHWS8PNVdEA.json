@@ -1,0 +1,58 @@
+{
+  "id": "AHWS8PNVdEA",
+  "title_ja": "MCPの認可はどう進化したか: OAuthから企業管理型まで",
+  "tldr": "MCPのリードメンテナーが、認可仕様が約1年でどう変わったかと、その理由、今後の課題を振り返る。",
+  "summary": "MCPのリードメンテナーDen Delimarskyが、認可仕様の変遷を語る。2025年3月版は各サーバーが自前の認可サーバーを持つ必要があり負担が大きかった。6月版で責務を分け、Protected Resource Metadataで認可先を示せるようにした。次に、登録が煩雑だったDynamic Client Registrationから、URLをクライアントIDとするClient ID Metadata Documentsへ移った。さらにID-JAGに基づくenterprise-managed authorizationで、SSOの一度のサインインで複数サーバーに接続できる。標準に準拠することや、開発者の摩擦を早く把握することを学びとして挙げる。",
+  "points": [
+    "2025年3月版は各サーバーが認可サーバーを持つ必要があり、開発者に認証の専門性を求めてしまった",
+    "6月版で責務を分離し、Protected Resource Metadataで認可サーバーを宣言。トークン発行や登録管理を外部へ任せられる",
+    "Dynamic Client Registrationは、登録の重複や発行元の偽装が課題で、Client ID Metadata Documentsへ置き換わった",
+    "Client ID Metadata Documentsでは、クライアントIDがURLそのもので、ドメインの持ち主だけが内容を公開できる",
+    "enterprise-managed authorizationは、管理者のSSO設定により、各サーバーでの個別のログインと同意を不要にする"
+  ],
+  "moments": [
+    {
+      "t": 63,
+      "label": "2025年3月版: 各サーバーが認可サーバーを持つ問題"
+    },
+    {
+      "t": 243,
+      "label": "6月版で認可サーバーとの責務を分離"
+    },
+    {
+      "t": 490,
+      "label": "Dynamic Client Registrationの課題"
+    },
+    {
+      "t": 705,
+      "label": "Client ID Metadata Documentsの仕組み"
+    },
+    {
+      "t": 828,
+      "label": "enterprise-managed authorizationの登場"
+    },
+    {
+      "t": 1016,
+      "label": "仕様進化から得た5つの学び"
+    }
+  ],
+  "kind": "talk",
+  "topics": [
+    "coding",
+    "safety",
+    "agents"
+  ],
+  "audience": "MCPサーバーに認証・認可を実装する開発者",
+  "rating": 3,
+  "rating_reason": "メンテナー本人が仕様変更の理由と設計判断を順に説明する一次情報",
+  "entities": [
+    "MCP",
+    "OAuth",
+    "Protected Resource Metadata",
+    "Dynamic Client Registration",
+    "Client ID Metadata Documents",
+    "enterprise-managed authorization",
+    "Den Delimarsky"
+  ],
+  "basis": "transcript"
+}

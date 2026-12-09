@@ -1,0 +1,28 @@
+{
+  "id": "SJJBPwlPpww",
+  "title_ja": "AIが希少疾患の診断を助ける：Boston Children's HospitalとOpenAIの研究",
+  "tldr": "Manton CenterとOpenAIの共同研究で、o3 Deep Researchを使い376症例を再解析し、18件の診断につなげた経緯と限界を研究者が語る。",
+  "summary": "OpenAI Forumの対談。Boston Children's HospitalのManton Centerの研究者2人とOpenAIの研究者が、未診断の希少疾患症例をo3 Deep Researchで再解析した研究を説明する。ゲノムデータと症状コードをモデルに渡し、文献根拠付きで候補遺伝子を絞り込み、専門家が検証する流れだ。既知症例で誤りの型を修正して精度を上げた後、376症例で18件の診断を得た。患者の体験談や、誰でも使えるツールの開発計画、視聴者からの質問への回答も含む。",
+  "points": [
+    "未診断の376症例にo3 Deep Researchを適用し、18件の希少疾患の診断につながる根拠が得られた",
+    "約50万行の変異データを数千件に絞った上で、モデルが2〜6個程度の候補を文献根拠付きで提示し、人間の専門家が検証する",
+    "既知症例で誤りの型を伝えて改善を重ね、正答率は80〜90%に上がってから未解決症例に使った",
+    "白斑の症例でモデルが示したS1PR1を文献から裏付け、研究者がゲノム領域の専門家に連絡して追加調査を始めた",
+    "現状は研究チームに依頼が必要で、誰でも安全にデータを上げて使えるツールをOpenAIと構築中。5%の解決にとどまり95%は未解決"
+  ],
+  "moments": [
+    {"t": 99, "label": "患者Stavの診断までの道のり"},
+    {"t": 346, "label": "なぜ診断が長引くのか：遺伝子とデータの規模"},
+    {"t": 976, "label": "研究ワークフローでのAIモデルの役割"},
+    {"t": 1120, "label": "未解決症例の選定とモデルへの入力データ"},
+    {"t": 1488, "label": "白斑の症例でS1PR1を提示した事例"},
+    {"t": 1646, "label": "誰でも使えるツール化と自己紹介の経路"}
+  ],
+  "kind": "interview",
+  "topics": ["science", "models", "society"],
+  "audience": "医療・ゲノム領域でのLLM活用の実例を知りたい人",
+  "rating": 3,
+  "rating_reason": "研究当事者が手法、精度改善の過程、限界を具体的な数字と症例で語る一次情報",
+  "entities": ["OpenAI o3 Deep Research", "Manton Center", "Boston Children's Hospital", "希少疾患", "ゲノム解析", "OpenAI Forum", "S1PR1"],
+  "basis": "transcript"
+}

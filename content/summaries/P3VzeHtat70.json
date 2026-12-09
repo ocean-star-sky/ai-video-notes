@@ -1,0 +1,39 @@
+{
+ "id": "P3VzeHtat70",
+ "title_ja": "自律型AIがチップ・システム設計をどう変えるか",
+ "tldr": "NVIDIAとEDA各社のAIエージェントが、設計から検証、サインオフ、システム設計までを自動化していく様子を紹介する。",
+ "summary": "AIファクトリー向けチップが複雑化するなか、EDAとシステム工学の全工程に自律AIエージェントを入れるという主張を示す紹介映像。Cadenceの自律AIエンジニアはRTL開発を週単位から時間単位に縮め、SynopsysのエージェントはRTLからGDSまでを人の監督下で扱う。SiemensはFuse EDA AI Agentで物理検証を自律化し、NVIDIAはcuDSSやPhysicsNeMoで熱や流体など物理の予測を支える。目標は設計の反復を減らすことだと述べる。",
+ "points": [
+  "Cadenceの自律AIエンジニアは、RTL開発を数週間から数時間に圧縮するとされる",
+  "Synopsys PrimeSim SPICEはNVIDIA GPU上で最大18倍高速にシミュレーションする",
+  "Siemens Fuse EDA AI Agentが、サインオフ段階の物理検証を自律的に行う",
+  "Cadence AuraStack AIが3D-ICパッケージとPCB設計を統合し、cuDSSが積層系の熱収束を加速する"
+ ],
+ "moments": [
+  {
+   "t": 32,
+   "label": "設計・検証・実装に入る各社のEDAエージェント"
+  },
+  {
+   "t": 93,
+   "label": "PhysicsNeMoでチップからシステム設計へ拡張"
+  }
+ ],
+ "kind": "promo",
+ "topics": [
+  "infra",
+  "agents"
+ ],
+ "audience": "半導体設計やEDAへのAI導入に関心がある技術者",
+ "rating": 1,
+ "rating_reason": "2分のPR映像で、各社の機能を列挙するのみで検証や詳細は示されない",
+ "entities": [
+  "NVIDIA PhysicsNeMo",
+  "CUDA-X",
+  "Cadence",
+  "Synopsys",
+  "Siemens EDA",
+  "cuDSS"
+ ],
+ "basis": "transcript"
+}

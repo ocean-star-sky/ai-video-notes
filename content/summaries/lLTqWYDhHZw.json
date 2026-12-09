@@ -1,0 +1,57 @@
+{
+  "id": "lLTqWYDhHZw",
+  "title_ja": "VS Codeだけでエージェントを作り評価まで行う",
+  "tldr": "Foundry ToolkitでVS Code内に注文エージェントを作り、トレースと評価まで進める手順。",
+  "summary": "Microsoft Developerが、VS Codeの拡張Microsoft Foundry Toolkitでカップケーキ店のエージェントを作る流れを示す。Foundryプロジェクトを作成してGPT-5.4を配備し、プロンプトエージェントにカスタムMCPサーバーを接続して注文を試す。トークン消費のトレースを確認した後、Copilotでテストケースを作り、Pytestで4つの評価指標を回して結果を確認する。本番前に観測と評価を整える重要性を結びで強調する。",
+  "points": [
+    "拡張機能からFoundryプロジェクトを作成し、モデルカタログでGPT-5.4を選んで配備する",
+    "プロンプトエージェントに名前、モデル、指示、ツールを設定し、認証なしの遠隔MCPサーバーを接続した",
+    "注文の流れでは、MCPツールが商品一覧、クーポンコード、顧客IDの取得を担う",
+    "会話ごとのトレースで、実行ごとのトークン使用量と、各処理に要した時間を確認できる",
+    "評価はコヒーレンス、タスク遵守、ツール呼び出し精度、関連性の4指標で、Copilotがテストケースを作成する。"
+  ],
+  "moments": [
+    {
+      "t": 43,
+      "label": "Foundryプロジェクトを作成する"
+    },
+    {
+      "t": 70,
+      "label": "モデルカタログからGPT-5.4を配備"
+    },
+    {
+      "t": 137,
+      "label": "カスタムMCPサーバーを接続する"
+    },
+    {
+      "t": 238,
+      "label": "トレースでトークン使用量を確認"
+    },
+    {
+      "t": 271,
+      "label": "4指標のエージェント評価を準備"
+    },
+    {
+      "t": 339,
+      "label": "Pytestで評価を実行し結果を見る"
+    }
+  ],
+  "kind": "tutorial",
+  "topics": [
+    "coding",
+    "agents",
+    "howto"
+  ],
+  "audience": "VS CodeでAIエージェントを試作・評価したい開発者",
+  "rating": 2,
+  "rating_reason": "作成から評価までを通しで追える手順だが、設定の詳細は省略が多い",
+  "entities": [
+    "Microsoft Foundry Toolkit",
+    "VS Code",
+    "GPT-5.4",
+    "MCP",
+    "Pytest",
+    "GitHub Copilot"
+  ],
+  "basis": "transcript"
+}

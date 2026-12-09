@@ -1,0 +1,26 @@
+{
+ "id": "UV_pGEAUZCk",
+ "title_ja": "Project Genie: 水たまりジャンパー",
+ "tldr": "Project Genieで作られた、雨の日の水彩画の世界をピンクのウサギで跳ね回るサンプル世界の紹介。",
+ "summary": "Google DeepMindの20秒の動画。Project Genieはテキストか画像のプロンプトから、遊ぶのと同時にリアルタイムで生成される遊べる世界を作る研究プロトタイプだと概要欄にある。プレイ可能な既成ワールドのギャラリーもあり、この世界では水彩キャンバスの雨の日をピンクのウサギとして跳ね回れる。字幕は無く、概要欄の範囲に限る。",
+ "points": [
+  "Project Genieはテキストか画像から遊べる世界を生成する研究プロトタイプ",
+  "遊びながらリアルタイムで環境が組み上がる点が特徴と概要欄にある",
+  "既成ワールドのギャラリーを遊んだりリミックスしたりできる"
+ ],
+ "moments": [],
+ "kind": "promo",
+ "topics": [
+  "models",
+  "creative"
+ ],
+ "audience": "世界生成モデルの実例を軽く見たい人",
+ "rating": 1,
+ "rating_reason": "20秒の紹介映像で、仕組みや性能の情報はほぼ無い",
+ "entities": [
+  "Project Genie",
+  "Google DeepMind",
+  "world model"
+ ],
+ "basis": "description"
+}

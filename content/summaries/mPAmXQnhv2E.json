@@ -1,0 +1,38 @@
+{
+  "id": "mPAmXQnhv2E",
+  "title_ja": "ChatGPTで小さな事業を大きく育てるATVツアー夫妻",
+  "tldr": "夫婦2人のATVショー事業が、ChatGPTを業務全般に使っている様子を紹介する導入事例。",
+  "summary": "ATV Big Air Tourを11年運営するDerekとLarissa Guetter夫妻が、ChatGPTを日々の運営に使う様子を紹介する。ショー当日の進行表のミニサイト作成、PAシステムの設置方法、売上税率の確認、次のイベントの準備リスト作成などを任せている。デザインやメディアに自信がなかったが、2人では足りない役割をChatGPTが補い、大手とも競えるようになったと語る。家族で回す小さな事業の日常と、その中でのAIの位置づけが短くまとまっている。",
+  "points": [
+    "ATV Big Air Tourは夫婦2人で11年続く事業で、全米の大手興行会社と競っていると語る",
+    "ショー当日の進行表のミニサイト作成やPA設置の手順をChatGPTに尋ねている",
+    "デザインやメディアに自信がなかったが、ChatGPTで不足する約27の役割を埋められると語る",
+    "売上税率の確認や次のイベントの準備リスト作成など、日常の実務も任せている"
+  ],
+  "moments": [
+    {
+      "t": 0,
+      "label": "ショー当日の進行表サイトを依頼"
+    },
+    {
+      "t": 33,
+      "label": "2人体制で足りない役割をChatGPTが補う"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "business",
+    "startup"
+  ],
+  "audience": "少人数の事業でAI活用を検討している経営者",
+  "rating": 1,
+  "rating_reason": "約2分の導入事例PRで、具体的な手順や数値が乏しく情報量が少ない",
+  "entities": [
+    "ChatGPT",
+    "ATV Big Air Tour",
+    "OpenAI",
+    "Derek Guetter",
+    "Larissa Guetter"
+  ],
+  "basis": "transcript"
+}

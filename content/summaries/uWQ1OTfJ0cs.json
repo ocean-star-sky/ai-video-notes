@@ -1,0 +1,28 @@
+{
+  "id": "uWQ1OTfJ0cs",
+  "title_ja": "Harborの開発者に聞く、エージェント評価用の標準形式",
+  "tldr": "HarborとTerminal Benchの開発者が、タスク形式・実行基盤・レジストリ、Terminal Bench 3、マルチステップ対応を語る。",
+  "summary": "Scale AIの2人が、Harborの共同開発者Alex ShawとRyan Martenに話を聞く。Harborは、サンドボックス環境とタスクを記述する形式、ロールアウトを大規模に回すオープンソースのフレームワーク、タスクとデータセットのレジストリで構成される。Terminal Benchからの経緯、標準化の利点、Scaleが採用した理由を話し、飽和し始めたTerminal Bench 2に対して長期・多領域を狙うTerminal Bench 3と、直近に発表されたマルチステップタスクを説明する。",
+  "points": [
+    "Harbor形式は指示・環境・採点の3要素を1つのフォルダにまとめる。採点はプログラムでもLLM判定でもよく、環境はDockerやVMも使える。",
+    "レジストリには約80のデータセットがあり、共通形式により研究者や企業の間でデータをそのまま受け渡せる。",
+    "Scaleは顧客ごとに異なる納品形式を夜間に手作業で整えていたが、Harbor形式の採用で負担が減ったと話す。",
+    "Terminal Bench 2は飽和し始め、Terminal Bench 3は長い作業、GPUや複数コンテナ、ソフトウェア以外の幅広い領域を対象にする。",
+    "マルチステップは、同一コンテナで各ステップに検証を持つ連続タスク。前の作業を踏まえる力や継続学習の測定を狙う。"
+  ],
+  "moments": [
+    {"t": 60, "label": "Harborを構成する3つの要素"},
+    {"t": 150, "label": "Harbor以前のデータ形式の問題"},
+    {"t": 769, "label": "Terminal BenchからHarborが生まれた経緯"},
+    {"t": 1109, "label": "Scaleが採用に至った理由"},
+    {"t": 1507, "label": "Terminal Bench 3の狙い"},
+    {"t": 1911, "label": "マルチステップ機能の説明"}
+  ],
+  "kind": "interview",
+  "topics": ["agents", "coding", "models"],
+  "audience": "エージェント評価やRL用データを作る研究者・開発者",
+  "rating": 2,
+  "rating_reason": "評価基盤の開発者による一次情報として有用だが、対象は専門的",
+  "entities": ["Harbor", "Terminal Bench", "Alex Shaw", "Ryan Marten", "Scale AI", "SWE-bench", "RL environments"],
+  "basis": "transcript"
+}

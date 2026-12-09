@@ -1,0 +1,28 @@
+{
+  "id": "Jpsq_-1kJTo",
+  "title_ja": "NVIDIAは自社AIファクトリーをどう運用するか（第2回）",
+  "tldr": "NVIDIA社内のAIファクトリーの運用実態と、Enterprise Validated Designの考え方、安全なエージェント実行環境を担当者が語る。",
+  "summary": "NVIDIAのKaushik Shirhattiが、Nic BorenszteinとJon Fernandezを迎え、社内AIファクトリーの運用を語る回。リファレンスアーキテクチャがハード層、Enterprise Validated Designがその上のソフト層を担う整理から始まり、オンプレ回帰の理由として規制対応とトークン費用を挙げる。社内ではエージェントを安全に動かすセキュアなワークスペースが数千人に広がり、月4兆トークン、1日2億件の推論リクエストを処理する。チップ設計向けChip Nemoの例や、機密コンピューティングによる将来像にも触れる。",
+  "points": [
+    "Enterprise Validated Designは、Kubernetes上で動くエージェントや推論、観測などの組み合わせを検証済みの構成として示すもの",
+    "オンプレ化の動機は、データ移動を制御できる規制対応と、PoCから本番に進んだ際のトークン予算の2点だと説明する",
+    "社内のセキュアエージェントワークスペースは24時間稼働し、エージェントが自律実行でき、数千人の社員が日常的に使うという",
+    "社内の推論需要は月40%で増え、現在は月4兆トークン、1日2億件超のリクエストを処理している",
+    "Chip Nemoは3年以上開発され、約5000人のハードウェア技術者のほぼ全員が毎日使うと紹介。機密コンピューティングを今後の注目点に挙げる"
+  ],
+  "moments": [
+    {"t": 56, "label": "Enterprise Validated Designとは何か"},
+    {"t": 422, "label": "オンプレ化の理由：規制対応とトークン経済"},
+    {"t": 552, "label": "社内のセキュアエージェントワークスペース"},
+    {"t": 867, "label": "月4兆トークン、1日2億件の規模"},
+    {"t": 1067, "label": "チップ設計向けChip Nemoの事例"},
+    {"t": 1371, "label": "オンプレ向け機密コンピューティングの展望"}
+  ],
+  "kind": "interview",
+  "topics": ["infra", "agents", "business"],
+  "audience": "社内AI基盤やエージェント実行環境の導入を検討する企業のIT担当者",
+  "rating": 2,
+  "rating_reason": "自社運用の数値と設計の考え方が具体的に聞ける。ただしNVIDIA視点の紹介色が強い",
+  "entities": ["NVIDIA", "AI Factory", "Enterprise Validated Design", "Chip Nemo", "OpenShell", "NemoClaw", "Kubernetes", "Confidential Computing"],
+  "basis": "transcript"
+}

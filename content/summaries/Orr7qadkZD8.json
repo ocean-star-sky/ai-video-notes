@@ -1,0 +1,28 @@
+{
+  "id": "Orr7qadkZD8",
+  "title_ja": "プロンプトより仕様書を書く：GitHub Spec Kitの実演",
+  "tldr": "GitHub Spec Kitで、憲章から仕様、計画、タスク、実装まで進めてMCPサーバーを作る流れを示す。",
+  "summary": "クラウドアーキテクトの登壇者が、プロンプト先行の開発は私的で一時的、レビューしにくいと指摘し、仕様を主要な成果物にする進め方を紹介する。GitHub Spec Kitを使い、Microsoft Buildのセッション情報を扱うMCPサーバーを題材に、憲章、機能仕様、技術計画、タスク分割、実装を順に実演する。仕組みはMarkdownとスクリプトで、各文書のレビューが重要だと強調し、最後にMCP Inspectorで動作を確認する。",
+  "points": [
+    "プロンプト先行は結果が読めず、仕様を成果物にして憲章・仕様・計画・タスク・実装の順で進める",
+    "憲章にはデータの根拠づけ、時間への配慮、テスト容易性など、守るべき規則を6つ記述した",
+    "機能仕様には何を作るかだけを書き、TypeScriptやNode.jsなど技術の詳細は計画の段階に分ける",
+    "計画ではバージョン指定を省くとAIが補完するため、最新版が必要なら明記するよう注意している",
+    "小さな実機能で、仕様を先に書き、憲章に数個の規則を置き、成果物を全てレビューするよう勧める"
+  ],
+  "moments": [
+    {"t": 97, "label": "仕様先行の考え方と各段階の役割"},
+    {"t": 267, "label": "題材のMCPサーバーとspecify initの実行"},
+    {"t": 471, "label": "憲章（constitution）の作成"},
+    {"t": 678, "label": "機能仕様と技術計画の段階"},
+    {"t": 963, "label": "タスク生成と実装の実行"},
+    {"t": 1150, "label": "MCP Inspectorで動作確認"}
+  ],
+  "kind": "demo",
+  "topics": ["coding", "agents", "howto"],
+  "audience": "AIコーディングを仕様駆動でチームに導入したい開発者",
+  "rating": 2,
+  "rating_reason": "手順が一通り分かる実演だが、一部は準備済みの出力を見せる構成",
+  "entities": ["GitHub Spec Kit", "GitHub Copilot", "MCP", "Visual Studio Code", "Node.js", "MCP Inspector"],
+  "basis": "transcript"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "QFncbBQl6RM",
+  "title_ja": "Microsoft AIを支える人々",
+  "tldr": "Microsoft AIの社員たちが、責任ある開発や人間中心の超知能への思いを語る短い紹介映像。",
+  "summary": "Microsoft AIの複数の社員が、仕事への姿勢を語るブランド映像。AI業界が速さを競う中で、皆が正しく作ろうとしている点を誇りに挙げる。humanist superintelligenceは人を力づけることだとし、あらゆる声や訛りを理解するAIを目指す話や、動画が自動で字幕化・翻訳され親が見られるという話が出る。82歳の祖母がCopilotと初めて話した場面にも触れる。責任ある開発とは近道をしないことだと述べ、子どもに使わせたい製品を作りたいと結ぶ。",
+  "points": [
+    "Microsoft AIのhumanist superintelligenceを、人を力づけるものと位置づける発言がある",
+    "訛りや背景、識字の有無を問わず、あらゆる声を理解するAIを作りたいという話が出る",
+    "動画が文字起こしと翻訳をされ、ベトナム語の親が見られるという実体験が語られる",
+    "責任ある開発とは近道をしないことで、慎重なやり方で展開すべきだと複数の社員が語る"
+  ],
+  "moments": [
+    {
+      "t": 62,
+      "label": "82歳の祖母がAIと初めて話した場面"
+    }
+  ],
+  "kind": "promo",
+  "topics": [
+    "society",
+    "models"
+  ],
+  "audience": "Microsoft AIの開発姿勢や雰囲気を知りたい人",
+  "rating": 1,
+  "rating_reason": "社員の談話をつないだ短い映像で、製品や技術の具体的な情報がほとんどない",
+  "entities": [
+    "Microsoft AI",
+    "Copilot",
+    "humanist superintelligence"
+  ],
+  "basis": "transcript"
+}

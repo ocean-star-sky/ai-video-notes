@@ -1,0 +1,29 @@
+{
+ "id": "CNM6Mmqrfeg",
+ "title_ja": "NVIDIA Spectrum-X Ethernet Photonicsが本格量産入り",
+ "tldr": "NVIDIAがAI工場向けのSpectrum-X Ethernet Photonicsの量産開始を伝え、レーザー数や消費電力の改善を挙げる。",
+ "summary": "NVIDIAの1分13秒の動画。概要欄によれば、ギガワット規模のAI工場には専用設計のネットワークが必要で、Spectrum-X Ethernet Photonicsは次世代のスケールアウト用ネットワーク基盤として全面量産に入った。レーザー数は4分の1、消費電力は5分の1、平均障害間隔は10倍とされ、TSMC、SPIL、Lumentum、TFC、Foxconnが製造を担う。字幕は無く概要欄の範囲に限る。",
+ "points": [
+  "レーザー数は4分の1、消費電力は5分の1、平均障害間隔は10倍と概要欄に記載",
+  "シリコンフォトニクスの製造はTSMC、チップ規模のパッケージと試験はSPIL",
+  "レーザーチップはLumentum、レーザーモジュールの副組立はTFC Communicationが担当",
+  "スイッチシステムの組立はFoxconnが担当する"
+ ],
+ "moments": [],
+ "kind": "announcement",
+ "topics": [
+  "infra"
+ ],
+ "audience": "AIデータセンターのネットワーク構成を調べる人",
+ "rating": 2,
+ "rating_reason": "字幕は無いが、概要欄に数値と製造パートナーが具体的にある",
+ "entities": [
+  "Spectrum-X Ethernet Photonics",
+  "NVIDIA",
+  "TSMC",
+  "Foxconn",
+  "Lumentum",
+  "AI factory"
+ ],
+ "basis": "description"
+}

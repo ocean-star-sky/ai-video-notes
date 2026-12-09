@@ -1,0 +1,26 @@
+{
+  "id": "7Z5Vy9JBANs",
+  "title_ja": "Google I/O 2026: Geminiアプリの刷新とエージェント機能",
+  "tldr": "I/O 2026基調講演のGemini部分。新デザイン、動画生成Omni、Daily BriefとGemini Sparkのエージェント、Mac版を紹介する。",
+  "summary": "Google I/O 2026基調講演のGemini枠。月間利用者が9億人超になったと述べ、3つの更新を示す。1つ目はneural expressiveと呼ぶ新デザインで、生成UIによる応答と、Gemini Liveの地域方言選択が加わる。2つ目は動画の生成・編集を行うGemini Omniで、有料会員向けに提供する。3つ目はエージェントで、受信箱や予定をまとめるDaily Briefと、仕事を任せられるGemini Sparkを紹介する。Sparkはまず信頼できるテスターに提供し、翌週に米国のAI Ultra向けベータを予定する。最後に、音声で操作するMac版アプリをデモし、Gemini 3.5 Flashの提供と3.5 Proの予告で締める。",
+  "points": [
+    "Geminiアプリの月間利用者は9億人超で、230以上の国と地域、70以上の言語で使える",
+    "新デザインneural expressiveは生成UIで応答を構成し、Android、iOS、Webで即日展開する",
+    "Gemini Omniはテキスト、画像、動画の入力から動画を作成・編集でき、AI Plus、Pro、Ultra向けに提供",
+    "Daily Briefは受信箱、予定、タスクを集約して次の行動を提案し、米国のAI Plus、Pro、Ultra向けに開始",
+    "Sparkは作業を任せるエージェントで、承認を求める場面もある。MCP連携で予定に応じた手配も予告した"
+  ],
+  "moments": [
+    {"t": 146, "label": "新デザインneural expressiveの発表"},
+    {"t": 292, "label": "Gemini Omniによる動画の編集と生成"},
+    {"t": 400, "label": "エージェント第一弾Daily Brief"},
+    {"t": 471, "label": "Gemini Sparkのカスタムワークフロー"}
+  ],
+  "kind": "announcement",
+  "topics": ["agents", "creative", "models"],
+  "audience": "Geminiの新機能と提供時期を把握したい利用者",
+  "rating": 2,
+  "rating_reason": "新機能の提供条件が分かる発表パートだが、技術的な掘り下げは少ない",
+  "entities": ["Gemini Spark", "Daily Brief", "Gemini Omni", "Gemini 3.5 Flash", "neural expressive", "Gemini Live", "Google I/O 2026"],
+  "basis": "transcript"
+}

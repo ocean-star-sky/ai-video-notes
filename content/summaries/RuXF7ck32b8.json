@@ -1,0 +1,28 @@
+{
+  "id": "RuXF7ck32b8",
+  "title_ja": "エージェントAI時代のインフラ進化:Vera Rubinの全体像",
+  "tldr": "NVIDIAのIan Buckが、エージェント負荷の重さとVera Rubin、Vera CPU、電力最適化まで含むAIファクトリー設計を語る基調講演。",
+  "summary": "AI Infra Summit 2026でNVIDIAのIan Buckが、エージェントAIが推論の性質をどう変えたかとVera Rubinの構成を説明した。2023年型のチャットに比べ、エージェントは長い文脈、多数のターン、サブエージェント呼び出しで負荷が約100倍に増えるという。SemiAnalysisのベンチマークでAIファクトリーのスループット30倍、最大60倍を示し、Groq 3による高速化、専用のVera CPU、NVLink Fusion、ラック電力を動的に制御するMaxLPSも紹介した。",
+  "points": [
+    "AgentXベンチマークの平均入力は142,000トークンで、エージェントの負荷は2023年型チャットの約100倍に達するとBuckは述べた。",
+    "SemiAnalysisのエージェント向けベンチで、Vera RubinはAIファクトリーのスループットが30倍、条件により最大60倍になると示した。",
+    "Vera CPUは独自Olympusコアで188コア。Signal65の検証でTerminal BenchのCPU側が1.6倍、Perplexityのサンドボックス起動は1.5倍。",
+    "NVLink Fusionで他社のXPUもNVLinkに接続でき、The MatrixやAmazonのAnnapurna Labsが参加していると紹介した。",
+    "MaxLPSはラック電力を動的に制御するソフトで、同じ電力枠でより多くのラックを置き、最大約40%多い計算量を得られると説明した。"
+  ],
+  "moments": [
+    {"t": 362, "label": "エージェント負荷は従来のチャットの約100倍"},
+    {"t": 681, "label": "SemiAnalysisベンチで30倍・最大60倍"},
+    {"t": 887, "label": "Groq 3による大文脈での高速化"},
+    {"t": 951, "label": "Vera CPUとOlympusコアの設計"},
+    {"t": 1335, "label": "NVLink Fusionと提携各社"},
+    {"t": 1472, "label": "データセンターの電力最適化MaxLPS"}
+  ],
+  "kind": "talk",
+  "topics": ["infra", "agents", "models"],
+  "audience": "AIファクトリーやGPU基盤の選定・運用に関わるインフラ担当者",
+  "rating": 2,
+  "rating_reason": "新しいベンチマーク数値を含むが、NVIDIA自身の主張が中心で第三者検証は限定的",
+  "entities": ["Ian Buck", "Vera Rubin", "Groq 3 LPX", "Vera CPU", "NVLink Fusion", "MaxLPS", "SemiAnalysis"],
+  "basis": "transcript"
+}

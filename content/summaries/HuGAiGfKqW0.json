@@ -1,0 +1,38 @@
+{
+ "id": "HuGAiGfKqW0",
+ "title_ja": "AIを授業に取り入れる大学教授の考え",
+ "tldr": "University of RedlandsのSawa Kurotani教授が、AI Modeを使うAIリテラシー講座に込めた狙いを語るGoogleの事例映像。",
+ "summary": "University of RedlandsのSawa Kurotani教授が、次の秋の1年次セミナーでAIリテラシーの講座を開く計画を語る。文化人類学者として、AIはあらゆる面を変えると考えている。授業ではGoogle検索のAI Modeを基盤ツールにする。最新で、出典に基づく信頼できる結果が得られ、使い慣れた検索画面にあるためだという。学生にはAIを近道ではなく、学びを良くする道具として捉えてほしいと述べる。字幕は教授本人の発言で、授業の細かな内容までは語られない。",
+ "points": [
+  "次の秋に行う1年次セミナーで、AIリテラシーを扱う講座を開く予定だと語る",
+  "文化人類学者として、AIは生活のあらゆる面を大きく変えると考えているという",
+  "AI Modeを基盤ツールにする理由は、最新性・出典に基づく結果・使い慣れた画面",
+  "学生には、AIを近道ではなく学びを良くする道具として捉えてほしいと願う"
+ ],
+ "moments": [
+  {
+   "t": 38,
+   "label": "AIリテラシー講座とAI Modeを使う理由"
+  },
+  {
+   "t": 72,
+   "label": "学生にAIを近道にしてほしくない"
+  }
+ ],
+ "kind": "case",
+ "topics": [
+  "society",
+  "howto"
+ ],
+ "audience": "教育現場でAI活用を考える教員や学校関係者",
+ "rating": 2,
+ "rating_reason": "教員本人の考えが分かる導入事例。ただし1分半でGoogle製品の宣伝色が強く、具体的な授業内容は少ない",
+ "entities": [
+  "Sawa Kurotani",
+  "University of Redlands",
+  "AI Mode",
+  "Google Search",
+  "AI literacy"
+ ],
+ "basis": "transcript"
+}

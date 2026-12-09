@@ -1,0 +1,27 @@
+{
+  "id": "nPMbXzJqKmQ",
+  "title_ja": "MCPで動くイベント駆動エージェント：Triggers and Events拡張",
+  "tldr": "MCPの実験的拡張Triggers and Eventsの3配信方式を説明し、地震監視エージェントで実演する。",
+  "summary": "MCPコアメンテナーでAWSのシニアプリンシパルエンジニアが、リクエスト／レスポンス中心のMCPにイベント配信を加える実験的拡張を紹介する。配信方式はpoll、push、webhookの3種。pollはカーソルで続きを取得し、pushは長時間のストリームで配信し、webhookはStandard Webhooksの署名で検証する。USGSの地震フィードを使い、サーバーレスで動くエージェントのデモを見せた。",
+  "points": [
+    "現状のMCPはツールとリソースによる要求応答で、GitHubのPRなどの外部イベントを受けるには独自実装が要る",
+    "pollはカーソルを使い、サーバーが次回の取得間隔を示せる。pushは既存のストリーム上で低遅延に届ける",
+    "webhookはStandard Webhooksに基づき、共有シークレットで署名を検証する。常時稼働するサーバー型向けだ",
+    "デモはUSGSの地震フィードをMCPサーバーが約5分ごとに確認し、webhookからキューを経てエージェントを起動する",
+    "エージェントはS3から会話履歴を復元し、1ターン処理して停止する。顧客ごとにロックし順序を保つ"
+  ],
+  "moments": [
+    {"t": 87, "label": "Triggers and Events拡張の紹介"},
+    {"t": 200, "label": "pull・push・webhookの配信方式"},
+    {"t": 466, "label": "地震監視エージェントのデモ開始"},
+    {"t": 680, "label": "サーバーレスなイベント駆動構成の説明"},
+    {"t": 838, "label": "署名検証とロックなどの詳細"}
+  ],
+  "kind": "talk",
+  "topics": ["agents", "coding", "infra"],
+  "audience": "MCPやイベント駆動のエージェント設計に関心がある開発者",
+  "rating": 2,
+  "rating_reason": "実験段階の仕様と実装例が具体的。ただし本番利用の想定ではない。",
+  "entities": ["MCP", "Triggers and Events", "Standard Webhooks", "USGS", "AWS", "S3", "HMAC"],
+  "basis": "transcript"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "IEpTT48oW5Y",
+ "title_ja": "Tennis（30秒）：ChatGPT Imagesの広告",
+ "tldr": "画像をあらゆる画風に変換できるChatGPT Imagesを紹介する、OpenAIの30秒CM。",
+ "summary": "OpenAIによるChatGPT Imagesの30秒の広告映像。概要欄は、画像を想像できるあらゆる画風に変えられると説明する。字幕は楽曲の歌詞のみで、機能や操作手順を説明する内容ではなく、映像の中身までは確認できない。",
+ "points": [
+  "概要欄の訴求は、手持ちの画像を想像できるあらゆる画風に変換できるという点である",
+  "字幕は楽曲の歌詞のみで、機能の説明や操作手順を示す内容は含まれていない"
+ ],
+ "moments": [],
+ "kind": "promo",
+ "topics": [
+  "creative"
+ ],
+ "audience": "ChatGPT Imagesの訴求内容を知りたい人",
+ "rating": 1,
+ "rating_reason": "30秒のCMで、字幕は歌詞のみ。機能の詳細や実演の情報が無い",
+ "entities": [
+  "ChatGPT Images",
+  "OpenAI",
+  "Tennis (:30)"
+ ],
+ "basis": "description"
+}

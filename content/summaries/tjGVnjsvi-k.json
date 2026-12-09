@@ -1,0 +1,49 @@
+{
+  "id": "tjGVnjsvi-k",
+  "title_ja": "AIファクトリーの中核となるネットワーク: Spectrum-X Ethernet",
+  "tldr": "NVIDIAのシャイナー氏が、AIファクトリーに必要な4種のネットワークとSpectrum-X、CPOの効果を語る対談。",
+  "summary": "650 GroupのAlan Weckelが、NVIDIAネットワーキング担当SVPのGilad Shainerに聞く対談。AIファクトリーにはスケールアップ、スケールアウト、スケールアクロス、コンテキストメモリ用ストレージの各ネットワークが要ると説明する。Spectrum-Xはジッター排除を狙い、実効帯域95%と大規模構成でのゼロ衝突を挙げる。共封止光学（CPO）は光通信の消費電力を約5分の1にし、量産段階に入ったと述べる。",
+  "points": [
+    "AIファクトリーには、スケールアップ（NVLink）、スケールアウト、スケールアクロス、コンテキストメモリ用ストレージの4種のネットワークが必要",
+    "Spectrum-Xはスイッチと SuperNIC を組み合わせた端から端までの設計で、ジッターの排除を第一の目的とする",
+    "最初の大規模導入で実効帯域95%、10万GPU規模でゼロ衝突という結果が報告されたと説明",
+    "スケールアウトの光接続の電力は計算能力の約10%に迫る。CPOは光通信の電力を約5分の1に減らす",
+    "CPOは平均故障間隔も10倍に伸び、今年下半期から顧客のAIファクトリーに入ると述べる"
+  ],
+  "moments": [
+    {
+      "t": 50,
+      "label": "AIファクトリーに必要な4種のネットワーク"
+    },
+    {
+      "t": 580,
+      "label": "共封止光学（CPO）で電力を削減する仕組み"
+    },
+    {
+      "t": 976,
+      "label": "Spectrum-Xの実効帯域とゼロ衝突の実績"
+    },
+    {
+      "t": 1190,
+      "label": "スイッチとNICの両方が要る理由"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "infra",
+    "business"
+  ],
+  "audience": "AIデータセンターのネットワーク設計や投資を検討する技術者",
+  "rating": 2,
+  "rating_reason": "NVIDIA幹部の設計思想と数値が聞けるが、自社製品中心で第三者検証はない",
+  "entities": [
+    "Spectrum-X",
+    "NVLink",
+    "Gilad Shainer",
+    "Alan Weckel",
+    "co-packaged optics",
+    "BlueField",
+    "SuperNIC"
+  ],
+  "basis": "transcript"
+}

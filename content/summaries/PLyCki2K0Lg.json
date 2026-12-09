@@ -1,0 +1,28 @@
+{
+  "id": "PLyCki2K0Lg",
+  "title_ja": "MCPを作り、Linux Foundationへ寄贈する理由",
+  "tldr": "MCP共同開発者のDavid Soria Parraが、誕生の経緯、Linux Foundationへの寄贈理由、批判への答え、今後の計画を語る。",
+  "summary": "AnthropicのStuart RitchieがMCP共同開発者のDavid Soria Parraに聞くインタビュー。MCPはモデルを箱から出して外部ツールにつなぐ標準として、社内の連携需要から生まれた。当初はCSPという名前だった。商標などをLinux Foundation傘下のAgentic AI Foundationへ寄贈する目的は、後から権利を取り上げられない安心を示すこと。セキュリティやコンテキスト肥大への批判には、tool searchやprogrammatic tool callingで応じると述べた。",
+  "points": [
+    "社内ハッカソンでは全員がMCPサーバーを作り、3Dプリンターにつなぐ例もあった。公開後はHacker Newsに3日間載った",
+    "寄贈でトレードマークや法務面が移り、後から権利を取り上げられないと示す。日常の運営体制は変わらない",
+    "Agentic AI FoundationにはAnthropic、Google、Microsoft、Amazon、Bloomberg、Block、Cloudflareが参加する",
+    "コンテキスト肥大は仕様でなく実装の問題とし、tool searchで必要なツールだけ読み込む方法を挙げた",
+    "最初にローカル利用中心で設計した点を悔やみ、今後はtasks、スケール、MCP Appsに取り組む"
+  ],
+  "moments": [
+    {"t": 225, "label": "MCPの始まり：Cloud ConnectからCSP、MCPへ"},
+    {"t": 665, "label": "社内ハッカソンとHacker Newsでの広がり"},
+    {"t": 918, "label": "Linux Foundationへの寄贈の意味"},
+    {"t": 1234, "label": "セキュリティと prompt injection への批判"},
+    {"t": 1470, "label": "コンテキスト肥大とtool searchによる対策"},
+    {"t": 1708, "label": "今後：tasks、スケーリング、MCP Apps"}
+  ],
+  "kind": "interview",
+  "topics": ["agents", "coding", "safety"],
+  "audience": "MCPの設計思想と今後の方向を知りたい開発者",
+  "rating": 3,
+  "rating_reason": "共同開発者本人が経緯、寄贈の狙い、批判への見解を語る一次情報で、実務判断に役立つ",
+  "entities": ["Model Context Protocol", "David Soria Parra", "Linux Foundation", "Agentic AI Foundation", "tool search", "MCP Apps", "Anthropic"],
+  "basis": "transcript"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "bOC3DisEOfg",
+ "title_ja": "開発者向けGPT-6 Astraの紹介",
+ "tldr": "OpenAIのCharlie Guoが、GPT-6 Astraのコンピュータ利用の改善と、Responses APIの非同期ツール呼び出し・ステアリングを紹介する。",
+ "summary": "OpenAIが、知能の高さが重要な課題向けの最新フロンティアモデルGPT-6 Astraを紹介する。Charlie Guoは、曖昧で大きな作業を少ない指示で任せられ、1回目から良い結果が出やすいと述べる。コンピュータ利用ではKritaを操作してゴッホ風の絵を描く例を見せ、3Dモデル生成や資料・文章の読みやすさも向上したとする。Responses APIには、ツール実行中も作業を続ける非同期ツール呼び出しと、実行中に指示を変えられるステアリングが加わる。",
+ "points": [
+  "GPT-6 Astraは、知能の高さが重要な課題向けの最新フロンティアモデルと位置付けられる",
+  "コンピュータ利用が正確で効率的になり、アプリを背景に置いたままスクリーンショットで操作する",
+  "以前のモデルで作った例を再構築し、細部への注意、プロンプト理解、3Dモデル生成が向上したと述べる",
+  "Responses APIに非同期ツール呼び出しとステアリングを追加し、実行中のツールを止めずに指示を変更できる",
+  "AstraはChatGPT、Codex、APIで利用可能で、最も難しい課題での試用を勧めている"
+ ],
+ "moments": [
+  {
+   "t": 35,
+   "label": "Kritaを操作してゴッホ風の絵を描くコンピュータ利用"
+  },
+  {
+   "t": 97,
+   "label": "創造性と知的作業の出力が向上した点"
+  },
+  {
+   "t": 128,
+   "label": "非同期ツール呼び出しの説明"
+  },
+  {
+   "t": 160,
+   "label": "ステアリングで実行中に指示を変更する実演"
+  }
+ ],
+ "kind": "announcement",
+ "topics": [
+  "models",
+  "coding"
+ ],
+ "audience": "OpenAI APIでエージェントを開発する開発者",
+ "rating": 2,
+ "rating_reason": "新モデルの特徴とAPI機能を実演付きで示すが、性能の数値は示されない",
+ "entities": [
+  "GPT-6 Astra",
+  "Responses API",
+  "Codex",
+  "computer use",
+  "Krita",
+  "asynchronous tool calling"
+ ],
+ "basis": "transcript"
+}

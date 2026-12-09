@@ -1,0 +1,28 @@
+{
+  "id": "QLKcF0j6bVA",
+  "title_ja": "GitHub Copilot SDKで自作アプリにAIを組み込む",
+  "tldr": "Copilot SDKの概要と、.NETでの実装、ポッドキャスト用ツールなどのデモ、サンドボックスまでを実演する。",
+  "summary": "MicrosoftのJames氏とKayla氏が、GitHub Copilotと同じエージェント基盤を自作アプリに組み込めるCopilot SDKを紹介する。SDKは1.0で一般提供され、TypeScript、Python、.NET、Go、Java、Rustに対応する。.NETのコンソールアプリでクライアントとセッションを作り、独自ツールの公開、ツール実行の承認、システムメッセージの置き換えを実演した。ポッドキャストのメタデータ生成アプリとログ解析ツールの例、サンドボックスの設定も紹介する。",
+  "points": [
+    "Copilot SDKはGitHub Copilotと同じエージェント基盤を使い、1.0で一般提供。6言語に対応し、オープンソース",
+    "数行でクライアントとセッションを作り、モデル選択、ストリーミング、イベント購読ができる",
+    "独自のAI関数でツールを公開でき、ツール呼び出しには承認用のコールバックを付けられる",
+    "システムメッセージは追加・置き換えが可能で、独自のエージェントとして振る舞わせられる",
+    "プレビューのMXCサンドボックスなどで、ファイルやネットワークのアクセスを細かく制限できる"
+  ],
+  "moments": [
+    {"t": 340, "label": "Copilot SDKの概要とエージェント基盤の説明"},
+    {"t": 1100, "label": "C#でクライアントとセッションを作る実装開始"},
+    {"t": 1724, "label": "ポッドキャスト用の独自ツールを作るデモ"},
+    {"t": 2241, "label": "セキュリティとサンドボックスの選択肢"},
+    {"t": 2640, "label": "ポッドキャストのメタデータ生成アプリの実演"},
+    {"t": 3282, "label": "PowerToys向けログ解析アプリの紹介"}
+  ],
+  "kind": "demo",
+  "topics": ["coding", "agents", "howto"],
+  "audience": "自作アプリにエージェント機能を組み込みたい.NET開発者",
+  "rating": 2,
+  "rating_reason": "実装の流れが分かる実演が中心だが、自動字幕で冗長な部分が多い",
+  "entities": ["GitHub Copilot SDK", ".NET", "MCP", "MXC sandbox", "PowerToys", "Merge Conflict podcast", "Blazor"],
+  "basis": "transcript"
+}

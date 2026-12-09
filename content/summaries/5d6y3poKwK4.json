@@ -1,0 +1,28 @@
+{
+  "id": "5d6y3poKwK4",
+  "title_ja": "Patrick Collison：AI時代にリーン・スタートアップは通用するか",
+  "tldr": "Stripe共同創業者のPatrick Collisionが、Startup School 2026で学び方・起業の判断・AI時代の創業環境をHarj Taggarと語る。",
+  "summary": "YCのStartup School 2026で、Stripe共同創業者のPatrick CollisionがHarj Taggarと対談する。AI時代にも知識を自分の頭に持つ意味があるという考えや、MITを2度中退した経験、公開まで約2年かけたStripeの立ち上げを振り返る。リーン・スタートアップはAIで競争が激しくなり、大胆な出発点が有利かもしれないとも述べる。後半はStripeのデータから、新規事業の数が前年比で約2倍になり、成功率も改善しているという見方を示す。",
+  "points": [
+    "知識はキャッシュのようなもので、エージェントに聞くより頭に持つ方が速い。自身は今も文章を自分で書くと述べる",
+    "MITを2度中退したが、大学を楽しめるなら卒業して害はなく、中退の代償は小さいと助言する",
+    "Stripeは公開まで約2年かかったが、2010年1月から本番の顧客がおり、毎月顧客を増やして現実から学び続けた",
+    "AI時代はリーン型の小さな隙間が埋まりやすく、他社と相関しない大胆な出発点の方が有利かもしれないと語る",
+    "Stripeでは新規事業数が前年比ほぼ2倍で過去最大の伸び。中央値の事業も好調で、権力の集中より多数の勝者を見込む"
+  ],
+  "moments": [
+    {"t": 129, "label": "知識を頭に持つ価値を「キャッシュ」に例える"},
+    {"t": 341, "label": "MITを2度中退した経験と大学の意義"},
+    {"t": 796, "label": "Stripeを始めた日と初期の本番顧客"},
+    {"t": 1050, "label": "AI時代にリーン・スタートアップは有効か"},
+    {"t": 1352, "label": "AIラボに事業が踏み潰される不安への見方"},
+    {"t": 1508, "label": "Stripeのデータが示す新規事業の増加"}
+  ],
+  "kind": "interview",
+  "topics": ["startup", "society", "business"],
+  "audience": "AI時代の起業や学び方に迷っている学生・創業者",
+  "rating": 3,
+  "rating_reason": "創業者本人の判断と自社データに基づく見立てが具体的で、起業を考える人に示唆が多い",
+  "entities": ["Patrick Collison", "Stripe", "Y Combinator", "Harj Taggar", "Startup School", "Stripe Atlas", "lean startup"],
+  "basis": "transcript"
+}

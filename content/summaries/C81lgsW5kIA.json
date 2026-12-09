@@ -1,0 +1,27 @@
+{
+  "id": "C81lgsW5kIA",
+  "title_ja": "FastMCPとPrefabで作るMCPアプリ: チャット内の操作画面",
+  "tldr": "FastMCP作者が、MCP AppsでチャットにUIを埋め込む仕組みと、PythonだけでUIを書けるPrefabの使い方を解説する。",
+  "summary": "FastMCPの作者Jeremiah Lowinによる講演。MCP Appsはツールのメタデータが指すHTML/JSリソースをiframeで表示し、構造化データをそこへ直接渡す仕組みだと説明する。FastMCPの利用者は社内向けサーバーが多く、表、フォーム、グラフが中心になるとみて、Python製のコンポーネントライブラリPrefabを作ったという。デコレータにapp=trueを付けてコンポーネントを返すだけで、並べ替え可能な表や円グラフが出る。ファイルアップロードをUIに任せてトークン消費を避ける例や、アプリがエージェントにツールを公開する新仕様も紹介する。",
+  "points": [
+    "MCP Appsはツールが指すUIリソースをiframeで描画し、構造化データを直接渡す。アプリ側から元のサーバーのツールも呼べる",
+    "FastMCPの利用者は社内向けが多いため、Prefabは表、フォーム、グラフなど情報共有向けの部品に絞った",
+    "PrefabはPythonで書いたUIをJSON経由でReactアプリにし、125以上のコンポーネントを備える",
+    "デコレータにapp=trueを付けて表やグラフを返すだけで、並べ替えや絞り込みができる画面になる",
+    "ファイルのアップロードはアプリ側で行えば、エージェントが中身をトークンで書き出さずに済む"
+  ],
+  "moments": [
+    {"t": 123, "label": "MCP Appsの仕組み: iframeと構造化データ"},
+    {"t": 218, "label": "Prefabを作った理由と設計方針"},
+    {"t": 483, "label": "app=trueと表コンポーネントのコード例"},
+    {"t": 642, "label": "ファイルアップロードをアプリで扱う利点"},
+    {"t": 795, "label": "アプリがツールを公開する新仕様"}
+  ],
+  "kind": "talk",
+  "topics": ["coding", "agents"],
+  "audience": "PythonでMCPサーバーを作る開発者",
+  "rating": 2,
+  "rating_reason": "コード例つきで実装の入口が分かるが、15分で概観にとどまる",
+  "entities": ["FastMCP", "Prefab", "MCP Apps", "Jeremiah Lowin", "Prefect", "Python", "Excalidraw"],
+  "basis": "transcript"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "8FBYm3rcwVI",
+  "title_ja": "Metaのプライバシー対談：リスク管理とコンプライアンスへのAI活用",
+  "tldr": "Metaの個人情報保護責任者とCIPL会長が、規制の複雑化に対する統合的な説明責任と、コンプライアンスの自動化・AI活用を語る。",
+  "summary": "MetaのプライバシーシリーズでErin Egan氏が、同社のグローバルDPO Susan Cooperと、CIPL会長のBojana Bellamyに話を聞く。GDPRやAI、競争、オンライン安全など規制が並行して増えるなか、個別対応ではなく統合的な説明責任が要るという認識を共有する。Metaは2019年のFTC合意後にプログラムを作り直し、プライバシー対応を製品リスク全般へ拡張した。コードへの要件組み込みや、月1500件超の製品レビュー、新法の分析へのAI活用も紹介する。",
+  "points": [
+    "Metaは過去6年で80億ドル超を人員と技術に投じ、プライバシー対応を製品リスク全般のプログラムへ広げたと説明",
+    "Bojanaは規制が並行・重複・衝突する現状を「デジタルの津波」と呼び、統合的な説明責任が必要だと述べる",
+    "データ削除や保持の要件をコードに組み込む「privacy aware infrastructure」で、各チームの実装差と人為ミスを減らす",
+    "製品リスクレビューは月1500件超。AIで繰り返し出る論点を学習させ、リスクと緩和策の特定を支援する構想を語る",
+    "AIは新法の要件分解やギャップ評価にも使えるが、人による監督と難問への集中が前提と強調"
+  ],
+  "moments": [
+    {"t": 133, "label": "GDPR以降の規制環境と議論の出発点"},
+    {"t": 268, "label": "Bojanaが語る規制の乱立と統合的な説明責任"},
+    {"t": 558, "label": "Susanが語るMetaの一元的リスク管理"},
+    {"t": 833, "label": "コンプライアンスの自動化とprivacy aware infrastructure"},
+    {"t": 1050, "label": "他社の自動化動向（評価・データフロー）"},
+    {"t": 1287, "label": "リスクレビューと規制対応へのAI活用"}
+  ],
+  "kind": "interview",
+  "topics": ["safety", "business", "society"],
+  "audience": "AI時代のプライバシー・規制対応体制を整えたい法務・コンプライアンス担当者",
+  "rating": 2,
+  "rating_reason": "規制対応の考え方と自動化の実例は有用だが、自社の取り組み紹介が中心で技術的な詳細は少ない",
+  "entities": ["Meta", "Susan Cooper", "Bojana Bellamy", "Erin Egan", "CIPL", "GDPR", "FTC", "privacy aware infrastructure"],
+  "basis": "transcript"
+}

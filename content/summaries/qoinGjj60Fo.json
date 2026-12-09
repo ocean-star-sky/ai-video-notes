@@ -1,0 +1,62 @@
+{
+  "id": "qoinGjj60Fo",
+  "title_ja": "AlphaGoから10年：AIの転換点を振り返る",
+  "tldr": "AlphaGo対イ・セドル戦から10年、囲碁の手法が科学的発見や現在のAIへどうつながったかを開発者2人が語る対談。",
+  "summary": "Hannah Fryが、AlphaGo開発に関わったThore Graepelと、DeepMindの科学部門を率いるPushmeet Kohliに話を聞く。直感（方策・価値ネットワーク）と探索を組み合わせた仕組み、第37手と第4局の第78手の場面、人間の棋譜を使わないAlphaZeroを振り返る。後半は行列積を探索問題にしたAlphaTensorやAlphaEvolve、検証器の重要性、解釈可能性、LLMと強化学習の関係へ話が進み、AlphaGoの遺産が語られる。",
+  "points": [
+    "AlphaGoは局面を素早く評価する直感（深層学習）と、手を先読みする探索を組み合わせた構成で、人間の打ち方に近いと説明される",
+    "第37手は人間が打つ確率が1万分の1とされた五線の肩つき。当初は誤りと見られたが第2局の勝利で重要な手となった",
+    "AlphaZeroは人間の棋譜なしで自己対局から学び、人間の定石を再発見した後にそれを捨てて、より良い打ち方を見つけた",
+    "AlphaTensorは1969年のStrassenのアルゴリズム以来進展のなかった行列積で、より良い方法を発見。AlphaEvolveは任意のプログラム探索へ拡張",
+    "幻覚と新発見を分けるには検証器が要る。コードのような検証可能な領域でAIは強く、LLM後の今は再び強化学習で人間の知識の先を目指している"
+  ],
+  "moments": [
+    {
+      "t": 382,
+      "label": "AlphaGoの仕組み：速い思考と遅い思考の組み合わせ"
+    },
+    {
+      "t": 1038,
+      "label": "第37手の場面と、その手が持つ意味"
+    },
+    {
+      "t": 1263,
+      "label": "イ・セドルの第78手でAlphaGoが混乱"
+    },
+    {
+      "t": 1644,
+      "label": "人間の棋譜なしで学ぶAlphaZero"
+    },
+    {
+      "t": 2120,
+      "label": "行列積を探索問題にしたAlphaTensor"
+    },
+    {
+      "t": 2497,
+      "label": "幻覚と新発見を分ける検証器の役割"
+    },
+    {
+      "t": 2966,
+      "label": "LLMと強化学習：人間のデータを超える道"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "models",
+    "science",
+    "agents"
+  ],
+  "audience": "AlphaGoから現在のAIや科学応用までの流れを知りたい人",
+  "rating": 3,
+  "rating_reason": "開発当事者による回顧で、強化学習・検証・LLMとの関係まで踏み込んだ内容が濃い",
+  "entities": [
+    "AlphaGo",
+    "AlphaZero",
+    "AlphaTensor",
+    "AlphaEvolve",
+    "Lee Sedol",
+    "Thore Graepel",
+    "Pushmeet Kohli"
+  ],
+  "basis": "transcript"
+}

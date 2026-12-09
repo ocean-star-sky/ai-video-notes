@@ -1,0 +1,35 @@
+{
+ "id": "VihWpoINpgE",
+ "title_ja": "Vera Rubinの経済性: 1メガワット当たりのトークン数",
+ "tldr": "NVIDIAのDion Harrisが、Vera Rubinの実測性能がCoreWeaveで確認されたと伝える短い動画。",
+ "summary": "NVIDIAのDion Harrisが、Vera Rubinプラットフォームの最近の更新内容を紹介する。Vera CPUは従来のx86系に比べコア当たり1.8倍の性能、スケールアップ用NVLinkファブリックスイッチは市販イーサネットの2倍、CoreWeaveの環境ではBlackwell比で電力当たり10倍の性能が測定されたという。予測や推定ではなく実際のシリコンでの測定で、量産段階にあり、エコシステム全体が市場投入の準備を終えていると話す。",
+ "points": [
+  "Vera CPUはx86系システムに比べ、ロード済みコア当たり1.8倍の性能とされる",
+  "スケールアップ用NVLinkファブリックスイッチは市販イーサネットの2倍を示した",
+  "CoreWeaveでBlackwell比10倍の電力当たり性能が実測されたと説明",
+  "予測や推定ではなく実シリコンでの測定で、全面量産に入っていると主張"
+ ],
+ "moments": [
+  {
+   "t": 31,
+   "label": "CoreWeaveでの実測であり量産段階だと説明"
+  }
+ ],
+ "kind": "announcement",
+ "topics": [
+  "infra",
+  "business"
+ ],
+ "audience": "AIインフラの性能と経済性を把握したい担当者",
+ "rating": 2,
+ "rating_reason": "短いが、比較倍率が具体的で測定主体も明示されている",
+ "entities": [
+  "Vera Rubin",
+  "NVIDIA",
+  "CoreWeave",
+  "NVLink",
+  "Vera CPU",
+  "Dion Harris"
+ ],
+ "basis": "transcript"
+}

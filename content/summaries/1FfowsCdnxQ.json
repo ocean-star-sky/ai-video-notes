@@ -1,0 +1,49 @@
+{
+  "id": "1FfowsCdnxQ",
+  "title_ja": "Work IQ・Foundry IQ・Fabric IQで業務エージェントを作る",
+  "tldr": "Copilot Studioで、Work IQ・Foundry IQ・Fabric IQ・Web IQを組み合わせた営業向けエージェントを作るデモ付きセッション。",
+  "summary": "Microsoft MVPのPrashantが、Microsoftスタックの各IQ層の役割とエージェントの基本構成を説明する。Work IQはM365内のデータ、Foundry IQは外部データへのエージェント型検索、Fabric IQは構造化データとオントロジーを担う。後半はCopilot Studioで作った営業ブリーフィングエージェントを使い、売上SQL、製品PDF、Web上の競合情報を横断して答える様子をTeams上で実演する。",
+  "points": [
+    "Work IQはメールや会議などM365内のデータを権限を保ったまま扱い、ユーザーごとの永続メモリも持つ",
+    "Foundry IQのエージェント型検索は、従来のRAGの一回一ソース検索と違い、複数ソースを横断し権限を元データ側で適用する",
+    "Fabric IQのデータエージェントは自然言語の質問をSQLに変換して答え、公開するとMCPサーバーとしても使える",
+    "デモは、売上はFabric、製品PDFはFoundry IQ、競合情報はWeb IQから取り、Teams上の1つのエージェントで回答する"
+  ],
+  "moments": [
+    {
+      "t": 220,
+      "label": "Work IQ・Foundry IQ・Fabric IQの役割分担"
+    },
+    {
+      "t": 355,
+      "label": "従来のRAGとエージェント型検索の違い"
+    },
+    {
+      "t": 737,
+      "label": "営業ブリーフィングエージェントのデモ開始"
+    },
+    {
+      "t": 1327,
+      "label": "Teamsで3種のIQを使い分けて質問する"
+    }
+  ],
+  "kind": "demo",
+  "topics": [
+    "agents",
+    "business",
+    "howto"
+  ],
+  "audience": "社内データ連携エージェントを作るCopilot Studio開発者",
+  "rating": 2,
+  "rating_reason": "構成の整理と実演は分かりやすいが、手順は未公開で入門寄りの内容",
+  "entities": [
+    "Work IQ",
+    "Foundry IQ",
+    "Fabric IQ",
+    "Copilot Studio",
+    "Azure AI Search",
+    "Fabric data agent",
+    "MCP"
+  ],
+  "basis": "transcript"
+}

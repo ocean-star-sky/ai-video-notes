@@ -1,0 +1,28 @@
+{
+  "id": "LvbUFwNtyPI",
+  "title_ja": "COMPUTEX 2026 NVIDIA基調講演：極限の協調設計でAIファクトリーを築く",
+  "tldr": "NVIDIAのKevin Deierlingが、電力からアプリまで5層を協調設計してAIファクトリーを作る考え方を説明した講演。",
+  "summary": "NVIDIAネットワーキング部門SVPのKevin DeierlingがComputex Forumで、データセンターをコストセンターからトークンで収益を生むAIファクトリーへ作り直す必要を説く。Jensen Huangの「5層ケーキ」に沿い、電力ではDSXで負荷を平滑化しGPUを40%多く載せられる点、チップでは7種を協調設計し10倍のトークンを10分の1のコストで出す点を述べる。さらにNVLink 72、共封止光学のSpectrum CPO、エージェント向けストレージCMXとSTXを紹介し、あらゆる業務でエージェント化が進むと結ぶ。",
+  "points": [
+    "ムーアの法則は電力・コスト面で崩れ、GPUによる並列化が必要になったと説明。CPUの役割もGPUを遊ばせないことに変わった",
+    "学習時の電力ピークをDSXで平滑化し、1ギガワットあたりGPUを40%多く配備でき、トークン収益も40%増えると述べる",
+    "Rubin GPU、Vera CPUなど7種のチップの協調設計で、トークン数10倍、1トークンあたりコスト10分の1を実現するという",
+    "Spectrum CPOは光学部品をASIC直近に置き、AIファクトリー全体で数十メガワットの電力を節約できると説明する",
+    "エージェント用に短期記憶のKV cache向けCMXと長期記憶向けSTXを提示し、トークン処理5倍、効率5倍とする"
+  ],
+  "moments": [
+    {"t": 80, "label": "3つの変革とAIファクトリーの位置づけ"},
+    {"t": 477, "label": "5層ケーキの枠組みを紹介"},
+    {"t": 772, "label": "DSXによる電力平滑化で40%多くGPUを配備"},
+    {"t": 896, "label": "7種のチップを協調設計、10倍・10分の1"},
+    {"t": 1259, "label": "Spectrum CPOで電力を節約"},
+    {"t": 1384, "label": "エージェントとCMX・STXの記憶ストレージ"}
+  ],
+  "kind": "talk",
+  "topics": ["infra", "agents", "business"],
+  "audience": "AIデータセンターの構成とNVIDIAの設計思想を押さえたい人",
+  "rating": 2,
+  "rating_reason": "NVIDIA側の主張中心だが、電力から光学、ストレージまで構成要素と数値を短時間で通覧できる",
+  "entities": ["NVIDIA", "Kevin Deierling", "AI factory", "DSX", "Rubin", "Vera CPU", "NVLink", "Spectrum CPO", "Nemotron"],
+  "basis": "transcript"
+}

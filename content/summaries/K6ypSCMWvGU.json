@@ -1,0 +1,48 @@
+{
+  "id": "K6ypSCMWvGU",
+  "title_ja": "コードなしで最初のAIエージェントを作る（Foundryポータル）",
+  "tldr": "Microsoft Foundryのポータルだけで、プロジェクト作成からモデル配備、MCP接続、トレース確認、評価までを行う手順を示す。",
+  "summary": "Microsoft Developerのチュートリアル。ai.azure.comのFoundryポータルで、プロジェクトSparkles Cupcakeを作り、GPT-5.4 miniを配備する。続いてプロンプトエージェントSparklesを作成し、Cupcake store MCPをツールとして追加して、顧客登録と注文をテストする。注文はスタッフ用ダッシュボードにも反映される。その後トレースで会話やツール呼び出し、実行時間、トークン数を確認し、5種類の評価項目を選んで評価を実行して結果を確認する。",
+  "points": [
+    "Foundryの新ポータルでプロジェクトを作ると、Azure側にリソースグループとFoundryリソースが作られる",
+    "GPT-5.4 miniを配備すると、そのままプレイグラウンドが開いて試せる",
+    "プロンプトエージェントは、MCPサーバーを認証なしのデモ設定でツールとして追加できる",
+    "トレースで会話の流れ、ツール呼び出し、実行時間、使用トークン数を確認できる",
+    "評価はツール呼び出し精度やタスク遵守など5項目を選び、各項目の合格率と失敗理由を見る"
+  ],
+  "moments": [
+    {
+      "t": 132,
+      "label": "モデルカタログでGPT-5.4 miniを配備"
+    },
+    {
+      "t": 268,
+      "label": "Cupcake store MCPをツールとして接続"
+    },
+    {
+      "t": 424,
+      "label": "トレースで会話とツール呼び出しを確認"
+    },
+    {
+      "t": 490,
+      "label": "エージェントの評価を作成して実行"
+    }
+  ],
+  "kind": "tutorial",
+  "topics": [
+    "agents",
+    "howto"
+  ],
+  "audience": "Foundryでエージェント開発を試したい開発者",
+  "rating": 2,
+  "rating_reason": "画面操作を一通り追える実践的な入門だが、内容はデモ設定中心",
+  "entities": [
+    "Microsoft Foundry",
+    "GPT-5.4 mini",
+    "MCP",
+    "prompt agent",
+    "traces",
+    "evaluations"
+  ],
+  "basis": "transcript"
+}

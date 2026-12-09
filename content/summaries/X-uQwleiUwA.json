@@ -1,0 +1,27 @@
+{
+  "id": "X-uQwleiUwA",
+  "title_ja": "Copilotに既存エージェントをFoundry流へリファクタさせる",
+  "tldr": "GitHub CopilotにMicrosoft Foundryのスキルを与え、既存エージェントを改善させる手順を示す。",
+  "summary": "Microsoft Developerが、動作はするカップケーキ注文エージェントをGitHub Copilotで見直す流れを示す。Foundry Toolkitのmicrosoft-foundryスキルで根拠を与えると、SDKの版の確認、MCPサーバー直結ではなくFoundryのtoolbox利用、観測性の未設定が指摘される。修正でazure.yamlやmain.pyが変わり、OpenTelemetryを追加し、Agent Inspectorで動作とトレースを確認した。",
+  "points": [
+    "動作するだけでなくベストプラクティスに沿っているかを、Copilotにスキルを与えて点検させる",
+    "指摘は3点で、SDKのバージョン確認、MCP直結からFoundry toolboxへの移行、観測性の未設定だった",
+    "別のGPT系モデルへ切り替えて修正させ、MCPサーバーへのアクセス許可は都度確認される",
+    "変更箇所はazure.yaml、.env、main.pyで、OpenTelemetryの設定とtoolbox利用が加わった",
+    "ローカルのAgent Inspectorで注文を試し、toolbox接続の成功とトレースを確認した"
+  ],
+  "moments": [
+    {"t": 62, "label": "Foundry Toolkitでスキルを追加する"},
+    {"t": 93, "label": "Copilotが3つのベストプラクティスの不足を指摘"},
+    {"t": 137, "label": "別モデルに切り替えて修正を依頼"},
+    {"t": 216, "label": "main.pyなど生成された変更を確認"},
+    {"t": 260, "label": "Agent Inspectorで動作とトレースを検証"}
+  ],
+  "kind": "tutorial",
+  "topics": ["coding", "agents", "howto"],
+  "audience": "Microsoft Foundryでエージェントを作る開発者",
+  "rating": 2,
+  "rating_reason": "既存エージェントの改善手順が具体的で実務の参考になるが、短い実演にとどまる",
+  "entities": ["Microsoft Foundry", "GitHub Copilot", "Foundry Toolkit", "MCP", "OpenTelemetry", "Agent Inspector"],
+  "basis": "transcript"
+}

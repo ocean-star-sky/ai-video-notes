@@ -1,0 +1,27 @@
+{
+  "id": "mJ-7v30gfiU",
+  "title_ja": "Power Apps MCPでM365 Copilotから業務データを扱う",
+  "tldr": "Power AppsのMCP機能で、M365 CopilotからDataverseの業務データを参照し、Claudeでカスタムツールの画面を作る手順を実演する。",
+  "summary": "Power Apps MVPのChristine Floraが、設備保全アプリを題材にPower Apps MCPの使い方を実演した。通常のCopilotではアプリ内のデータが見えないが、アプリをCopilot対応にして宣言型エージェントを作ると、作業指示をライブデータのまま一覧表示できる。さらにKPIカードやタイムラインを出すカスタムツールを作り、VS CodeのClaude CodeとPower Platformスキルで生成したFluent UIのコードを貼り付けて実装する。最後にアプリをダウンロードしてTeamsへ登録する流れと、ライセンスや権限などの前提条件を説明した。",
+  "points": [
+    "アプリ設定でCopilot制御をオンにしてMCPを有効化すると、CRUDなどの組み込みツールとカスタムツールが使えるようになる",
+    "宣言型エージェントを@メンションすると、作業指示をライブデータの一覧で表示し、並べ替えや詳細表示、アプリを開く操作もできる",
+    "カスタムツールはDataverseの項目を選んでJSONを書き出し、Claude Codeのスキルに渡してFluent UIのコードを生成する。今回の生成は約5分",
+    "現時点ではプレビューで、モデル駆動型アプリのみ対応。Power AppsとCopilotのライセンス、カスタマイザー以上の権限が必要"
+  ],
+  "moments": [
+    {"t": 303, "label": "宣言型エージェントで作業指示を表示"},
+    {"t": 395, "label": "KPIとカードを出すカスタムツール"},
+    {"t": 527, "label": "MCPの有効化とカスタムツール作成"},
+    {"t": 740, "label": "VS CodeのClaudeでUIコードを生成"},
+    {"t": 932, "label": "アプリをM365へ登録する手順"},
+    {"t": 1014, "label": "前提条件と対応範囲の説明"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "business", "coding"],
+  "audience": "Power Appsの業務データをCopilotから使いたい開発者",
+  "rating": 2,
+  "rating_reason": "Power Apps MCPの手順を具体的に実演するが、対象はプレビュー機能で範囲が限られる",
+  "entities": ["Power Apps", "MCP", "M365 Copilot", "Dataverse", "Claude Code", "Fluent UI", "Christine Flora"],
+  "basis": "transcript"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "OvLIae4HCeM",
+  "title_ja": "Microsoft AIが新モデル7種を発表：Suleymanの基調講演",
+  "tldr": "Microsoft AIのMustafa Suleymanが、画像・音声・文字起こし・推論・コーディングの7モデルとMayo Clinicとの提携を発表した。",
+  "summary": "Microsoft Build 2026でMicrosoft AI CEOのMustafa Suleymanが、人を置き換えず支える「Humanist Superintelligence」を掲げ、MAIモデル7種を発表した。画像のMAI Image-2.5と音声・文字起こしのモデルに加え、初の推論モデルMAI Thinking-1は35B active parameterのMoEで、SWE Bench Proで53%を記録した。コーディング用のMAI Code-1-Flashは5Bで51%。Maia 200への最適化や、強化学習環境で企業ごとに調整するFrontier Tuning、Mayo Clinicとの医療モデル共同開発も紹介した。",
+  "points": [
+    "MAI Image-2.5は画像編集でNano Banana 2を上回るとし、PowerPointで利用でき、Foundryでも提供する",
+    "MAI Transcribe-1.5は43言語に対応し、競合の主力モデルより5倍速いと主張している",
+    "MAI Thinking-1は35B active parameterのMoEで256kコンテキスト、SWE Bench Proで53%、蒸留は使っていないと述べる",
+    "MAI Code-1-Flashは5BでSWE Bench Pro 51%、VS Codeで展開を始める。モデルはOpenRouterなどでも利用できる",
+    "Maia 200上でGB-200比の性能あたり電力が1.4倍向上し、Mayo Clinicと医療向けフロンティアモデルを共同開発する"
+  ],
+  "moments": [
+    {
+      "t": 135,
+      "label": "MAI ImageとTranscribe、Voiceの発表"
+    },
+    {
+      "t": 255,
+      "label": "初の推論モデルMAI Thinking-1の性能"
+    },
+    {
+      "t": 505,
+      "label": "強化学習環境による企業別チューニング"
+    },
+    {
+      "t": 627,
+      "label": "Mayo Clinicとの医療モデル共同開発"
+    }
+  ],
+  "kind": "announcement",
+  "topics": [
+    "models",
+    "business",
+    "infra"
+  ],
+  "audience": "MicrosoftのモデルやFoundry活用を検討する開発者・企業担当者",
+  "rating": 3,
+  "rating_reason": "新モデル7種の仕様、指標、提供経路がまとまった一次情報の基調講演で、検討に直結する",
+  "entities": [
+    "MAI Thinking-1",
+    "MAI Code-1-Flash",
+    "MAI Image-2.5",
+    "MAI Transcribe-1.5",
+    "Mustafa Suleyman",
+    "Maia 200",
+    "Mayo Clinic"
+  ],
+  "basis": "transcript"
+}

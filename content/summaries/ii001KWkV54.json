@@ -1,0 +1,28 @@
+{
+  "id": "ii001KWkV54",
+  "title_ja": "Azure FunctionsでMCPサーバーを作り、DevOps用ロールバックエージェントを構築する",
+  "tldr": "Azure FunctionsのMCPツール拡張と Microsoft Foundry で、失敗したビルドを検知しロールバックPRを作るDevOpsエージェントを作る。",
+  "summary": "Microsoft Build 2026のライトニングトークの再録。Jonah Anderssonが、.NET 10とAzure Functions MCP拡張を使ったDevOps自動化エージェントを紹介する。Foundry上の推論エージェントが、MCPで接続されたツールエージェントを呼び、直近のデプロイ取得、失敗の診断、ロールバックPR作成を行う。入力検証、承認ポリシー、マネージドIDなどの安全策も説明し、Azure DevOpsで失敗したパイプラインからPRが作られる様子を実演した。",
+  "points": [
+    "構成は2つのエージェント。Foundryの推論エージェントがMCP経由で、Azure Functions上のツールエージェントを呼ぶ",
+    "ツール側は直近デプロイ取得、障害診断、ロールバックPR作成の3メソッドで、MCPツールトリガー属性で公開する",
+    "安全策として入力検証、承認モード(demo/production)、マネージドID、CIゲートの層を設けた",
+    "実演では、失敗したshop APIのビルドから、DBマイグレーションのタイムアウトを原因と示し、ロールバックPR(#3)を作成した",
+    "Flex Consumptionの従量課金やAspire Dashboard、Azure Default Credentialの利用も触れた"
+  ],
+  "moments": [
+    {"t": 701, "label": "推論エージェントとツールエージェントの2層構成"},
+    {"t": 826, "label": "ツール側3メソッド：デプロイ取得・診断・ロールバック"},
+    {"t": 1132, "label": "入力検証・承認ポリシー・IDなどのセキュリティ層"},
+    {"t": 2123, "label": "Azure DevOpsの失敗パイプラインのデモ開始"},
+    {"t": 2309, "label": "エージェントが原因を診断しロールバックPRを作成"},
+    {"t": 2718, "label": "まとめ：MCPツールトリガーと本番利用の要点"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "coding", "howto"],
+  "audience": "Azure/.NETでMCPやエージェントを本番に載せたい開発者",
+  "rating": 2,
+  "rating_reason": "構成からコード、実演まで通しで見られるが、短い講演で深い設計議論は少ない",
+  "entities": ["Azure Functions", "MCP", "Microsoft Foundry", "Microsoft Agent Framework", "Azure DevOps", ".NET 10", "Jonah Andersson"],
+  "basis": "transcript"
+}

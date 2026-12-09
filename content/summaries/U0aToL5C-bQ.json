@@ -1,0 +1,48 @@
+{
+  "id": "U0aToL5C-bQ",
+  "title_ja": "AlphaGenome Atlas: ヒトゲノムの全変異影響の地図",
+  "tldr": "DeepMindがヒトゲノムの全単一塩基変異の影響を予測したAlphaGenome Atlasを研究者の声で紹介する。",
+  "summary": "Google DeepMindが、AlphaGenomeでヒトゲノムの約90億通りの単一塩基変化の影響を予測したAlphaGenome Atlasを紹介する。各変異に単一指標のAVIスコアを付け、約1PBのデータとして公開し、コード不要で使える閲覧サイトも備える。エクセター大学のGareth Hawkes氏らが、候補変異の絞り込みへの期待を語る。なお概要欄は、臨床用途としては未検証だと明記している。今後は、AlphaFoldなど専門モデルを束ねるエージェント構想にも触れる。",
+  "points": [
+    "AlphaGenomeで、ヒトゲノムの考えうる単一塩基変化約90億通りの影響を予測して事前計算した",
+    "AVIスコアは約1万個の予測値を1つの数に集約し、高いほど表現型や疾患に影響しやすい",
+    "データ規模は約1PBで、コードを書かない生物学者向けのゲノムブラウザも提供される",
+    "研究者は変異候補の山を小さくして、見つけやすくする点に価値があると語る",
+    "概要欄は、臨床用途は未検証で、医療上の助言の代わりにならないと明記している"
+  ],
+  "moments": [
+    {
+      "t": 61,
+      "label": "AlphaGenomeが単一変異の影響を予測"
+    },
+    {
+      "t": 93,
+      "label": "AVIスコアで約90億変異を事前計算"
+    },
+    {
+      "t": 125,
+      "label": "約1PBのデータとゲノムブラウザ"
+    },
+    {
+      "t": 186,
+      "label": "他の専門モデルと組むエージェント構想"
+    }
+  ],
+  "kind": "announcement",
+  "topics": [
+    "science",
+    "models"
+  ],
+  "audience": "ゲノム解析や変異の影響予測に関心がある研究者",
+  "rating": 2,
+  "rating_reason": "データ規模とスコアの意図が分かるが、手法や精度の詳細は動画内で語られない",
+  "entities": [
+    "AlphaGenome",
+    "AlphaGenome Atlas",
+    "AVI score",
+    "Google DeepMind",
+    "AlphaFold",
+    "ヒトゲノム"
+  ],
+  "basis": "transcript"
+}

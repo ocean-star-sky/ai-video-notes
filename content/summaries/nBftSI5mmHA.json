@@ -1,0 +1,27 @@
+{
+ "id": "nBftSI5mmHA",
+ "title_ja": "Gemini Robotics 2による全身制御タスク",
+ "tldr": "Gemini Robotics 2がヒューマノイドの上半身だけでなく全身の動きに対応したことを示す動画。",
+ "summary": "Google DeepMindの1分39秒の動画。概要欄によれば、人間の動きに合わせて作られた世界では狭く散らかった場所で手を伸ばし、かがみ、バランスを取る必要がある。従来モデルは上半身で卓上作業を制御したが、Gemini Robotics 2は物理AIを全身の動作へ広げるという。字幕は取得できず、映像の中身は確認できないため概要欄の範囲に限る。",
+ "points": [
+  "従来モデルはヒューマノイドの上半身を制御し、卓上作業を行っていた",
+  "Gemini Robotics 2は物理AIを全身の動作へ広げたと概要欄で説明",
+  "狭く散らかった空間で手を伸ばし、かがみ、バランスを取る動きが題材"
+ ],
+ "moments": [],
+ "kind": "demo",
+ "topics": [
+  "robotics",
+  "models"
+ ],
+ "audience": "ロボット向け基盤モデルの動向を追う人",
+ "rating": 1,
+ "rating_reason": "字幕が無く概要欄も短いため、具体的な成果や数値が分からない",
+ "entities": [
+  "Gemini Robotics 2",
+  "Google DeepMind",
+  "ヒューマノイド",
+  "physical AI"
+ ],
+ "basis": "description"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "iyCUbhpRzvY",
+  "title_ja": "政府のAI導入の実際：カタールMCITとScale AI",
+  "tldr": "カタール通信情報技術省とScale AIの担当者が、政府主導のAI導入体制、安全対策、官民連携の進め方を語る対談。",
+  "summary": "Scale AIのAnas Bairkdarが、カタール通信情報技術省（MCIT）のAmna Al-Kaabiと、Scale AIのRamzi Jabbourに、政府でのAI導入を聞く回。MCITはデジタル・アジェンダ2030の下で、GovAIプログラム、アラビア語LLMのFanar、AIサンドボックスなどを整備したと説明する。Scale AIとは5年契約を結び、方針と監督は政府が握る体制だという。安全面ではhuman in the loop、ガードレール、レッドチーミングを挙げ、長期目標は個別の試行を超えた政府運営への定着とする。",
+  "points": [
+    "MCITはAIを単体の技術でなく国家デジタル戦略の延長と位置づけ、デジタル・アジェンダ2030でAIファーストを掲げると説明する",
+    "Scale AIとの5年契約では、優先順位や規制境界は政府が決め、事業者は技術と実装経験を提供する分担だという",
+    "安全対策としてhuman in the loop、公開サービス向けのガードレール、サンフランシスコの専門家によるレッドチーミングを挙げる",
+    "各ユースケースに研修を組み込み、Alifプログラムで公共部門内にAIの能力を根づかせる方針を語る",
+    "懸念として、AIを友人や相談相手のように擬人化する利用と、その入力データの扱いを挙げている"
+  ],
+  "moments": [
+    {"t": 162, "label": "カタールのデジタル戦略とAIの位置づけ"},
+    {"t": 466, "label": "AI基盤整備：Fanar、データ基盤、AIサンドボックス"},
+    {"t": 831, "label": "官民連携と5年契約の考え方"},
+    {"t": 1016, "label": "安全性：human in the loopとレッドチーミング"},
+    {"t": 1589, "label": "長期的な成功像と予算規模"},
+    {"t": 2058, "label": "AI導入で期待することと懸念"}
+  ],
+  "kind": "interview",
+  "topics": ["society", "business", "safety"],
+  "audience": "公共部門でのAI導入や官民連携の実例を知りたい人",
+  "rating": 2,
+  "rating_reason": "政府側の設計と体制が具体的に語られるが、パートナー企業の番組で実績の検証は乏しい",
+  "entities": ["Scale AI", "MCIT", "Qatar", "GovAI", "Fanar", "Digital Agenda 2030", "Amna Al-Kaabi", "Ramzi Jabbour"],
+  "basis": "transcript"
+}

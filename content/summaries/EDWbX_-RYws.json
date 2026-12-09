@@ -1,0 +1,23 @@
+{
+  "id": "EDWbX_-RYws",
+  "title_ja": "Ultrafastモードのプレビュー: GPT-5.6 Solが最大14倍速",
+  "tldr": "Cerebras採用のAPI新ティア「Ultrafast」で、GPT-5.6 Solが最大14倍速になる点をOpenAI社員の声で紹介。",
+  "summary": "OpenAI APIの新サービスティアUltrafastのプレビュー動画。GPT-5.6 SolをCerebras上で動かし、標準処理より最大14倍速、毎秒最大750トークンを出力する。OpenAIの技術スタッフが、障害調査で原因を探るワークフローや複数システムの並列検索、コーディング中の即時リファクタリングで使う様子を語る。以前1〜2時間かかった調査が10〜15分になった例が挙がる。提供は一部のAPI顧客から始まる。コーディング中も流れを保てると語られる。",
+  "points": [
+    "UltrafastはGPT-5.6 Sol向けの新ティアで、標準比で最大14倍速、毎秒最大750トークン",
+    "セキュリティ調査のワークフローが1〜2時間から10〜15分になり、場合によりほぼリアルタイム",
+    "複数のシステムを同時並行で検索でき、注意を分散させずに同等の品質を得られるという",
+    "利用は一部のAPI顧客に限られ、提供枠は容量の拡大に応じて広げる(概要欄)"
+  ],
+  "moments": [
+    {"t": 0, "label": "障害対応で調査を任せる使い方"},
+    {"t": 30, "label": "調査が1〜2時間から10〜15分に短縮"}
+  ],
+  "kind": "announcement",
+  "topics": ["models", "infra", "coding"],
+  "audience": "OpenAI APIで低遅延の推論を使いたい開発者",
+  "rating": 2,
+  "rating_reason": "具体的な速度と短縮例はあるが、社員の感想が中心で技術的な詳細は少ない",
+  "entities": ["Ultrafast", "GPT-5.6 Sol", "Cerebras", "OpenAI API"],
+  "basis": "transcript"
+}

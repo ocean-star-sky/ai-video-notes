@@ -1,0 +1,40 @@
+{
+ "id": "IE0BmXsIzTI",
+ "title_ja": "Gemini 3 Deep Thinkで2次元半導体の製造を最適化",
+ "tldr": "デューク大学のWang研が、Gemini 3 Deep Thinkで2次元半導体の結晶成長の条件を設計し、目標以上の大きさを得た事例。",
+ "summary": "デューク大学のWang研究室が、Gemini 3 Deep Thinkで2次元半導体の成長条件を設計した事例。目標は100マイクロメートルの結晶で、Deep Thinkの提案レシピで130マイクロメートルを得て、研究室で最高の結果になった。ガス流量や炉の加熱の調整は、専門家でも数週間から数か月かかるという。Deep Thinkは温度の数値だけでなく熱プロファイル全体を示した。研究者はDeep Think APIが機器の自動化を広げると期待する。",
+ "points": [
+  "目標は100マイクロメートルの2次元半導体で、提案レシピにより130マイクロメートルを得た",
+  "この結果は、同研究室でのこれまでで最高の成果だったと研究者本人が述べている",
+  "ガス流量や炉の加熱の調整は、専門家でも最適点の発見に数週間から数か月かかる",
+  "Deep Thinkは温度の数値だけでなく、熱プロファイル全体を提案として提示した",
+  "研究者は、Deep Think APIが現在の多くの機器の自動化への新しい扉を開くと期待する"
+ ],
+ "moments": [
+  {
+   "t": 31,
+   "label": "2次元材料とパラメータ調整の難しさ"
+  },
+  {
+   "t": 64,
+   "label": "熱プロファイル全体を示す提案と今後の展望"
+  }
+ ],
+ "kind": "case",
+ "topics": [
+  "science",
+  "models"
+ ],
+ "audience": "AIを材料科学・研究開発に使いたい研究者",
+ "rating": 2,
+ "rating_reason": "研究者本人が結果を数値で語る具体的な事例。ただし約90秒で、手法の詳細までは語られない",
+ "entities": [
+  "Gemini 3 Deep Think",
+  "Duke University",
+  "Wang Lab",
+  "2D semiconductor",
+  "Deep Think API",
+  "Google DeepMind"
+ ],
+ "basis": "transcript"
+}

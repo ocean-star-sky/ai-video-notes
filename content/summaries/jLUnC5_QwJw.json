@@ -1,0 +1,23 @@
+{
+  "id": "jLUnC5_QwJw",
+  "title_ja": "Agentex解説：企業向けエージェント基盤",
+  "tldr": "Scaleが、複数エージェントの運用負荷を減らすオープンソース基盤Agentexの狙いを紹介する短い解説動画。",
+  "summary": "Scaleのオープンソース基盤Agentexの紹介動画。企業のAIエージェントは単発作業にとどまり、数が増えるほど管理が難しくなるという課題を示す。大規模なAIチームは時間の最大75%を、デプロイや連携などの運用に取られているという。Agentexは、ルーティングや非同期実行などを担う共通の基盤として、F1のコースにたとえて説明される。独自SDKやMCP、OpenAI agents、LangChainなど既存の道具を置き換えず接続する。ログと行動データを集めるテレメトリで改善につなげる。",
+  "points": [
+    "大規模なAIチームは時間の最大75%を、エージェントのデプロイや連携などの運用に費やしていると説明する",
+    "ルーティング、非同期実行、性能面を担う共通基盤で、エージェント間や他アプリとの通信を標準化する",
+    "ScaleのSDK、MCP、OpenAI agents、LangChainなど既存ツールを置き換えず接続する",
+    "開発キットでログに加え利用者の行動データも取得し、エージェントの改善に使う"
+  ],
+  "moments": [
+    {"t": 36, "label": "エージェント運用の基盤Agentexを発表"},
+    {"t": 97, "label": "テレメトリで改善する仕組み"}
+  ],
+  "kind": "promo",
+  "topics": ["agents", "business"],
+  "audience": "複数エージェントの運用基盤を探す企業のAI担当者",
+  "rating": 1,
+  "rating_reason": "約2分の製品PRで、技術的な詳細や実演がなく概念の説明が中心",
+  "entities": ["Agentex", "Scale", "MCP", "OpenAI agents", "LangChain"],
+  "basis": "transcript"
+}

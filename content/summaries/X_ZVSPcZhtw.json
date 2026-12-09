@@ -1,0 +1,58 @@
+{
+  "id": "X_ZVSPcZhtw",
+  "title_ja": "AlphaGo再実装から学ぶ自己対戦・RL・LLMの将来",
+  "tldr": "Eric JangがAlphaGoを一から再実装し、MCTSの仕組みとLLM向けRLの非効率さを対比する。",
+  "summary": "元1X TechnologiesのEric Jangが、Dwarkesh Patelの番組で黒板を使いAlphaGoの構成を一から説明する。囲碁のルール、MCTSとPUCT、方策・価値ネットワーク、探索結果を教師にする自己対戦を順に扱う。後半は方策勾配RLとの分散や情報量の比較、オフポリシー学習の扱い、Claudeを使った自動研究の得意不得意に話が及ぶ。再実装は約1万ドルの計算資源で行い、コードとブログも公開されている。AlphaGoが各手に改善ラベルを与える点が、LLMの学習との対比の軸になる。",
+  "points": [
+    "MCTSは各手に改善済みの教師ラベルを与えるため、勝敗だけで学ぶ方策勾配RLより信号の分散が小さいと説明する",
+    "LLMのRLは語彙10万の初期モデルで正解に当たる確率が極小で、1サンプルあたりの情報量が教師あり学習より少ないと論じる",
+    "10層程度のネットワークが深い探索を近似できる点をAlphaGoの本質的な成果とし、AlphaFoldにも通じると述べる",
+    "Prime Intellectから約1万ドルの提供を受け、最終学習に約3000ドルを使って再現。KataGoが基準になっている",
+    "自動研究ではOpus 4.6/4.7がハイパーパラメータ調整や実験実行は得意だが、次の問いの選択や行き詰まりからの脱出は弱い"
+  ],
+  "moments": [
+    {
+      "t": 486,
+      "label": "MCTSの考え方とUCB・PUCTの解説"
+    },
+    {
+      "t": 1913,
+      "label": "方策・価値ネットワークの構成を説明"
+    },
+    {
+      "t": 3622,
+      "label": "探索結果を教師にする自己対戦の仕組み"
+    },
+    {
+      "t": 6336,
+      "label": "なぜMCTSがLLMで難しいかの議論"
+    },
+    {
+      "t": 7911,
+      "label": "方策勾配RLの情報効率の悪さ"
+    },
+    {
+      "t": 8525,
+      "label": "自動AI研究者が得意なこと・苦手なこと"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "models",
+    "agents",
+    "coding"
+  ],
+  "audience": "強化学習やLLMの学習手法を原理から理解したい研究者・技術者",
+  "rating": 3,
+  "rating_reason": "黒板での丁寧な技術解説に加え、RLの情報効率や自動研究の限界まで踏み込む長尺の濃い対談",
+  "entities": [
+    "AlphaGo",
+    "MCTS",
+    "PUCT",
+    "KataGo",
+    "Eric Jang",
+    "Dwarkesh Patel",
+    "Prime Intellect"
+  ],
+  "basis": "transcript"
+}

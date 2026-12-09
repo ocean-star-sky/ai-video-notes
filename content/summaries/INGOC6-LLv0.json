@@ -1,0 +1,26 @@
+{
+  "id": "INGOC6-LLv0",
+  "title_ja": "Project Glasswing：重要ソフトウェアを守る取り組み",
+  "tldr": "未公開モデルClaude Mythos Previewの脆弱性発見能力と、それを防御側に先に渡すProject Glasswingの狙いを語る。",
+  "summary": "Anthropicが発表したProject Glasswingの紹介映像。コード能力を高めた結果、Claude Mythos Previewはサイバー面でも専門家並みにバグを見つけ、複数の脆弱性を連鎖させた攻撃も組めるという。悪用の恐れがあるため広くは公開せず、重要なコードを担う組織に先に使ってもらい防御を固める。成果として、OpenBSDの27年前からあるクラッシュ脆弱性やLinuxの権限昇格を挙げ、保守担当者が修正済みと述べる。取り組みは数か月から数年続くと語る。",
+  "points": [
+    "Mythos Previewはサイバー特化の訓練ではなく、コード能力の副次的効果で脆弱性発見に強いと説明",
+    "2〜5個の脆弱性を連鎖させて高度な攻撃にできる点と、長期の自律作業に強い点を挙げる",
+    "悪用の恐れから広く公開せず、重要ソフトを担う組織に先行提供して防御側の優位を作る",
+    "OpenBSDで27年存在したサーバーのクラッシュ脆弱性、Linuxの権限昇格を発見し、修正が配布済み",
+    "米国政府関係者にも協力を申し出ており、取り組みは数か月から数年規模の仕事になると語る"
+  ],
+  "moments": [
+    {"t": 93, "label": "Claude Mythos Previewの能力が大きく跳ねたと説明"},
+    {"t": 123, "label": "複数の脆弱性を連鎖させて攻撃を作る能力"},
+    {"t": 155, "label": "広く公開しない理由とGlasswingの発足"},
+    {"t": 219, "label": "OpenBSDとLinuxで見つかった脆弱性の例"}
+  ],
+  "kind": "announcement",
+  "topics": ["safety", "models", "coding"],
+  "audience": "AIとセキュリティの関係を把握したい開発者・セキュリティ担当者",
+  "rating": 2,
+  "rating_reason": "発表の趣旨と事例を短くまとめた一次情報だが、技術的な詳細は少ない",
+  "entities": ["Project Glasswing", "Claude Mythos Preview", "Anthropic", "OpenBSD", "Linux", "脆弱性"],
+  "basis": "transcript"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "VbqaL_eHhKY",
+  "title_ja": "YCのデザイン責任者が見せる、AIを使ったデザインの進め方",
+  "tldr": "YCのEve Bouffardが、コーディングエージェントでPaxelやSOTA Zineなどを作る手順を実例で示す。",
+  "summary": "YC Design Reviewで、デザイン責任者のEve BouffardがAaron Epsteinに制作の流れを見せる。ConductorとPaper Designを主に使い、音声入力で指示を出す。コーディング体験を集計するPaxel、物理誌SOTA Zineのサイト、Startup School 2026のブランディングを例に、調整用の使い捨てツール、会議記録を集めたsoul.md、ムードボードから16案を生成する手法などを紹介した。ボトルネックはソフトではなく想像力だと述べる。",
+  "points": [
+    "Paxelはコーディングの文字起こしを分析して面白い事実を返す実験で、狙いは世の中のエージェント活用の把握だ",
+    "シェーダーの細部調整用に専用モーダルを作り、終われば捨てる。自分用ツールを即席で作る習慣を勧める",
+    "サイトに人間用とエージェント用（Markdown）の表示を用意し、フォームの送信ボタンを「send to an agent」にした",
+    "会議の記録や宣言文をsoul.mdにまとめて文脈の正本とし、Pinterestのムードボードと合わせ16案を一度に生成した",
+    "Startup Schoolでは話者カード、ループ録画の道具、名前と都市入りのチケットを、同じシェーダーで作った"
+  ],
+  "moments": [
+    {"t": 87, "label": "Paxelの狙いと仕組み"},
+    {"t": 315, "label": "シェーダー調整用の使い捨てモーダル"},
+    {"t": 494, "label": "send to an agentの機能要望フォーム"},
+    {"t": 870, "label": "soul.mdを情報の正本にする方法"},
+    {"t": 1020, "label": "ムードボードから16案をワンショット生成"},
+    {"t": 1560, "label": "Startup Schoolの話者カードを自動生成"}
+  ],
+  "kind": "interview",
+  "topics": ["creative", "coding", "howto"],
+  "audience": "AIエージェントを制作ワークフローに取り入れたいデザイナー",
+  "rating": 2,
+  "rating_reason": "具体的な制作例と手法が多いが、特定ツールの使い方に寄っている。",
+  "entities": ["Eve Bouffard", "Aaron Epstein", "Paxel", "SOTA Zine", "Conductor", "Paper Design", "Claude", "soul.md"],
+  "basis": "transcript"
+}

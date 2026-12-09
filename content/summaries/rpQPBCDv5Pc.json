@@ -1,0 +1,26 @@
+{
+  "id": "rpQPBCDv5Pc",
+  "title_ja": "BharatGenがNVIDIA Nemotronでインド向けAIを構築",
+  "tldr": "インドのモデル開発組織BharatGenが、NVIDIAのNemotron/NeMoを使った学習の経緯と公共・教育分野での活用を語る事例動画。",
+  "summary": "BharatGenはIndiaAI Missionの下でモデルを開発する組織で、IIT Bombay主導のコンソーシアムとして始まり、100億パラメータ級までの小型モデルから最大1兆パラメータ級へと対象を広げた。動画では12言語・22言語に対応する音声・テキスト等のモデル発表と、病院・州政府・教育財団との連携が紹介される。学習はMegatronやNemotronから始め、BCMとSlurm、NeMo 2.0による事前学習、NeMo RLによる事後学習を活用したという。マルチノード拡張では効率とスループットの維持が課題で、可観測性が役立ったと述べ、推論面でもNVIDIAと協議中でオープンソースを重視する姿勢を示す。",
+  "points": [
+    "IIT Bombay主導のコンソーシアムから始まり、IndiaAI Missionでは最大1兆パラメータ級のモデル構築を提案した",
+    "12言語・22言語に対応する音声・テキスト等のモデルを発表し、病院や州政府、教育財団と連携している",
+    "事前学習はNeMo 2.0、事後学習はNeMo RL、基盤はBCMとSlurmと、NVIDIAのオープンソース資産を活用した",
+    "マルチノードへの拡張では効率とスループットの維持が課題で、可観測性が重要だったと語る",
+    "推論面でもNVIDIAと協議中で、オープンソースの取り組みを継続して大規模モデルを作る意向を示す"
+  ],
+  "moments": [
+    {"t": 6, "label": "IIT Bombay主導の経緯とIndiaAI Missionへの提案"},
+    {"t": 36, "label": "多言語モデルの発表と医療・教育での連携"},
+    {"t": 96, "label": "MegatronとNemotronで進めた学習の経緯"},
+    {"t": 126, "label": "BCM、Slurm、NeMo 2.0、NeMo RLの活用"}
+  ],
+  "kind": "case",
+  "topics": ["models", "infra", "business"],
+  "audience": "国別・多言語の基盤モデル開発に関心がある技術者",
+  "rating": 2,
+  "rating_reason": "3分の短い事例だが、使用した学習スタックが具体的に挙がる",
+  "entities": ["BharatGen", "NVIDIA Nemotron", "NeMo 2.0", "NeMo RL", "IndiaAI Mission", "IIT Bombay", "Slurm"],
+  "basis": "transcript"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "EV7WhVT270Q",
+  "title_ja": "2026年のAI総括: LLM・中国・スケーリング・AGI",
+  "tldr": "Nathan LambertとSebastian Raschkaが、LLM、中国のオープンモデル、RLVR、スケーリング則、AGI見通しを語る長編対談。",
+  "summary": "Ai2のポスト学習責任者Nathan Lambertと著者のSebastian Raschkaが、Lex Fridmanと約4時間半にわたり2025年のAIを振り返る。DeepSeek以降の中国オープンウェイト勢、主要チャットボットとコーディングツールの使い分け、MoEなどアーキテクチャの連続性、事前学習・RLVR・推論時スケーリングの現状、学習の勧め方、AGI時間軸、広告・買収、ATOMプロジェクト、NVIDIAの行方まで幅広く議論する。ロボティクスや継続学習、長文脈にも触れる。",
+  "points": [
+    "2026年は特定企業が技術を独占せず、差は予算とハードウェアで決まるとの見方で両者が一致する",
+    "RLVRは数学やコードなど検証可能な報酬で試行錯誤を拡大し、推論時スケーリングとツール利用の進歩につながった",
+    "アーキテクチャはGPT-2系から大きく変わらず、MoEやGQAなど小さな改良の積み重ね。進歩の中心は学習手法とデータにある",
+    "RLHFは計算量を増やしても伸びる法則がなく、RLVRは長く回すほど伸びるため、今後の計算配分はRLVR側に寄ると説明する",
+    "AGIの時間軸ではAI 2027の予測が2031年に後ろ倒しされたと紹介し、能力の凹凸ゆえ研究の完全自動化は遠いとの見方を示す"
+  ],
+  "moments": [
+    {"t": 156, "label": "中国と米国のどちらが勝つのかという議論"},
+    {"t": 1712, "label": "オープンウェイトLLMの現状と主要モデルの列挙"},
+    {"t": 2475, "label": "Mixture of Expertsの仕組みの解説"},
+    {"t": 2886, "label": "スケーリング則は健在かという議論"},
+    {"t": 5840, "label": "RLVRとは何か、ポスト学習の最重要点"},
+    {"t": 7087, "label": "初学者向け: LLMをゼロから作る学び方"},
+    {"t": 10783, "label": "AGI・ASIの定義と到来時期の見立て"},
+    {"t": 13787, "label": "米国製オープンモデルを目指すATOMプロジェクト"}
+  ],
+  "kind": "interview",
+  "topics": ["models", "coding", "infra"],
+  "audience": "LLM開発の最前線を技術面から追いたい研究者・エンジニア",
+  "rating": 3,
+  "rating_reason": "4時間超の濃い技術対談で、学習手法から政策・計算基盤まで実務者の知見が多いため",
+  "entities": ["DeepSeek R1", "RLVR", "Mixture of Experts", "Claude Opus 4.5", "gpt-oss-120b", "OLMo 3", "ATOM Project"],
+  "basis": "transcript"
+}

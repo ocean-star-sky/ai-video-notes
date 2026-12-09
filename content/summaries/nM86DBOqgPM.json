@@ -1,0 +1,26 @@
+{
+  "id": "nM86DBOqgPM",
+  "title_ja": "史上最大の電動旅客機が初飛行：Heart Aerospaceの7年",
+  "tldr": "Heart Aerospaceの電動旅客機が初飛行するまでを、YCのGustafがCEOと工場を訪ねて追う。",
+  "summary": "YCのHard Tech回で、Gustaf AlströmerがLAのHeart Aerospace試作工場を訪れ、共同創業者でCEOのAnders Forslundに話を聞く。翼幅約30メートル、離陸重量約11トンの電動機は飛行に約5ドルの電力を使った。後継のES-30はハイブリッドで最大500マイルを飛ぶ。電動モーターの単純さ、短距離路線でのジェットの非効率、LOI、モーター製作、予約受注、資金調達と進めた経緯、予備電力の問題とハイブリッド化を語る。",
+  "points": [
+    "機体は翼幅100フィート、離陸重量2万5000ポンドで、離陸に使う電気代は約5ドル。同種で最大とされる",
+    "ES-30は電池のみで最大125マイル、ハイブリッドで最大500マイル、充電は約30分とされる",
+    "世界の便の半分は2時間未満で、短距離ではジェットの複雑さと地上走行や離着陸の燃料消費が不利になると述べる",
+    "航空会社のLOI、400kWモーターの製作、United Airlinesの予約と進み、物として見せられる成果が資金につながったと語る",
+    "迂回に備える予備電力が電池の約3分の2を占めるため、簡素なターボプロップを足すハイブリッド構成を選んだ"
+  ],
+  "moments": [
+    {"t": 182, "label": "短距離路線でジェット機が非効率な理由"},
+    {"t": 364, "label": "United Airlinesの受注と機体デザインの方針"},
+    {"t": 578, "label": "予備電力の課題とハイブリッドの選択"},
+    {"t": 791, "label": "ニューヨーク州での初飛行"}
+  ],
+  "kind": "interview",
+  "topics": ["startup", "robotics", "business"],
+  "audience": "ハードウェア系スタートアップや電動航空の現況に関心がある人",
+  "rating": 2,
+  "rating_reason": "AIの話題ではないが、創業と開発の経緯が具体的。AI動画としては周辺的。",
+  "entities": ["Heart Aerospace", "Anders Forslund", "Gustaf Alströmer", "Y Combinator", "ES-30", "United Airlines"],
+  "basis": "transcript"
+}

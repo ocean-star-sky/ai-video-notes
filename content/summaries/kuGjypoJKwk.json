@@ -1,0 +1,27 @@
+{
+ "id": "kuGjypoJKwk",
+ "title_ja": "GPT-6 Astra搭載のChatGPT Work",
+ "tldr": "GPT-6 Astraで強化されたChatGPT Workの、資料作成とデスクトップ操作の自動化を紹介する56秒の映像。",
+ "summary": "OpenAIが、ChatGPT WorkがGPT-6 Astraで動くようになったと告知する映像。概要欄によれば、接続したアプリやPCから必要な情報を集め、報告書や資料、分析を、より自然な文章とテンプレートに合う形で作る。許可を得てデスクトップアプリやブラウザを操作し、フォーム入力、記録の更新、会議設定もできる。全有料プランのデスクトップアプリとchatgpt.comで利用可能。字幕は冒頭の依頼文のみ。",
+ "points": [
+  "GPT-6 Astraを、専門業務向けの最良モデルとして位置づけている",
+  "接続したアプリやPCから必要な情報を集め、報告書や資料、分析を作成する",
+  "許可のもとでデスクトップアプリやブラウザを操作し、フォーム入力などを行う",
+  "全ての有料プランで、デスクトップアプリとchatgpt.comから利用できる"
+ ],
+ "moments": [],
+ "kind": "announcement",
+ "topics": [
+  "agents",
+  "business"
+ ],
+ "audience": "ChatGPTを業務で使う利用者や導入担当者",
+ "rating": 2,
+ "rating_reason": "新モデル対応の公式告知で概要欄は具体的。ただし映像自体は短く、実演の詳細は不明",
+ "entities": [
+  "ChatGPT Work",
+  "GPT-6 Astra",
+  "OpenAI"
+ ],
+ "basis": "description"
+}

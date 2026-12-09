@@ -1,0 +1,28 @@
+{
+  "id": "a2DSorZ-LeE",
+  "title_ja": "C# SDKで自作MCPサーバーを作り、Foundryで公開する",
+  "tldr": "MCP C# SDKでツール・プロンプト・リソースを実装し、ローカルからFoundryのリモート構成まで示す。",
+  "summary": "StuartがMCP C# SDKを使い、架空の製紙会社Dunder Mifflinの社員向けMCPサーバーをゼロから作る。NuGetパッケージを追加し、属性を付けたメソッドをツール、プロンプト、リソースとして公開する。mcp.jsonでローカル（標準入出力）接続を設定してGitHub Copilotで動作を確認し、リモートはHTTP指定にする。最後にMicrosoft Foundryのエージェントにリモートサーバーをツールとして接続し、同様に社員一覧を取得する。",
+  "points": [
+    "ツールはAIモデルに処理を実行させる部品で、説明文がモデルの利用判断に使われるため重要",
+    "プロンプトは利用者向けの再利用テンプレートで、実行時に社員数の上限などを入力できる",
+    "リソースは読み取り専用の情報で、未公開の社員ハンドブックを渡すと回答が文書の内容に基づく",
+    "ローカルは標準入出力、リモートはHTTPのトランスポートを使い、mcp.jsonの設定もそれに合わせて変わる",
+    "FoundryのエージェントにリモートMCPサーバーを追加して動作を確認し、TeamsやCopilotへの公開も可能と説明"
+  ],
+  "moments": [
+    {"t": 0, "label": "MCPの概要とサーバーの3つの構成要素"},
+    {"t": 122, "label": "NuGetパッケージ追加とツールの実装"},
+    {"t": 359, "label": "プロンプトとリソースの実装"},
+    {"t": 559, "label": "ローカルサーバーの動作確認"},
+    {"t": 850, "label": "Foundryのリモートエージェント構成"},
+    {"t": 1087, "label": "要点のまとめ"}
+  ],
+  "kind": "tutorial",
+  "topics": ["coding", "agents", "howto"],
+  "audience": "MCPサーバーを自作したいC#・.NET開発者",
+  "rating": 2,
+  "rating_reason": "コードと動作確認が一通り見られる入門向けで、新規性は少ない",
+  "entities": ["MCP", "MCP C# SDK", "Microsoft Foundry", "GitHub Copilot", "Dunder Mifflin", "NuGet", "VS Code"],
+  "basis": "transcript"
+}

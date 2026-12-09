@@ -1,0 +1,28 @@
+{
+  "id": "j9Qr5aUfqNU",
+  "title_ja": "コーディングエージェントのベンチマーク講演4本（Scale AI）",
+  "tldr": "ProgramBench、BranchBench、SWE Atlas、Terminal Bench 3の4つの研究者講演を収めたScale AIのミートアップ。",
+  "summary": "Scale AIのNYCミートアップから、コーディングエージェント評価の4講演。MetaのKilian Lieretは、実行ファイルを一から作り直すProgramBenchを紹介し、最高スコアは200題中2題の1%だと述べた。Columbia大学のEugene Wuは、DBのブランチ機能を測るBranchBenchと、環境の状態を保存・復元するWaypointを説明した。ScaleのMohitはSWE Atlasで質問応答、テスト作成、リファクタリングを評価し、MiguelはTerminal Bench 3の特徴を語った。",
+  "points": [
+    "ProgramBenchは実行ファイルをブラックボックスとして調べ一から再実装させる課題で、解決は200題中2題（約1%）",
+    "BranchBenchはDBのブランチ作成の速さと問い合わせ性能を比較し、ミリ秒単位で分岐できるものと遅いものの差を示した",
+    "Waypointは環境全体の保存・復元で、Terminal Benchの20回試行相当を約6倍速く終えたとする",
+    "SWE Atlasは質問応答・テスト作成・リファクタリングを評価し、複数回の試行で毎回成功する率は一度でも成功する率より低い",
+    "Terminal Bench 3は有償業務を想定した難題で、報酬は0か1の二値、半数超の課題が未解決"
+  ],
+  "moments": [
+    {"t": 400, "label": "ProgramBenchの課題設計と評価方法"},
+    {"t": 521, "label": "ProgramBenchの結果：200題中2題を解決"},
+    {"t": 1288, "label": "BranchBenchでDBのブランチ性能を比較"},
+    {"t": 1471, "label": "環境の状態を保存・復元するWaypoint"},
+    {"t": 2431, "label": "SWE Atlasで見る信頼性と一貫性の差"},
+    {"t": 2554, "label": "Terminal Bench 3の位置づけと特徴"}
+  ],
+  "kind": "talk",
+  "topics": ["coding", "agents", "models"],
+  "audience": "コーディングエージェントの評価方法を知りたい研究者・開発者",
+  "rating": 2,
+  "rating_reason": "4つの最新ベンチを横断できるが、各講演は短く自動字幕で粗い部分もある",
+  "entities": ["ProgramBench", "BranchBench", "SWE Atlas", "Terminal Bench 3", "Scale AI", "Waypoint", "SWE-bench"],
+  "basis": "transcript"
+}

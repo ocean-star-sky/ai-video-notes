@@ -1,0 +1,38 @@
+{
+  "id": "QFxDF30qf_4",
+  "title_ja": "BoxによるGPT-6 Astraの第一印象：税優遇の二重計上を回避",
+  "tldr": "BoxのYashodha Bhavnaniが、GPT-6 Astraが複雑な財務ファイルで税優遇の二重計上を避けた例を語る。",
+  "summary": "OpenAIのRomain Huetが、BoxでAIを率いるYashodha Bhavnaniに話を聞く対談。Boxは利益分析、コスト分析、税優遇構造のファイルを与えた。優遇は2種類あり、一方は利益にすでに反映済みだった。AstraはArgentinaでは2025年のコストを維持し、Brazilでは30%の優遇を適用すると区別した。誤れば20%の優遇を二重に数えコスト全体が狂う場面で、彼女はこの正解を初めて見た例の一つとする。高い判断力と正確さが要る顧客に勧められると期待を示す。",
+  "points": [
+    "Boxは利益分析、コスト分析、税優遇構造の各ファイルをAstraに渡して検証した",
+    "20%の優遇がすでに適用済みの国と、30%を適用すべき国をAstraが見分けた",
+    "誤れば20%の優遇を二重に数え、コスト分析全体が狂う難所だったと説明している",
+    "Bhavnaniはこの種の正解を初めて見た例の一つとし、判断力と正確さが要る顧客に勧めたいと語る"
+  ],
+  "moments": [
+    {
+      "t": 31,
+      "label": "財務ファイルによる検証内容の説明"
+    },
+    {
+      "t": 61,
+      "label": "Argentinaは適用済み、Brazilは30%適用"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "business",
+    "models"
+  ],
+  "audience": "複雑な業務文書にAIを使う企業の導入担当者",
+  "rating": 2,
+  "rating_reason": "具体的な検証例が一つ示される導入事例だが、短く評価の数値は示されない",
+  "entities": [
+    "GPT-6 Astra",
+    "Box",
+    "Yashodha Bhavnani",
+    "Romain Huet",
+    "OpenAI"
+  ],
+  "basis": "transcript"
+}

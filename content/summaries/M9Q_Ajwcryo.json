@@ -1,0 +1,28 @@
+{
+  "id": "M9Q_Ajwcryo",
+  "title_ja": "Copilot StudioとClaude Codeでエージェントを短時間で作る",
+  "tldr": "Claude CodeとCopilot StudioのスキルでAIエージェントを作る手順を、VS Codeを使って実演する。",
+  "summary": "Microsoft MVPのRenatoが、Copilot StudioのエージェントをClaude Code（またはGitHub Copilot CLI）で構築するパターンを紹介する。Copilot Studio拡張機能でエージェントをローカルにクローンし、Microsoft製スキルを導入して、Wordの要件定義書から作成を指示する。変更はVS Codeで確認してポータルへ反映する。エージェントが1つだけなら手作業で足り、複数作る場合に費用対効果が出ると説明し、Open Clawによる自動化にも触れる。",
+  "points": [
+    "前提はClaude CodeかGitHub Copilot CLIのライセンス、VS CodeのCopilot Studio拡張、Copilot Studioのライセンス",
+    "エージェントが1つだけなら手動作成で十分で、複数を繰り返し作る場合にClaude Codeの費用対効果が出る",
+    "ポータルで空のエージェントを作成・公開し、拡張機能でローカルにクローンしてスキルを使う",
+    "要件のWord文書を渡して作成を指示すると、AIがローカルのエージェントファイルを変更し、確認後にポータルへ反映できる",
+    "エージェントフローのXMLもAIに作らせてインポートでき、Open Clawで文書投入からの自動化も可能と紹介"
+  ],
+  "moments": [
+    {"t": 122, "label": "Claude CodeをCopilot Studioで使う理由と費用対効果"},
+    {"t": 400, "label": "前提条件とセットアップの説明"},
+    {"t": 524, "label": "デモ開始、スキルのインストール"},
+    {"t": 700, "label": "エージェントを作成しVS Codeへクローン"},
+    {"t": 920, "label": "要件書からCopilot Studio authorで構築"},
+    {"t": 1046, "label": "変更をポータルへ反映して確認"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "coding", "howto"],
+  "audience": "Copilot Studioで複数のエージェントを作る開発者・PM",
+  "rating": 2,
+  "rating_reason": "実演つきで手順が分かるが、字幕は不明瞭な箇所が多く内容は入門的",
+  "entities": ["Copilot Studio", "Claude Code", "GitHub Copilot CLI", "VS Code", "Open Claw", "Power Automate"],
+  "basis": "transcript"
+}

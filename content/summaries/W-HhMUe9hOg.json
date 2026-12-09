@@ -1,0 +1,48 @@
+{
+  "id": "W-HhMUe9hOg",
+  "title_ja": "ChatGPTとCodexのComputer History機能",
+  "tldr": "デスクトップ操作の履歴を記憶として使うComputer Historyの動作と設定を紹介する。",
+  "summary": "OpenAIがChatGPTデスクトップ版(Mac)の新機能Computer Historyを紹介する。有効にすると、クリックや入力、アプリの切り替えなどの操作イベントが記憶と時系列になり、ChatGPTとCodexが参照する。直前に開いたGoogle Docの特定、共有設定の代行、午前の作業の要約を実演する。アプリやサイトの除外、履歴の削除、記憶ファイルの確認も設定で行える。繰り返し作業からスキルや自動化の候補が提案される点にも触れる。",
+  "points": [
+    "画面や音声の録画ではなく、クリック・入力・アプリ切替などの操作イベントを記録する",
+    "直前に見たGoogle Docを特定し、JoshとPriyaへの共有まで依頼できる実演がある",
+    "アプリやWebサイトの除外、個別削除、直近履歴の消去、記憶ファイルの確認ができる",
+    "繰り返しの作業からスキルや自動化の候補が提案され、毎朝のスタンドアップ作成なども頼める",
+    "Mac版でPro、Business、Enterprise向けに提供され、組織では管理者の有効化が必要"
+  ],
+  "moments": [
+    {
+      "t": 0,
+      "label": "Computer Historyの概要と有効化"
+    },
+    {
+      "t": 31,
+      "label": "共有設定の代行と午前の作業の要約"
+    },
+    {
+      "t": 92,
+      "label": "画面録画ではなく操作イベントを記録"
+    },
+    {
+      "t": 153,
+      "label": "繰り返し作業からスキルを提案"
+    }
+  ],
+  "kind": "announcement",
+  "topics": [
+    "agents",
+    "coding",
+    "safety"
+  ],
+  "audience": "ChatGPTやCodexに作業文脈を引き継がせたい利用者",
+  "rating": 2,
+  "rating_reason": "機能と設定項目が具体的に分かる公式紹介だが、短い解説にとどまる",
+  "entities": [
+    "Computer History",
+    "ChatGPT",
+    "Codex",
+    "OpenAI",
+    "macOS"
+  ],
+  "basis": "transcript"
+}

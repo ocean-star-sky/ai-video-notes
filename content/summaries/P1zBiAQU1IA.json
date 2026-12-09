@@ -1,0 +1,54 @@
+{
+  "id": "P1zBiAQU1IA",
+  "title_ja": "AIモデルが物理的な科学実験の運用を支援し始めた",
+  "tldr": "AIが実験機器を安全に操作するための標準Model Hardware Standardの成り立ちと、顕微鏡やロボットアームでの検証を紹介する。",
+  "summary": "AnthropicのBeneficial Deployments teamとHHMI Janelia Research Campusが生んだModel Hardware Standard（MHS）の開発経緯を追う映像。神経科学者Arco Bastが作った、機器同士を共通の方法でつなぐ仕組みを一般化したものだ。ロボットアームでは設定した安全範囲を超える動きをMHSが拒否した。Leica顕微鏡の操作、藻類の自動追跡でも試された。Genentechでは、液体分注で気泡を検知して条件を調整する閉ループ実験を計画している。現在は一部パートナー向けの研究プレビュー段階だ。",
+  "points": [
+    "実験装置の構築やデバッグが科学者の時間の約8割を占める、という問題意識から出発した",
+    "MHSはAIが機器と対話する汎用の標準で、ロボットアームでは設定した安全範囲外への動きを拒否した",
+    "Danaherと協力しLeica顕微鏡に接続し、Claudeが倍率変更時の試料との衝突リスクを認識していた",
+    "Claudeが藻類を追跡するスクリプトを書き、数分間の自動追跡に成功した",
+    "Genentechでは、気泡の有無を見て分注条件を調整する閉ループ実験を始める予定"
+  ],
+  "moments": [
+    {
+      "t": 62,
+      "label": "神経科学者Arco Bastの顕微鏡制御との出会い"
+    },
+    {
+      "t": 157,
+      "label": "MHSの試作とロボットアームの安全範囲テスト"
+    },
+    {
+      "t": 224,
+      "label": "Leica顕微鏡でClaudeが画像取得を試す"
+    },
+    {
+      "t": 408,
+      "label": "藻類の自動追跡スクリプト"
+    },
+    {
+      "t": 502,
+      "label": "Genentechでの創薬実験への応用"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "science",
+    "agents",
+    "robotics"
+  ],
+  "audience": "研究機器や自動化へのAI活用を検討するラボ関係者",
+  "rating": 3,
+  "rating_reason": "実機での検証場面が多く、物理世界へAIを接続する取り組みの一次情報として価値が高い",
+  "entities": [
+    "Model Hardware Standard",
+    "Claude",
+    "Anthropic",
+    "HHMI Janelia",
+    "Arco Bast",
+    "Danaher",
+    "Leica"
+  ],
+  "basis": "transcript"
+}

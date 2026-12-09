@@ -1,0 +1,23 @@
+{
+  "id": "DLcQSp_CIIc",
+  "title_ja": "ChatGPT Workに話しかけて資料を作る",
+  "tldr": "ChatGPT WorkのVoiceで企画を話し合い、ピッチ資料を作らせ、スマホからRemoteで続ける流れを実演。",
+  "summary": "ChatGPTデスクトップアプリのWorkタブからVoiceを起動し、Dev Dayの出展アイデアを声でブレストする実演。Game BoyからCodexを操作する案やTシャツ印刷ブースなどを話した後、OpenAI Slidesのテンプレートと画像生成で7枚の画像中心のピッチ資料をバックグラウンドで作らせる。最後にRemoteでスマホを接続し、同じ資料を呼び出して確認する様子を見せ、話すだけで資料が手元に届く流れを示す。音楽をかけるなどの依頼も冒頭に出る。",
+  "points": [
+    "VoiceをWorkで使うと、会話するだけでなくタスクを開始して実行させられる",
+    "デスクトップアプリのVoiceボタンまたはキーボードショートカットで起動する",
+    "OpenAI Slidesのテンプレートと画像生成で、7枚の画像中心の資料が作られる",
+    "作業は裏で進み、その間も自分のPCを使える。スマホからはRemote接続でVoiceを呼ぶ"
+  ],
+  "moments": [
+    {"t": 64, "label": "ピッチ資料の作成を依頼しバックグラウンドで進行"},
+    {"t": 94, "label": "RemoteでスマホからVoiceを使い資料を確認"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "howto"],
+  "audience": "ChatGPT Workの音声操作を試したい業務利用者",
+  "rating": 2,
+  "rating_reason": "短いが操作の流れが分かる公式デモ。機能の深掘りや制限の説明はない",
+  "entities": ["ChatGPT Work", "Voice", "Remote", "OpenAI Slides", "Codex"],
+  "basis": "transcript"
+}

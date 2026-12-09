@@ -1,0 +1,28 @@
+{
+ "id": "HxapJDdSP9Y",
+ "title_ja": "Project Genie：ローラーボールの世界",
+ "tldr": "テキストや画像から遊べる世界を生成するProject Genieで、青い球が塗料の跡を残す世界を見せる20秒の映像。",
+ "summary": "Google DeepMindが公開したProject Genieの20秒の映像。Project Genieは、テキストか画像のプロンプトから、プレイに合わせてリアルタイムで構築される遊べる環境を作る研究プロトタイプだ。この世界では青い球が通った所に塗料の跡を残し、操作の記憶、環境の映り込み、水の物理の再現を試す。字幕は無く、説明は概要欄による。",
+ "points": [
+  "Project Genieは、テキストや画像から遊べる世界を生成する研究プロトタイプ",
+  "環境はプレイの進行に合わせて、リアルタイムに構築されていく仕組みになっている",
+  "青い球が通った跡に塗料を残し、操作の記憶・映り込み・水の物理を試すローラーボールの世界",
+  "作成済みの世界のギャラリーがあり、ユーザーは遊んだりリミックスしたりできる"
+ ],
+ "moments": [],
+ "kind": "demo",
+ "topics": [
+  "models",
+  "creative"
+ ],
+ "audience": "世界生成モデルの現状を知りたい人",
+ "rating": 1,
+ "rating_reason": "20秒の映像で字幕が無く、技術的な説明は概要欄の数行に限られる",
+ "entities": [
+  "Project Genie",
+  "Google DeepMind",
+  "Genie",
+  "world model"
+ ],
+ "basis": "description"
+}

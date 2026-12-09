@@ -1,0 +1,46 @@
+{
+  "id": "KGVpKPNUdzA",
+  "title_ja": "ハビブとレックス：ハビブとの練習の全記録映像",
+  "tldr": "Lex FridmanがKhabib Nurmagomedovらと組み技の練習を行う映像。AIの話題は含まれない。",
+  "summary": "Lex FridmanがKhabib Nurmagomedovのチームの練習に参加した映像。二ラウンドにわたってKhabibと組み合い、強い圧力と重さに苦戦する。途中でGlover Teixeiraも練習する。終盤は練習の考え方の話で、Khabibは相手に圧力を感じさせたかったと言い、ジムでは相手を替えながら一時間以上続けて練習することもあると語る。Lexは重さを痛感し、体験を名誉だと述べる。字幕・概要欄にAIに関する内容は見当たらない。",
+  "points": [
+    "Lexは前日にもチームと練習しており、翌日にKhabibとのポッドキャスト収録を控えていると述べる",
+    "Khabibは自分の重さをかけて相手に体力を使わせる、と実演しながら説明する",
+    "Khabibは若い頃から高いレベルの相手と練習し、ジムでは相手を替えて一時間以上続けることがあると話す",
+    "Lexは圧力の強さを、Michael Jordanとの一対一にたとえる",
+    "字幕と概要欄にAIの話題はなく、AI関連動画としての要約対象には当たらない"
+  ],
+  "moments": [
+    {
+      "t": 78,
+      "label": "Khabibとの練習ラウンド1が始まる"
+    },
+    {
+      "t": 585,
+      "label": "ラウンド2が始まり、再びKhabibと組む"
+    },
+    {
+      "t": 1089,
+      "label": "Khabibが練習の考え方を語る"
+    },
+    {
+      "t": 1184,
+      "label": "Dan Gableの話と練習への姿勢"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "society"
+  ],
+  "audience": "AIとは無関係にKhabibの練習風景を見たい人",
+  "rating": 1,
+  "rating_reason": "AIの内容を含まず、AI動画の要約対象としては価値が低い",
+  "entities": [
+    "Lex Fridman",
+    "Khabib Nurmagomedov",
+    "Glover Teixeira",
+    "Dan Gable",
+    "LMNT"
+  ],
+  "basis": "transcript"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "cXUmFec2PNY",
+ "title_ja": "ChatGPT Workでdata agentを作る手順",
+ "tldr": "ChatGPT Workでdata pluginに複数のデータ源をつなぎ、データ文脈を整えて社内共有するまでを見せる。",
+ "summary": "OpenAIのウェビナーの切り抜き。新人アナリストに渡す文脈をエージェントにも渡すという考え方で、まず自分が使うツールにChatGPT Workをつなぐ。プラグイン画面でプラスボタンから追加し、企業プランでは管理者の許可が要る場合がある。data pluginにDatabricksのデータテーブル、Slackの分析チャンネル、Google Driveの指標資料を指定すると、データ文脈スキルが作られる。データ担当が見直してプラグインにまとめ、全社へ共有する。",
+ "points": [
+  "新人アナリストに渡す文脈をエージェントにも渡す、という考え方で準備する",
+  "プラグイン画面のプラスボタンで追加し、企業プランは管理者の許可が要ることがある",
+  "data pluginにDatabricksのテーブル、Slackの分析チャンネル、Google Driveの指標資料を指定する",
+  "生成されたデータ文脈スキルをデータ担当が確認・修正し、プラグイン化して全社共有する"
+ ],
+ "moments": [
+  {
+   "t": 34,
+   "label": "プラグインの追加方法と管理者承認"
+  },
+  {
+   "t": 64,
+   "label": "データ文脈スキルを確認して共有"
+  }
+ ],
+ "kind": "tutorial",
+ "topics": [
+  "agents",
+  "howto",
+  "business"
+ ],
+ "audience": "社内向けにデータエージェントを整備したいデータチーム",
+ "rating": 2,
+ "rating_reason": "接続先と共有手順が具体的に分かる、短いが実務的な手順紹介",
+ "entities": [
+  "ChatGPT Work",
+  "data plugin",
+  "Databricks",
+  "Slack",
+  "Google Drive",
+  "データ文脈スキル"
+ ],
+ "basis": "transcript"
+}

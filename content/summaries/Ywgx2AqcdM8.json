@@ -1,0 +1,38 @@
+{
+ "id": "Ywgx2AqcdM8",
+ "title_ja": "NVIDIA cuPhoton：天文データ処理を高速化",
+ "tldr": "Rubin天文台の夜間20TBのデータ処理を、cuPhotonで数か月から数分に縮めるとするNVIDIAの紹介映像。",
+ "summary": "NVIDIAがcuPhotonを紹介する映像。チリのRubin天文台は毎晩20TBの空のデータを撮影するが、従来の処理には数か月かかる。cuPhotonはマルチGPU・マルチノードのパイプラインで、画像の読み込みを約15,000倍、処理と解析を最大8,400倍に高速化するという。以前は数か月かかった処理が数分で済むようになると紹介する。多次元データをほぼ実時間で扱え、AI学習や信号検出もでき、見つけた小惑星や天体は検索可能なデータベースに保存できる。",
+ "points": [
+  "Rubin天文台は毎晩20TBの空のデータを撮影し、従来の処理は数か月かかる",
+  "cuPhotonはマルチGPU・マルチノード構成のGPU高速化パイプライン",
+  "画像の読み込みは字幕で14,900倍、概要欄では約15,000倍、処理は最大8,400倍",
+  "新たに見つけた小惑星や天体は、検索可能なデータベースに保存できると説明している"
+ ],
+ "moments": [
+  {
+   "t": 1,
+   "label": "Rubin天文台の20TB/夜と処理の遅さ"
+  },
+  {
+   "t": 35,
+   "label": "cuPhotonの高速化倍率と得られる効果"
+  }
+ ],
+ "kind": "promo",
+ "topics": [
+  "science",
+  "infra"
+ ],
+ "audience": "天文・大規模科学データのGPU処理に関心がある人",
+ "rating": 1,
+ "rating_reason": "73秒のPR映像で、倍率は示すが技術的な仕組みや検証条件の説明が無い",
+ "entities": [
+  "NVIDIA cuPhoton",
+  "Rubin Observatory",
+  "multi-GPU",
+  "dark matter",
+  "dark energy"
+ ],
+ "basis": "transcript"
+}

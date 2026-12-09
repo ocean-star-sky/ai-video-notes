@@ -1,0 +1,37 @@
+{
+  "id": "l5Wpm4o6k1A",
+  "title_ja": "Music AI Sandboxと制作する：Wyclef Jeanの事例",
+  "tldr": "プロデューサーWyclef JeanがGoogle DeepMindのMusic AI Sandboxを制作でどう使ったかを紹介する短い事例映像。",
+  "summary": "Google DeepMindの実験的ツールMusic AI Sandboxを、プロデューサーのWyclef Jeanが楽曲制作に使う様子を紹介する。サンプルや音の生成に加え、自分のクリップを延長・編集でき、「Back From Abu Dhabi」では過去・現在・未来を感じさせる音を探した。最初は抽象的な音が出るが、サンプルとして扱い、自分で切り出して仕上げる。単にボタンを押す作業ではなく丁寧な選別だと語り、AIが道具として楽器になると述べる。創り手の魂とAIの膨大な情報の組み合わせを強みとする。",
+  "points": [
+    "Music AI Sandboxは音やサンプルの生成のほか、自分のクリップの延長や編集もできる",
+    "「Back From Abu Dhabi」の制作では、スタジオで複数の音の方向性を探った",
+    "AIが出した音はサンプルとして扱い、自分で切り出して手を加えて仕上げるという",
+    "ボタンを繰り返し押す作業ではなく、使える音を選ぶ丁寧なキュレーションだと強調している"
+  ],
+  "moments": [
+    {
+      "t": 60,
+      "label": "サンプル生成とクリップの延長・編集機能"
+    },
+    {
+      "t": 126,
+      "label": "AIの出力を選別して使う制作の流れ"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "creative"
+  ],
+  "audience": "音楽制作へのAI活用に関心があるクリエイター",
+  "rating": 2,
+  "rating_reason": "著名プロデューサーの制作姿勢が分かるが、機能や手順の説明は短い",
+  "entities": [
+    "Music AI Sandbox",
+    "Wyclef Jean",
+    "Google DeepMind",
+    "Lyria",
+    "Back From Abu Dhabi"
+  ],
+  "basis": "transcript"
+}

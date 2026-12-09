@@ -1,0 +1,28 @@
+{
+  "id": "20p5-kQXF_Q",
+  "title_ja": "次の学習パラダイムはどうなるか：継続学習への道筋",
+  "tldr": "Dwarkesh Patelが、RLVRの限界と継続学習に向けた手法（OPSD、dreaming）、2027年頃の展望を論じるエッセイの朗読。",
+  "summary": "各ラボは、検証可能なタスクで強化学習を大量に行えば汎用エージェントができると賭けている。Dwarkesh Patelは、検証可能性に加え、同じ初期状態から並列に回せる「grindability」が重要だと述べ、コンピュータ操作の進みが遅い理由を説明する。さらに、学習結果を重みに戻す継続学習が必要で、標本効率と表裏の問題だと論じる。解決案としてon-policy self-distillationと、環境を自作して練習する「dreaming」を挙げ、2027〜28年の展望を示す。",
+  "points": [
+    "コンピュータ操作が遅れるのは、検証可能でも同一状態から並列に反復できる環境を作りにくいため、という見方を示す",
+    "ラボの計算の30〜50%は推論に使われるが、デプロイで得られる情報はモデル改善に使われていないと指摘する",
+    "OPSDは、長いセッションの文脈を持つ教師と同じ予測をするよう基本モデルを学習させ、外側の検証可能な報酬を要らなくする",
+    "dreamingは、モデルが自ら環境を作って練習する案。事前学習、RL、推論時計算に続く第4のスケーリング軸になりうると述べる",
+    "1週間の共同作業後に評価を受け、学習結果を重みに戻す循環が広がれば、検証可能な領域の外へ能力が広がるという想定を示す"
+  ],
+  "moments": [
+    {"t": 0, "label": "ラボが賭けるRL環境スケーリングの前提"},
+    {"t": 132, "label": "検証可能性とgrindabilityの違い"},
+    {"t": 375, "label": "RLVRは汎化するのかという問い"},
+    {"t": 533, "label": "継続学習には重みへの書き戻しが必要"},
+    {"t": 757, "label": "on-policy self-distillationの説明"},
+    {"t": 922, "label": "dreamingと2027年の展望"}
+  ],
+  "kind": "explainer",
+  "topics": ["models", "agents"],
+  "audience": "LLMの学習手法や継続学習の議論を追いたい人",
+  "rating": 3,
+  "rating_reason": "強化学習と継続学習の論点を筋道立てて示す一次の論考で、具体的な手法にも触れている",
+  "entities": ["Dwarkesh Patel", "RLVR", "continual learning", "on-policy self-distillation", "Sasha Rush", "EfficientZero"],
+  "basis": "transcript"
+}

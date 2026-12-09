@@ -1,0 +1,25 @@
+{
+  "id": "o38xYi2mtgc",
+  "title_ja": "loveholidaysがCodexで実現したこと",
+  "tldr": "旅行会社loveholidaysのCTOが、Codexを全社の共通インターフェースにして得た成果と考え方を語る。",
+  "summary": "欧州8か国で展開するloveholidaysのCTO Mike Jonesが、Codexの活用を説明する。エンジニアやデータサイエンティスト、ビジネス側が同じ窓口を使い、ベストプラクティスや検証を組み込んで専門知識をいつでも使える形にした。非エンジニアが作ったものを含む10以上の検索体験をSearch Playgroundで開発。AI支援のコード変更は7%から79%に、デプロイは73%増え、人員はほぼ同じだった。ツールの提供だけでなく業務課題の解決と効果測定を重視すると述べる。",
+  "points": [
+    "Codexをエンジニア、データ担当、ビジネスが共有する単一の操作窓口にしている",
+    "データ基盤とインフラの専門知識をコード化し、24時間セルフサービスで使える",
+    "Search Playgroundで10以上の新しい検索体験を開発し、大半は非エンジニアによる",
+    "1年でAI支援コードが約80%に増え、デプロイは約73%増。データ変更は倍で問い合わせは半減"
+  ],
+  "moments": [
+    {"t": 31, "label": "Codexを全社共通の窓口にする方針"},
+    {"t": 91, "label": "Search Playgroundで非エンジニアが検索体験を作る"},
+    {"t": 121, "label": "AI支援コードが約80%、デプロイ73%増"},
+    {"t": 181, "label": "全員がビルダー、影響の測定を重視"}
+  ],
+  "kind": "case",
+  "topics": ["business", "coding", "agents"],
+  "audience": "AIコーディングを全社展開したい開発責任者",
+  "rating": 2,
+  "rating_reason": "導入後の数値と運用の考え方が具体的に語られる事例。紹介映像で深掘りは少ない",
+  "entities": ["loveholidays", "Codex", "Search Playground", "Mike Jones", "OpenAI"],
+  "basis": "transcript"
+}

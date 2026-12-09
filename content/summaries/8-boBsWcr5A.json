@@ -1,0 +1,66 @@
+{
+  "id": "8-boBsWcr5A",
+  "title_ja": "Satya Nadella: MicrosoftはAGIにどう備えるか",
+  "tldr": "Satya Nadellaが、Fairwater 2の見学を交え、AIの事業モデル、モデル戦略、データセンター投資、各国の主権要求への対応を語る。",
+  "summary": "Dwarkesh PatelとSemiAnalysisのDylan Patelが、新データセンターFairwater 2を巡りながらNadellaに聞く。Nadellaは、AIをまず人間の能力を補う道具と捉え、経済成長には業務の仕組みの変化が要ると語る。GitHubはAgent HQで複数のコーディングエージェントを束ねる構想を示す。OpenAIのモデルは今後7年使えるとして、自社MAIも並行して育て、特定の1社向けではなく複数モデルを支えるハイパースケールを目指すと説明する。設備投資は世代交代に備え、時期と場所を分けて進めた。最後に、各国の主権要求に応える姿勢と、米国の技術への信頼が勝敗を分けるという見方を述べる。",
+  "points": [
+    "Fairwater 2は訓練容量を18〜24か月で10倍にする方針の下で作られ、拠点間をAI WANでつないで大きな訓練を束ねる",
+    "AIの収益源は広告、取引、サブスクリプション、従量課金などに分かれ、利用権つきの契約が価格の階層になるとの見方",
+    "GitHubはAgent HQとMission Controlで、複数社のエージェントに課題を割り当て、観測し、操作できる構想を示した",
+    "ハイパースケールは複数モデルを支えるべきだとし、1社向けの設備に偏らないよう投資の時期と拠点を調整したと説明",
+    "OpenAIの知財は消費者向けハードウェア以外を利用でき、自社チップはMAIモデルとの連携を前提に進めると語る"
+  ],
+  "moments": [
+    {
+      "t": 54,
+      "label": "Fairwater 2の見学と訓練容量の計画"
+    },
+    {
+      "t": 819,
+      "label": "GitHub Copilotと競合、Agent HQ構想"
+    },
+    {
+      "t": 1277,
+      "label": "モデル企業とスキャフォールドの価値の行方"
+    },
+    {
+      "t": 1881,
+      "label": "ツール事業からエージェント向け基盤へ"
+    },
+    {
+      "t": 2232,
+      "label": "MAIの位置づけとOpenAIモデルの活用"
+    },
+    {
+      "t": 2922,
+      "label": "データセンター投資の一時停止の理由"
+    },
+    {
+      "t": 3829,
+      "label": "自社チップとOpenAIの知財アクセス"
+    },
+    {
+      "t": 4642,
+      "label": "各国の主権要求と米国技術への信頼"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "business",
+    "infra",
+    "models"
+  ],
+  "audience": "AI投資とクラウド戦略の判断材料を探す経営層",
+  "rating": 3,
+  "rating_reason": "経営トップが投資判断、モデル戦略、OpenAI契約まで具体的に答える長尺の対談",
+  "entities": [
+    "Satya Nadella",
+    "Microsoft",
+    "Fairwater 2",
+    "GitHub Agent HQ",
+    "MAI",
+    "OpenAI",
+    "Dwarkesh Patel"
+  ],
+  "basis": "transcript"
+}

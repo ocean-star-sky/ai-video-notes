@@ -1,0 +1,27 @@
+{
+  "id": "ojQu4RwvvIA",
+  "title_ja": "チャット画面からホステッドエージェントを作るFoundry Canvas",
+  "tldr": "GitHub Copilotアプリ内のFoundry Canvasで、空フォルダーからホステッドエージェントを作りデプロイする実演。",
+  "summary": "GitHub CopilotアプリにMicrosoft Foundry canvas拡張を入れ、チャットから「Foundryのホステッドエージェントを作る」と指示する流れを実演する。Canvasは作成、カスタマイズ、デプロイとテストの3段階で進み、cupcake店Sparklesの注文アシスタントをPythonで生成する。ツールボックスのMCPサーバーを接続し、Agent Inspectorでツール呼び出しやトークン消費を確認、顧客登録と注文を通した後、Foundryへデプロイした。",
+  "points": [
+    "ホステッドエージェントは、実行やオーケストレーションをFoundryが管理し、カスタムコンテナで動かす形式だと説明する",
+    "Canvasの3段階は、作成、モデル・ツールボックス・スキル・ガードレールのカスタマイズ、デプロイとテスト",
+    "生成されたmain.pyはMicrosoft agent frameworkで構築され、既存のツールボックスのMCPサーバーも自動で追加された",
+    "ローカルのAgent Inspectorで、ツール呼び出し、応答の生成、エラー、トークン消費（コストの目安）を確認できる",
+    "テスト後にFoundryへデプロイし、Copilotは評価スイートの設定も提案した"
+  ],
+  "moments": [
+    {"t": 63, "label": "Copilotへのプロンプトで Canvas を起動"},
+    {"t": 94, "label": "ホステッドエージェントとCanvasの3段階"},
+    {"t": 250, "label": "生成されたmain.pyと指示・ツールボックス"},
+    {"t": 405, "label": "Agent Inspectorでローカル実行を検査"},
+    {"t": 530, "label": "Foundryへのデプロイと評価の提案"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "coding", "howto"],
+  "audience": "Foundryでエージェントを素早く立ち上げたい開発者",
+  "rating": 2,
+  "rating_reason": "ひな形生成から検証、デプロイまで一通り見られる製品デモ。",
+  "entities": ["Microsoft Foundry", "Foundry canvas", "GitHub Copilot", "hosted agent", "MCP", "Agent Inspector", "GPT-5.4 mini"],
+  "basis": "transcript"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "Is2NHa7awWY",
+ "title_ja": "WebMCPでエージェント対応サイトを作る",
+ "tldr": "OpenAIのEric ProvencherがCodexのWebMCP対応を、3Dモデリングのデモサイトで示す。",
+ "summary": "CodexがWebMCPに対応し、サイト側にツールを追加すると、Codexが利用できる機能を取得して操作できるようになる。Eric Provencherは3Dモデリングサイト「Codex Modeling Studio」で、形状の配置や別角度のスクリーンショット取得を人と同時に進めるデモを見せる。実装はCodexに依頼でき、Codexを顧客とみなして試行し、ツールを絞って説明を明確にすべきだと勧める。フィードバック用ツールも実装している。",
+ "points": [
+  "WebMCPは、サイトにツールを直接追加し、Codexが必要な機能を把握して素早く操作できるようにする仕組み",
+  "デモのCodex Modeling Studioでは、形状の設定や別角度のスクリーンショット取得を、利用者の表示を妨げず行う",
+  "WebMCPの追加はCodexに頼めば、仕様を調べてツールを書いてくれる",
+  "Codexを顧客として自分で試し、ツールを絞って説明を明確にするよう勧める",
+  "デモには、Codexが誤りを知らせるフィードバック用ツールも用意している"
+ ],
+ "moments": [
+  {
+   "t": 32,
+   "label": "3DモデルをCodexと人が共同で編集するデモ"
+  },
+  {
+   "t": 63,
+   "label": "WebMCPの追加方法とツール設計の勧め"
+  }
+ ],
+ "kind": "demo",
+ "topics": [
+  "coding",
+  "agents"
+ ],
+ "audience": "Webサイトをエージェント対応にしたいフロントエンド開発者",
+ "rating": 2,
+ "rating_reason": "新機能の使い方と設計上の勧めが具体的だが、約2分と短い",
+ "entities": [
+  "WebMCP",
+  "Codex",
+  "Codex Modeling Studio",
+  "Eric Provencher",
+  "OpenAI"
+ ],
+ "basis": "transcript"
+}

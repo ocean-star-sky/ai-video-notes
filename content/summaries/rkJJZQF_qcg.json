@@ -1,0 +1,27 @@
+{
+  "id": "rkJJZQF_qcg",
+  "title_ja": "AzureのAI Gatewayでエージェントを守る: モデル・ツール・エージェント",
+  "tldr": "Azure API ManagementをAI Gatewayとして使い、モデル、MCPツール、エージェントを統制するライブデモを見せる。",
+  "summary": "クラウドセキュリティを専門とするDavid Okeyodeが、Azure API ManagementのAI Gatewayを使ってエージェントを守る方法をポータルで実演する。多くの組織の課題は、権限を与えすぎる設計の欠陥と、観測性など統制の不足だと述べる。統制はモデル、ツール、エージェントの3面で行う。モデルにはトークン制限と使用量の追跡、Content Safetyによる脱獄の遮断を設定する。ツールでは既存APIをコードなしでMCPサーバー化し、Entra IDの認証を課す。エージェントではagent cardを取り込み、Task Adherenceでプロンプトインジェクションによる逸脱を遮断し、ログも確認する。",
+  "points": [
+    "多くの組織の課題は、権限過多で決定的な境界がない設計の欠陥と、セキュリティ面の観測性など統制の不足だと述べる",
+    "モデルの統制では、サブスクリプション単位のトークン制限と使用量の追跡、Content Safetyによる脱獄の遮断を設定する",
+    "既存のAPIをコードなしでMCPサーバー化し、Entra IDのJWT検証で認証を必須にする。未認証の接続はエラーになる",
+    "agent cardはAIエージェント向けのSwaggerファイルのようなもので、取り込んで製品に束ねられる",
+    "Task Adherenceが、要約のみの指示に反してツールを呼ぶ注入を逸脱として遮断し、Log Analyticsで追える"
+  ],
+  "moments": [
+    {"t": 64, "label": "現場で多い設計の欠陥と統制の不足"},
+    {"t": 210, "label": "モデルの統制: トークン制限とContent Safety"},
+    {"t": 618, "label": "APIをMCPサーバー化し認証を適用する"},
+    {"t": 844, "label": "エージェントの統制とagent card"},
+    {"t": 1111, "label": "Log Analyticsで全体を観測する"}
+  ],
+  "kind": "demo",
+  "topics": ["safety", "agents"],
+  "audience": "Azureでエージェントを運用するセキュリティ担当者",
+  "rating": 2,
+  "rating_reason": "設定画面での実演が多く実務の参考になるが、手順の詳細は省略も多い",
+  "entities": ["Azure API Management", "AI Gateway", "Microsoft Foundry", "Entra ID", "MCP Inspector", "Task Adherence", "David Okeyode"],
+  "basis": "transcript"
+}

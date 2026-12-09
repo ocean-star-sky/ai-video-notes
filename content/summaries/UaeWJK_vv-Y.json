@@ -1,0 +1,44 @@
+{
+ "id": "UaeWJK_vv-Y",
+ "title_ja": "Agent Plugins登場: エージェント拡張の共通パッケージ形式",
+ "tldr": "スキルとMCPサーバーを1つのフォルダにまとめ、複数のエージェント製品で使える共通仕様Agent Pluginsの紹介。",
+ "summary": "スキルとMCPサーバーでエージェントの能力は広がるが、製品ごとにマニフェスト、フォルダ構成、セットアップが異なる。この問題に対し、AWS、Cursor、GitHub、Microsoft、OpenAI、Vercelの関係者がAgent Pluginsを作った。基本はルートにplugin.jsonを置いたフォルダで、初版はスキルとMCPサーバーに絞る。標準化するのはパッケージングと発見で、マーケットプレイス、権限、実行環境は対象外だと説明する。",
+ "points": [
+  "製品ごとに異なる形式を解消する、オープンでベンダー中立のパッケージ形式",
+  "プラグインはplugin.jsonをルートに置いたフォルダが基本",
+  "初版の対象は、再利用できる指示のスキルと、ツール接続のMCPサーバー",
+  "製品側はスキル、MCP、または両方に対応でき、移植性の核を変えず拡張できる",
+  "標準化の範囲はパッケージングと発見で、マーケット・権限・実行環境は含まない"
+ ],
+ "moments": [
+  {
+   "t": 20,
+   "label": "Agent Pluginsの紹介と参加企業"
+  },
+  {
+   "t": 39,
+   "label": "パッケージ構成とスキル・MCPの置き場所"
+  },
+  {
+   "t": 79,
+   "label": "仕様の対象範囲と始め方"
+  }
+ ],
+ "kind": "announcement",
+ "topics": [
+  "agents",
+  "coding"
+ ],
+ "audience": "エージェント向け拡張を作る・取り込む開発者",
+ "rating": 2,
+ "rating_reason": "仕様の目的と範囲が明確だが、技術的な詳細は短く触れる程度",
+ "entities": [
+  "Agent Plugins",
+  "plugin.json",
+  "MCP",
+  "Agent Skills",
+  "Codex",
+  "VS Code"
+ ],
+ "basis": "transcript"
+}

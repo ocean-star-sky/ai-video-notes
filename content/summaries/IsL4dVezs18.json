@@ -1,0 +1,28 @@
+{
+  "id": "IsL4dVezs18",
+  "title_ja": "GPT-6をChatGPTに搭載、Intelligent UIも登場",
+  "tldr": "ChatGPTの回答を対話型UIで返すIntelligent UIと、全プランへのGPT-6提供を告知する映像。発話は無く概要欄が情報源。",
+  "summary": "OpenAIによる70秒の告知映像で、字幕は音楽のみ。概要欄によると、Intelligent UIはChatGPTが操作可能なUIで回答し、その場で課題を解くツールも作る機能。あわせてGPT-6が全ユーザーに提供され、Plus、Pro、Business、EnterpriseはGPT-6 Sol、FreeとGoはGPT-6 Lunaで動く。有料4プランは当日から、FreeとGoは翌日から展開する。",
+  "points": [
+    "Intelligent UIは、回答を操作可能なUIで示し、その場で作業用のツールも作る機能だと概要欄で説明する",
+    "GPT-6はPlus、Pro、Business、EnterpriseでGPT-6 Sol、FreeとGoでGPT-6 Lunaを使う",
+    "有料4プランは当日からChatタブで展開し、翌日からFreeとGoにも広げる"
+  ],
+  "moments": [],
+  "kind": "announcement",
+  "topics": [
+    "models"
+  ],
+  "audience": "ChatGPTの新機能と提供範囲を知りたい利用者",
+  "rating": 1,
+  "rating_reason": "映像は音楽のみで発話が無く、情報は概要欄の告知文に限られる",
+  "entities": [
+    "GPT-6",
+    "GPT-6 Sol",
+    "GPT-6 Luna",
+    "Intelligent UI",
+    "ChatGPT",
+    "OpenAI"
+  ],
+  "basis": "description"
+}

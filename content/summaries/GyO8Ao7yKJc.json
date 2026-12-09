@@ -1,0 +1,26 @@
+{
+  "id": "GyO8Ao7yKJc",
+  "title_ja": "GPT-Live-1.1で新しい声とより自然なアクセントに",
+  "tldr": "ChatGPTなどの音声機能に使われるGPT-Live-1.1の更新点を伝える約40秒の告知動画。",
+  "summary": "OpenAIによる約40秒の告知。概要欄によると、GPT-Live-1.1はChatGPT、Codex、dotsの音声機能に新しい声とより良いアクセントをもたらし、「確認中」のような待ちも減らす。フランス語、ドイツ語、ヒンディー語、メキシコのスペイン語、韓国語、日本語の新しい声が加わり、全ユーザーに順次提供、APIには近日対応とされる。字幕は短いせりふ2行のみ。",
+  "points": [
+    "GPT-Live-1.1はChatGPT、Codex、dotsの音声機能に新しい声と改善したアクセントを追加する",
+    "新しい声はフランス語、ドイツ語、ヒンディー語、メキシコのスペイン語、韓国語、日本語で提供される",
+    "全ユーザーへの提供を本日から開始し、APIへの提供は近日予定と概要欄に記載されている"
+  ],
+  "moments": [],
+  "kind": "announcement",
+  "topics": [
+    "models"
+  ],
+  "audience": "ChatGPTの音声機能を使っている人",
+  "rating": 1,
+  "rating_reason": "約40秒の短い告知で、更新内容は概要欄の記載以上に分からない",
+  "entities": [
+    "GPT-Live-1.1",
+    "ChatGPT",
+    "Codex",
+    "OpenAI"
+  ],
+  "basis": "description"
+}

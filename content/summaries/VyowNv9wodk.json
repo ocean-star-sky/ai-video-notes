@@ -1,0 +1,26 @@
+{
+  "id": "VyowNv9wodk",
+  "title_ja": "10月8日、Copilot Studioのスキルアップ講座",
+  "tldr": "Copilot Studioの新機能、新しいエージェント体験の始め方、Agent Academyの学習パスを扱う10月8日のウェビナー告知。",
+  "summary": "Microsoft Developerによる41秒の告知動画。Copilot Studioを始めたいが何から手を付けるべきか迷う人に向けて、2026年10月8日（太平洋時間8:00〜9:00）のライブ・ウェビナーへの登録を呼びかける。扱う内容は、Copilot Studioの新機能、新しいエージェント体験の始め方、構築を始める際に重要な実践スキル。さらにAgent Academyを案内し、推奨の学習パスと自分に合った始め方の選び方を示すという。最初のエージェントを作る人も、より自信を持って構築したい人も、次にやるべきことが分かると話す。",
+  "points": [
+    "2026年10月8日 8:00〜9:00（太平洋時間）にCopilot Studioのライブ・ウェビナーを開く",
+    "Copilot Studioの新機能、新しいエージェント体験の始め方、初期に重要な実践スキルを扱う",
+    "Agent Academyの推奨学習パスと、自分に合った始め方の選び方を案内する"
+  ],
+  "moments": [],
+  "kind": "promo",
+  "topics": [
+    "agents",
+    "howto"
+  ],
+  "audience": "Copilot Studioでエージェント作りを学び始める人",
+  "rating": 1,
+  "rating_reason": "ウェビナー登録を促す41秒の告知で、技術的な中身はほぼ無い",
+  "entities": [
+    "Copilot Studio",
+    "Agent Academy",
+    "Microsoft"
+  ],
+  "basis": "transcript"
+}

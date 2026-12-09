@@ -1,0 +1,23 @@
+{
+  "id": "sKltfHvsDQM",
+  "title_ja": "Ultrafastで、より速く作る",
+  "tldr": "GPT-6 Astraの新しい速度設定Ultrafastを、スプライト生成の実演と速度比較の数値で紹介する45秒の告知動画。",
+  "summary": "OpenAIが、GPT-6 Astra向けの新しい速度設定Ultrafastの提供開始を告知する短い動画。Ultrafastは API、ChatGPT Work、Codexで使える。レースゲーム用にスプライトをその場で生成する例として「自転車に乗るペリカン」を生成させ、通常の生成がまだ続いている間にUltrafastの結果が先に出る様子を見せる。字幕では、APIでのトークン生成速度が標準tierの7倍超、fast tierの4倍超と説明する。概要欄では、Codexでの速度をAstra Standardの最大8倍、Astra Fastの4倍としている。これまでは速度と賢さのどちらかを選ぶ必要があったが、Ultrafastなら両立できると述べる。",
+  "points": [
+    "Ultrafastは GPT-6 Astra向けで、API、ChatGPT Work、Codexで利用できる",
+    "APIではトークン生成が標準tierの7倍超、fast tierの4倍超の速さだと字幕で説明する",
+    "概要欄では、Codexで Astra Standardの最大8倍、Astra Fastの4倍速いとしている",
+    "ゲーム用スプライト「自転車に乗るペリカン」の生成で、通常生成より先に結果が出る様子を見せる"
+  ],
+  "moments": [
+    {"t": 0, "label": "Ultrafastの提供先とスプライト生成の実演"},
+    {"t": 30, "label": "速度と賢さを両立できるという主張"}
+  ],
+  "kind": "announcement",
+  "topics": ["models", "coding"],
+  "audience": "API やCodexで応答速度を重視する開発者",
+  "rating": 1,
+  "rating_reason": "45秒の告知で、速度倍率以外に料金や制限などの詳しい情報は無い",
+  "entities": ["Ultrafast", "GPT-6 Astra", "Codex", "ChatGPT Work", "OpenAI API"],
+  "basis": "transcript"
+}

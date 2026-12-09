@@ -1,0 +1,26 @@
+{
+  "id": "KH5fQCLhXrg",
+  "title_ja": "Microsoft Learn MCP Server で AI の回答を正確に保つ",
+  "tldr": "コーディングエージェントが古い情報で誤る理由と、Microsoft Learn MCP Server による対処法をデモ付きで説明する。",
+  "summary": "Azure Essentials Show で Ben Brauer が Microsoft Learn チームの Eric Imasogie に聞く。Eric は、LLM は学習時点までの公開データに基づくため、その後の製品変更に対応できず、Web 検索でも信頼できない情報源を拾うことがあると説明する。Learn MCP Server は learn.microsoft.com と同じ公式ドキュメントを MCP で提供し、公開した変更は即時に反映される。ツールは docs search、docs fetch、code sample search の3つで、無料・認証不要。VS Code のデモでは、Blob Storage の画像を分類するアプリの構成図を、Azure MCP Server と組み合わせて作らせる。",
+  "points": [
+    "提供ツールは3つ。docs search はチャンク単位の抜粋、docs fetch はページ全体の Markdown、code sample search はコード例を返す。",
+    "Microsoft が公開したドキュメントの変更はリアルタイムで反映され、レビューや検証を経た管理された情報源だと強調する。",
+    "MCP に対応していれば VS Code、Visual Studio、Claude Code、Codex などで使え、無料で認証も不要。",
+    "デモではエージェントが docs search で抜粋を探し、docs fetch で全文を取得し、Azure MCP Server も併用して構成図を作った。",
+    "導入は GitHub リポジトリのインストールボタンから VS Code に追加でき、フィードバックもリポジトリで受け付ける。"
+  ],
+  "moments": [
+    {"t": 78, "label": "エージェントが古い回答をする理由"},
+    {"t": 243, "label": "3つのツールの役割を説明"},
+    {"t": 393, "label": "対応クライアントと導入方法"},
+    {"t": 464, "label": "VS Code でのデモ開始"}
+  ],
+  "kind": "explainer",
+  "topics": ["coding", "agents"],
+  "audience": "Azure 開発で AI コーディング支援を使う開発者",
+  "rating": 2,
+  "rating_reason": "仕組みとデモが簡潔にまとまり実用的だが、内容は製品紹介の範囲にとどまる。",
+  "entities": ["Microsoft Learn MCP Server", "MCP", "Visual Studio Code", "GitHub Copilot", "Azure MCP Server", "Eric Imasogie"],
+  "basis": "transcript"
+}

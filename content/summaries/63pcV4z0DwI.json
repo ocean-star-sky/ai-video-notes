@@ -1,0 +1,22 @@
+{
+  "id": "63pcV4z0DwI",
+  "title_ja": "ChatGPT VoiceがFinancesで使えるように",
+  "tldr": "ChatGPTのFinancesに接続した口座情報について、音声で定期支払いを確認し解約メールまで頼む短いデモ。",
+  "summary": "OpenAIによる約50秒のデモ。概要欄によると、Financesで口座を安全に接続し、支払っているサブスクリプションや残すもの、解約で節約できる額を音声で相談できる。動画では利用者がChatGPT Voiceにサブスクリプションと定期支払いの要約と、重複していそうな請求の指摘を頼む。ChatGPTは定期支払いを並べて比較できる画面を示し、最も明らかな重複は保険の組み合わせで、機能的な重複が最も多いのはストリーミングだと答える。利用者は以前の住まいの賃貸保険だったState Farmの請求に気づき、解約メールの送信を頼み、ChatGPTが応じる。",
+  "points": [
+    "Financesで口座を接続すると、サブスクリプションや定期支払いを音声で要約・比較できる",
+    "デモでは保険の重複と、ストリーミングサービスの機能的な重複をChatGPTが指摘する",
+    "利用者が不要な賃貸保険の解約メール送信を頼み、ChatGPTが引き受ける場面で終わる"
+  ],
+  "moments": [
+    {"t": 4, "label": "サブスクリプションの要約と重複請求の指摘を依頼"},
+    {"t": 36, "label": "不要な保険の解約メール送信を依頼"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "society"],
+  "audience": "ChatGPTで家計管理をしたい個人ユーザー",
+  "rating": 1,
+  "rating_reason": "1分弱の機能紹介で、仕組みや対応範囲の説明はほとんどない",
+  "entities": ["ChatGPT Voice", "ChatGPT", "Finances", "OpenAI"],
+  "basis": "transcript"
+}

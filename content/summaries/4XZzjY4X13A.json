@@ -1,0 +1,17 @@
+{
+  "id": "4XZzjY4X13A",
+  "title_ja": "NVIDIA RTX Spark：つくるための一台",
+  "tldr": "NVIDIA RTX Sparkをクリエイター向けに紹介する約1分のプロモーション映像。字幕は無い。",
+  "summary": "NVIDIAによる約1分のRTX Spark紹介映像。概要欄によると、動画編集の高速化、3Dレンダリングの滑らかさ、生成AIなどでRTXのアクセラレーションがクリエイターの制作・仕上げ・共有を支えると訴求している。字幕が無く、具体的な性能値や仕様は示されていない。",
+  "points": [
+    "概要欄では動画編集、3Dレンダリング、生成AIをRTX Sparkのクリエイター向け用途として挙げている"
+  ],
+  "moments": [],
+  "kind": "promo",
+  "topics": ["creative", "infra"],
+  "audience": "NVIDIAのクリエイター向け製品に関心がある人",
+  "rating": 1,
+  "rating_reason": "字幕の無い短いプロモーション映像で、具体的な情報がほぼ無い",
+  "entities": ["NVIDIA", "RTX Spark", "RTX"],
+  "basis": "description"
+}

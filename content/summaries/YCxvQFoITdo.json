@@ -1,0 +1,26 @@
+{
+  "id": "YCxvQFoITdo",
+  "title_ja": "Microsoft SQL エンジン内でのエージェント型 RAG とチャット補完",
+  "tldr": "SQL のストアドプロシージャから AI モデルを呼び出し、Foundry Agents や Teams まで公開する構成をデモで示す。",
+  "summary": "Data Exposed で Anna Hoffman が Bob Ward に聞く短い回。Bob Ward は、SQL Server 内から REST 呼び出しができる sp_invoke_external_rest_endpoint を使い、データ取得・ベクトル検索・プロンプト組み立て・チャット補完をすべてエンジン内のストアドプロシージャで行う構成を紹介する。題材はローン審査で、類似ローンをベクトル検索し、結果を ledger テーブルに記録する。さらに MCP サーバーでこのプロシージャを Foundry Agents のツールとして公開し、Teams アプリにもする。AI ゲートウェイでプロンプトインジェクションを防ぐ例も見せる。",
+  "points": [
+    "sp_invoke_external_rest_endpoint で SQL 内からチャット補完モデルの REST エンドポイントに JSON ペイロードを送れる。",
+    "ローン申請 ID を受け取るストアドプロシージャ内で、類似ローンのベクトル検索とシステム／ユーザープロンプトの組み立てを行う。",
+    "AI モデルによる判断や推奨は ledger テーブルに記録し、変更できないログとして残す。",
+    "呼び出しは AI ゲートウェイ経由で、コンテンツ安全性、トークン制限、ログ監査を利用でき、申請文へのプロンプトインジェクションも遮断した。",
+    "自作の MCP サーバーでプロシージャを loan scoring ツールとして Foundry Agents に公開し、さらに Teams アプリとしても使えるようにした。"
+  ],
+  "moments": [
+    {"t": 128, "label": "ローン審査ストアドプロシージャのデモ"},
+    {"t": 285, "label": "MCP 経由で Foundry Agents から呼び出す"},
+    {"t": 320, "label": "ゲートウェイがプロンプトインジェクションを遮断"},
+    {"t": 360, "label": "Foundry のエージェントを Teams アプリ化"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "coding", "business"],
+  "audience": "SQL Server や Azure SQL で AI 機能を組みたい開発者",
+  "rating": 2,
+  "rating_reason": "具体的な構成とデモはあるが7分半の短い紹介で、実装の詳細までは踏み込まない。",
+  "entities": ["SQL Server", "Azure SQL", "sp_invoke_external_rest_endpoint", "Microsoft Foundry", "MCP", "Microsoft Teams", "Bob Ward"],
+  "basis": "transcript"
+}

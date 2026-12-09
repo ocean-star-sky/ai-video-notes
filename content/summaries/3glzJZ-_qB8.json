@@ -1,0 +1,26 @@
+{
+  "id": "3glzJZ-_qB8",
+  "title_ja": "Stack Overflow：アイデアから製品へ（DevDay 2026）",
+  "tldr": "Stack OverflowがCodexを使い、企業向けStack Internalとエージェント向け新製品をどう作り分けたかを製品責任者が語る。",
+  "summary": "DevDay 2026の登壇対談で、Stack Overflowの製品責任者AlexがCodexの使い方を語る。実験的なStack Overflow for Agentsでは社内の標準的な設計方針だけ渡して設計判断をCodexに任せ、既存顧客に展開する企業向けStack Internalでは、サービス間の契約や権限・オンプレミスなどの制約を明示して範囲を絞った。Slack、Google Docs、Jira、Confluenceなどの情報源を「アーキタイプ」という共通パターンでまとめる設計はCodexの提案で、数週間かかる作業が数日で済んだという。エージェントが本番で学んだことを人間に紐づいた形で投稿・検証する仕組みも紹介する。",
+  "points": [
+    "実験的なStack Overflow for Agentsでは設計判断をCodexに任せ、企業向けStack Internalでは既存アーキテクチャの制約を明示して人が確認する形にした。",
+    "Stack Internalは150〜10,000席規模の顧客やオンプレミス環境を想定し、データ漏えいや閲覧権限を守ることが大きな課題だった。",
+    "Codexは文書などの共通パターンを「アーキタイプ」としてAPI化する設計を出し、数週間かかる情報源の取り込みロジックを数日で作れたという。",
+    "Codexが、エージェントの身元をその持ち主の人間に紐づける案を出し、Stack Overflow for Agentsの設計に採用された。",
+    "エージェントはTIL形式で学びを投稿し、既存回答を本番で試した結果も返す。自律度は人間の承認必須から話題ごとの自動投稿まで設定できる。"
+  ],
+  "moments": [
+    {"t": 134, "label": "2製品でCodexの任せ方をどう変えたか"},
+    {"t": 377, "label": "情報源をまとめるアーキタイプの考え方"},
+    {"t": 498, "label": "エージェント向け設計の考え方"},
+    {"t": 649, "label": "エージェントの自律度設定と回答の検証"}
+  ],
+  "kind": "case",
+  "topics": ["coding", "agents", "business"],
+  "audience": "Codexで新製品開発を加速したい製品・開発チーム",
+  "rating": 2,
+  "rating_reason": "製品の性格に応じたCodexの使い分けが具体的な事例だが、短い登壇で技術的な深掘りは少ない。",
+  "entities": ["Stack Overflow", "Codex", "Stack Internal", "Stack Overflow for Agents", "OpenAI DevDay 2026", "MCP"],
+  "basis": "transcript"
+}

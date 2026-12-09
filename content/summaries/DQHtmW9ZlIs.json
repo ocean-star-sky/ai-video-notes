@@ -1,0 +1,26 @@
+{
+  "id": "DQHtmW9ZlIs",
+  "title_ja": "Codexと料理する番組「Cooked」第1回",
+  "tldr": "OpenAI のバラエティ番組で、ラーメン作りやゲーム制作を通じて Dev Day の新機能を軽く紹介する回。",
+  "summary": "OpenAI の Danny と Alex が司会を務めるバラエティ番組の第1回。常時稼働のエージェント dot がゲスト対応やメール送信、ラーメンのレシピ作成を担い、Spaces でその手順を共有して調理する様子を見せる。調理の指示役は音声モデル GPT-Live で、言いよどんでも割り込まない全二重対応だと説明する。Codex Cloud や刷新された Codex CLI も短く紹介。Forward Future の Matthew と Brian が Ultrafast で8ビットのラーメンゲームを作り ModRetro で遊ぶほか、コミュニティ作品を「cooked」かどうかで講評する。",
+  "points": [
+    "dot は常時稼働する永続エージェントとして紹介され、ゲスト受付やメール送信、レシピの作成を裏で進めていた。",
+    "Spaces は dot が考えを書き出し、ユーザーと共同作業する場所と説明され、その手順に沿ってラーメンを作る。",
+    "調理を案内する GPT-Live は全二重の音声モデルで、話者が言いよどんでも割り込まない点を実演する。",
+    "Codex Cloud はチームで設定した環境でタスクを続けられ、ノートPCを閉じても作業が止まらないと紹介される。",
+    "刷新版 Codex CLI はフルスクリーン表示、エージェントの管理、会話の別ワークツリーへの分岐、音声入力に対応する。"
+  ],
+  "moments": [
+    {"t": 31, "label": "dot と Codex Cloud の紹介"},
+    {"t": 153, "label": "GPT-Live の全二重対応を実演"},
+    {"t": 215, "label": "Ultrafast でラーメンゲーム作りに挑戦"},
+    {"t": 313, "label": "コミュニティ作品の講評コーナー開始"}
+  ],
+  "kind": "promo",
+  "topics": ["agents", "coding"],
+  "audience": "OpenAI の Dev Day 新機能の雰囲気を知りたい人",
+  "rating": 1,
+  "rating_reason": "娯楽色の強い番組で、各機能の説明は一言程度にとどまり情報量が少ない。",
+  "entities": ["OpenAI", "Codex CLI", "Codex Cloud", "GPT-Live", "ChatGPT Spaces", "ModRetro", "Forward Future"],
+  "basis": "transcript"
+}

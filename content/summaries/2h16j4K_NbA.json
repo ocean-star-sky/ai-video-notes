@@ -1,0 +1,22 @@
+{
+  "id": "2h16j4K_NbA",
+  "title_ja": "Gleanが語るプライバシーとOpenAI Private Intelligence",
+  "tldr": "Gleanの共同創業者兼CTOが、顧客データを学習に使わせない要件とOpenAIとのプライバシー面の協力を語る短い動画。",
+  "summary": "OpenAIによる57秒の事例動画で、概要欄によればGleanの共同創業者兼CTOであるVishwanath T Rが話す。Gleanの顧客は、自社データがモデル提供企業の学習に使われないことを求めていると説明する。OpenAIは早い段階から関与して顧客の要件を理解し、より強力なモデルを提供する際にもその要件を妥協しなかったと評価する。両社はPrivate Safety Processingのプレビューで協力しており、自動処理が審査対象を検出しても人は実データに触れず、データは暗号化されて顧客のストレージに保存され、顧客が管理し続けると述べる。",
+  "points": [
+    "Gleanの顧客は、自社データがモデル提供企業の学習に使われないことを求めている",
+    "OpenAIは早期から関与し、強力なモデルの提供でも顧客要件を妥協しなかったと評価する",
+    "Private Safety Processingのプレビューでは、自動処理が審査対象を検出しても人は実データにアクセスしない",
+    "データは暗号化され顧客のストレージに保存され、管理権は顧客に残ると説明する"
+  ],
+  "moments": [
+    {"t": 30, "label": "Private Safety Processingの仕組み"}
+  ],
+  "kind": "case",
+  "topics": ["safety", "business"],
+  "audience": "企業データのプライバシー要件を確認したい担当者",
+  "rating": 1,
+  "rating_reason": "57秒の短い紹介で、仕組みの説明は数文にとどまる",
+  "entities": ["Glean", "Vishwanath T R", "OpenAI Private Intelligence", "Private Safety Processing", "OpenAI"],
+  "basis": "transcript"
+}

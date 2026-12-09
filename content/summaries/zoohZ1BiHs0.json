@@ -1,0 +1,26 @@
+{
+  "id": "zoohZ1BiHs0",
+  "title_ja": "Sophosと築くパートナーエコシステム",
+  "tldr": "Sophos CTOのJohn PetersonがOpenAIのDaybreakを使った調査エージェントで、SOCの調査時間をどう短縮したかを語る対談。",
+  "summary": "OpenAIのClaire LawlorがSophos CTOのJohn Petersonに聞く登壇対談。Petersonは、フロンティアモデルのサイバー能力がオープンウェイトモデルにも広がり、CVEが急増して「防御側の猶予」が狭まっていると説明する。SophosはDaybreakプログラムのモデルで調査エージェントを構築し、計画・実行・レビューのループで調査を進めて分析者向けの要約と対応案を出す。平均38分だった調査時間は、エージェント対応の案件で約89秒になり、全案件の約半分が自動化されたという。破壊的な対応には人の判断を残す方針と、パッチ適用やMFAなど基本対策の重要性も強調する。",
+  "points": [
+    "Sophosは約65万の顧客を持ち、500超の連携先から集まる1日数兆件のイベントを1,000〜2,000件のケースに絞り、9つのSOCで調査している。",
+    "Daybreakのモデルで作ったエージェントにより、約38分だった平均調査時間がエージェント対応の案件では約89秒になり、ケースの約半分が自動化された。",
+    "調査エージェントはケース情報や侵害指標を計画モデルに渡し、計画・実行・レビューのループで調査して、要約と推奨対応を分析者に示す。",
+    "MDRにはnotify・collaborate・authorizeの3つの運用モードがあり、エージェントにも同じ原則を適用し、破壊的な対応は人が判断する。",
+    "攻撃が加速する今こそ、パッチ適用、エンドポイント保護、MFA、ネットワーク分割、セキュリティ運用といった基本が重要だと述べる。"
+  ],
+  "moments": [
+    {"t": 233, "label": "Daybreakで動く調査エージェントの事例紹介"},
+    {"t": 301, "label": "平均調査時間が38分から約89秒に短縮"},
+    {"t": 499, "label": "notify・collaborate・authorizeの3モード"},
+    {"t": 696, "label": "パッチやMFAなど基本対策の重要性"}
+  ],
+  "kind": "case",
+  "topics": ["safety", "agents", "business"],
+  "audience": "SOC運用にAIエージェントを導入したいセキュリティ責任者",
+  "rating": 2,
+  "rating_reason": "導入効果の数値と人の判断を残す運用設計が具体的だが、短い登壇対談で掘り下げは限られる。",
+  "entities": ["Sophos", "OpenAI", "Daybreak", "John Peterson", "Claire Lawlor", "MDR", "SOC"],
+  "basis": "transcript"
+}

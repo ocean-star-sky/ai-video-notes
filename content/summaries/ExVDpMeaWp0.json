@@ -1,0 +1,21 @@
+{
+  "id": "ExVDpMeaWp0",
+  "title_ja": "Thomson Reutersが語る、リーガルAIの信頼の築き方",
+  "tldr": "Thomson ReutersがOpenAIと組み、HighQとCoCounsel LegalをChatGPT Enterpriseに組み込む狙いを語る短い事例動画。",
+  "summary": "OpenAIによる56秒の事例動画で、概要欄によればThomson ReutersのCamillo Speroniが話す。弁護士は文書の起案で複数のシステムを行き来し、国際契約では各国の事務所や同僚、社内外の助言者とやり取りする必要があり、本来価値を出せる仕事から引き離されていると指摘する。そこでChatGPT Enterpriseを一つの中心的な作業環境とし、CoCounsel LegalとHighQで築いてきた信頼を組み合わせて、判断を検証可能で出典付きのものにしたいと語る。法律専門家が信頼して自分の名前を出せる成果を届ける受託者責任があると述べる。",
+  "points": [
+    "弁護士は起案時に複数のシステムを行き来し、国際契約では各国の事務所や社内外の助言者との調整も必要になる",
+    "ChatGPT Enterpriseを中心の作業環境とし、HighQとCoCounsel Legalを組み込む",
+    "AIの判断を検証可能で出典付きにし、弁護士が名前を出せる成果にすることを重視する"
+  ],
+  "moments": [
+    {"t": 33, "label": "検証可能で出典付きの判断と受託者責任"}
+  ],
+  "kind": "case",
+  "topics": ["business"],
+  "audience": "法務分野でのAI導入に関心がある人",
+  "rating": 1,
+  "rating_reason": "56秒の短い事例紹介で、連携の仕組みや具体的な機能の説明は無い",
+  "entities": ["Thomson Reuters", "Camillo Speroni", "CoCounsel Legal", "HighQ", "ChatGPT Enterprise", "OpenAI"],
+  "basis": "transcript"
+}

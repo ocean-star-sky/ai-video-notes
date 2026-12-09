@@ -367,12 +367,14 @@
   function onHash() {
     const m = location.hash.match(/^#v=([\w-]{11})$/);
     if (m) { if (!showDetail(m[1])) history.replaceState(null, '', location.pathname + location.search); }
-    else if (dlg.open) { stopSpeak(); flushMemo(); const id = openId; openId = null; dlg.close(); document.title = 'AI動画ノート — AI公式動画・対談の日本語要約'; const card = id && $(`.card[data-id="${CSS.escape(id)}"] h3 a`); if (card) card.focus({ preventScroll: true }); }
+    else if (dlg.open) { stopSpeak(); flushMemo(); stopPlayer(); const id = openId; openId = null; dlg.close(); document.title = 'AI動画ノート — AI公式動画・対談の日本語要約'; const card = id && $(`.card[data-id="${CSS.escape(id)}"] h3 a`); if (card) card.focus({ preventScroll: true }); }
   }
   function step(d) {
     const i = current.findIndex(x => x.id === openId); const n = current[i + d];
     if (i >= 0 && n) { if (i + d >= shown) { shown += PAGE; renderGrid(true); } openDetail(n.id); }
   }
+  // 閉じたあとも裏で再生が続かないよう、プレーヤー（iframe）を取り除く
+  function stopPlayer() { const pl = $('#player'); if (pl && pl.querySelector('iframe')) pl.innerHTML = ''; }
   function playAt(t) {
     const v = byId.get(openId); if (!v) return;
     const p = $('#player');
@@ -501,7 +503,9 @@
     dlg.addEventListener('cancel', e => { e.preventDefault(); closeDetail(); });
     dlg.addEventListener('click', e => { if (e.target === dlg) closeDetail(); });
     // ブラウザ側の操作で閉じられた場合も URL と状態をそろえる
-    dlg.addEventListener('close', () => { if (!openId) return; stopSpeak(); flushMemo(); openId = null; pushed = false; if (location.hash) history.replaceState(null, '', location.pathname + location.search); document.title = 'AI動画ノート — AI公式動画・対談の日本語要約'; });
+    dlg.addEventListener('close', () => {
+      stopPlayer();
+      if (!openId) return; stopSpeak(); flushMemo(); openId = null; pushed = false; if (location.hash) history.replaceState(null, '', location.pathname + location.search); document.title = 'AI動画ノート — AI公式動画・対談の日本語要約'; });
     $('#dBody').addEventListener('click', e => {
       const pl = e.target.closest('[data-play]'); if (pl) { playAt(+pl.dataset.play); return; }
       const rel = e.target.closest('.rel'); if (rel) { openDetail(rel.dataset.id); return; }

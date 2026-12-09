@@ -1,0 +1,23 @@
+{
+  "id": "LiNhqbetrbU",
+  "title_ja": "ChatGPT向けプラグインを作る：プラグイン拡張の紹介",
+  "tldr": "ChatGPTのプラグイン拡張で自社製品のUIをサイドバーや会話横のパネルに組み込む仕組みを、MeetingsなどOpenAI自身の例で示す。",
+  "summary": "OpenAIがChatGPTのプラグイン開発者向けに「plugin extensions」を紹介する。拡張を使うと、Webページの埋め込みやアーティファクト表示を超えて、サイドバーに常設の画面を持たせたり、会話の横にインタラクティブなパネルを開いたりでき、レイアウトや操作も開発者が決められる。デザインエディタの例では、選択中の要素をChatGPTに伝えてレイアウト変更を頼む。インストール後のオンボーディング、入力欄の@メンション、設定項目も拡張できる。Meetingsで会議の決定事項とフォローアップを尋ねる例や、CodexとPlugin Creatorで作ったOpenAI Developersプラグインも示し、拡張はMCPとMCP appsの上に構築されていると説明する。",
+  "points": [
+    "サイドバーのコードレビューやMeetingsも、開発者が使うのと同じプラグインシステムで作られているという",
+    "拡張は選択中のデザイン要素など、画面上の文脈を会話中のChatGPTに渡せる",
+    "インストール後のオンボーディング、入力欄の@メンション、独自のコントロールや設定もカスタマイズ対象",
+    "プラグイン拡張はMCPとMCP appsを基盤とし、最初の版はPlugin Creatorで作ることを勧める"
+  ],
+  "moments": [
+    {"t": 40, "label": "デザインエディタを会話の横で使うデモ"},
+    {"t": 88, "label": "Meetingsで決定事項と次の作業を確認"}
+  ],
+  "kind": "announcement",
+  "topics": ["coding", "agents"],
+  "audience": "ChatGPT向けプラグインを開発する人",
+  "rating": 2,
+  "rating_reason": "拡張できる範囲と実例が短く示され、開発者が全体像をつかめる",
+  "entities": ["ChatGPT", "plugin extensions", "MCP", "MCP apps", "Plugin Creator", "Codex", "Meetings"],
+  "basis": "transcript"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ZAzWPE9CItg",
+  "title_ja": "数学におけるAIの危機：Navier-Stokes、Riemann予想、計算量理論",
+  "tldr": "AIが数学の難問を相次いで解いたとされる状況を、3人の数学者が各結果の中身と研究・教育への影響から論じる対談。",
+  "summary": "Lex Fridmanが数学者3人と、AIが数学の難問を相次いで解いたとされる状況を語り合う対談。OpenAIが約700問の解を公開し、Navier-Stokes、quasi-Riemann hypothesis、unique games conjectureが含まれたこと、AnthropicによるFermat's Last Theoremの約1300万行のLean形式化を受け、整数論のAlex Kontorovich、流体力学のSteven Brunton、理論計算機科学のAnkur Moitraが各結果の中身と意味を解説する。AIの解法は既知手法の組み合わせか新しい発想か、査読や論文、学生指導はどう変わるか、P vs NPなど残る難問、若者への助言まで議論が及ぶ。",
+  "points": [
+    "quasi-RHの証明は実部が7/8から1の間に零点がない縦の帯を示した。既知の手法の長い連鎖で、1/2には届かず新しいアイデアが必要だとAlexは述べる",
+    "Fermat's Last TheoremのLean形式化は約1300万行で、関与した人間は2〜3人とされる。Alexは自動形式化は事実上解決したと評価する",
+    "Navier-Stokesは滑らかな外力付きの版で有限時間爆発の反例が示された。Steveは「100万ドルの数学問題は解けたが1兆ドルの工学問題が残る」と語る",
+    "unique games conjectureは真と示された。AnkurはDor MinzerとIrit Dinurらの人間の進展を強調。公開は成功例のみで成功率は約10%との話も出る",
+    "Ankurは仕事を最も目立つ作業に還元する「doorman fallacy」を挙げ、問いを立てる力や、物語としての論文とLean検証の組み合わせが重要になると論じる"
+  ],
+  "moments": [
+    {"t": 662, "label": "Alexが「solved axiom」を提示し数学の行方を論じる"},
+    {"t": 1195, "label": "Ankurが「doorman fallacy」を紹介"},
+    {"t": 2037, "label": "AIの解法は既知手法の組み合わせかを議論"},
+    {"t": 4301, "label": "Fermat's Last Theoremの約1300万行のLean形式化"},
+    {"t": 5154, "label": "quasi-RHの中身：7/8から1の零点のない帯"},
+    {"t": 6306, "label": "Navier-Stokesで証明された有限時間爆発の構成"},
+    {"t": 7877, "label": "unique games conjectureが真と示された意味"},
+    {"t": 10556, "label": "Ankurがsubliminal learningの仕組みを説明"}
+  ],
+  "kind": "interview",
+  "topics": ["science", "models", "society"],
+  "audience": "AIと数学研究の関係や研究者の今後に関心のある人",
+  "rating": 3,
+  "rating_reason": "各分野の専門家が個別の証明内容と研究体制への影響を3時間半にわたり具体的に論じる",
+  "entities": ["Navier-Stokes", "quasi-Riemann hypothesis", "unique games conjecture", "Lean", "Ankur Moitra", "Steven Brunton", "Alex Kontorovich"],
+  "basis": "transcript"
+}

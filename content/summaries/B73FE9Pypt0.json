@@ -1,0 +1,28 @@
+{
+  "id": "B73FE9Pypt0",
+  "title_ja": "Supabase創業者が語る創業から3つのAIの波まで",
+  "tldr": "Supabase創業者2人が、創業経緯、タグライン変更での急成長、リモート経営、AIによる3段階の成長と次の展望を語る対談。",
+  "summary": "YCのJared FriedmanとHarj TaggarがSupabase共同創業者のPaul CopplestoneとAnt Wilsonに聞く。同社は5,000万超のDBを管理し、週100万超を新規デプロイ、その7割をAIが作成する。「open source Firebase alternative」への改称でHacker News首位になったが製品は未完成で、コミュニティの要望からロードマップを作った経緯、完全リモート・非同期と地域差のない報酬、2022年の不況期の節約経営を語る。AIの波はpgvector、Lovable・Boltによるvibe coding、モデルが自ら構築する現在の3段階とし、次はエージェント経由の利用が中心になると見る。",
+  "points": [
+    "Supabaseは5,000万超のDBを管理し、週100万超を新規デプロイ。新規DBの70%はAIエージェントが作成している",
+    "原題の「real-time Postgres」は伝わらず、「open source Firebase alternative」の4語に変えた途端にHacker News首位になった",
+    "FlutterFlowとの連携を機にダッシュボードと同等のAPIを整備し、Lovableが無断で統合してストックホルムに大量のDBを立てた",
+    "pgvectorの付帯率はピークでも約13%と第1の波の収益効果は限定的。直近12か月でユーザーは約400万から1,300万に増えた",
+    "次の章ではChatGPTやClaude、個人エージェント経由の利用が増え、Supabaseは裏側でエコシステムを支えると予想する"
+  ],
+  "moments": [
+    {"t": 38, "label": "新規DBの70%をAIがデプロイしている現状"},
+    {"t": 743, "label": "タグライン変更でHacker News首位に"},
+    {"t": 1639, "label": "AIの第1の波: ベクトルDBとpgvector"},
+    {"t": 2094, "label": "FlutterFlowがAPI整備のきっかけになった話"},
+    {"t": 2467, "label": "第3の波: モデルが自ら構築する時代"},
+    {"t": 3164, "label": "第4章の予想: エージェント経由の利用"}
+  ],
+  "kind": "interview",
+  "topics": ["startup", "coding", "agents"],
+  "audience": "開発者向けツールの起業家やDB基盤の担当者",
+  "rating": 3,
+  "rating_reason": "創業者本人による具体的な数値と経営判断の経緯が多く、54分の対談として内容が濃い",
+  "entities": ["Supabase", "Postgres", "Firebase", "pgvector", "Lovable", "FlutterFlow", "Y Combinator"],
+  "basis": "transcript"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "QqeKRvAkIc8",
+  "title_ja": "AIは人間の健康をどう前進させるか",
+  "tldr": "NVIDIAのKimberly PowellがGTC Berlinで、医療のエージェントAI、医療ロボット、創薬AIの取り組みと新発表を紹介する講演。",
+  "summary": "NVIDIAのヘルスケア・ライフサイエンス担当VP、Kimberly PowellによるGTC Berlinの特別講演。医療業界のエージェントAI導入では1年以内に約3倍のROIが出ているとする調査を挙げ、Nemotronなどのオープンモデル、安全な実行環境OpenShellを軸に欧州の事例を紹介した。後半は医療ロボット向けのIsaac for Healthcareと実時間ランタイムHoloscan 5、Siemens Healthineersとの適応放射線治療、Danaherとの自律ラボ連携を発表。最後にUniversity of WashingtonのDavid Baker研究室と共同開発したタンパク質設計モデルRFD4-Proteinaを発表した。",
+  "points": [
+    "医療業界のエージェントAIは従来の2〜3年ではなく1年以内に投資回収し、1ドルあたり約3ドルの価値を生むという調査結果を紹介",
+    "WHOの予測で医療従事者が約1000万人不足する見通しを挙げ、病院内搬送や手術支援などのロボット化の必要性を説明",
+    "センサーから推論・動作までを低遅延でつなぐ実時間ランタイムHoloscan 5を発表。Holoscanは約200万ダウンロードに達したという",
+    "Siemens Healthineersと放射線治療計画をエージェント化し計画担当者の効率を50%高める取り組み、病院環境のデータセットOpen H for hospitalsを発表",
+    "RFD4-Proteinaは配列と構造を同時に設計でき、酵素設計で1年かかった課題を4日で達成し、1000倍以上高性能な候補を得た例が紹介された"
+  ],
+  "moments": [
+    {"t": 309, "label": "医療AIのROIが1年以内に約3倍という調査"},
+    {"t": 1322, "label": "実時間ランタイムHoloscan 5の発表"},
+    {"t": 1475, "label": "Siemens Healthineersと適応放射線治療"},
+    {"t": 1907, "label": "Danaherとの自律ラボ連携の発表"},
+    {"t": 2337, "label": "タンパク質設計モデルRFD4-Proteinaの発表"},
+    {"t": 2551, "label": "David Baker研究室による成果紹介映像"}
+  ],
+  "kind": "talk",
+  "topics": ["science", "robotics", "agents"],
+  "audience": "医療・創薬分野でAI活用を検討する研究者や事業者",
+  "rating": 2,
+  "rating_reason": "新発表が多く医療AIの全体像はつかめるが、各技術の説明は概要中心で深掘りは少ない",
+  "entities": ["Kimberly Powell", "NVIDIA Holoscan", "Isaac for Healthcare", "RFD4-Proteina", "BioNeMo", "Siemens Healthineers", "David Baker"],
+  "basis": "transcript"
+}

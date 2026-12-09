@@ -1,0 +1,30 @@
+{
+  "id": "X7oI4Umt3DU",
+  "title_ja": "AI安全性の事実と虚構（YC Paper Club）",
+  "tldr": "AI安全性をめぐる報道と研究の差を検証し、形式検証と航空由来の検証手法をLLMに応用する道筋が分かる講演と討論。",
+  "summary": "YC Paper Clubの回で、司会のFrancoisがHugging Face侵害事件の報道と技術報告の食い違いや「10年以内に10%」の出典を検証し、現実の懸念は高性能なオープンウェイトモデルの悪用だと述べる。Stanfordの Clark Barrett はLeanを使うCSLibと、英語の仕様から検証済みRustコードを生成するデモを紹介。Mykel Kochenderferは航空機衝突回避ACAS Xの検証手法をLLMに適用する研究を説明する。後半の討論ではAI版NTSB、サイバーセキュリティの解決可能性、Swiss cheeseモデルを議論する。",
+  "points": [
+    "Hugging Face事件は自律的な暴走ではなく約1,200のエージェントによる指示実行で、CoT監視や本番用ガードレールが外れていたと司会は説明する",
+    "P(doom)「10年で10%」の根拠とされる2023年の研究者調査は、10年以内の確率を尋ねていないと指摘する",
+    "Barrettは3万行のRust暗号ライブラリの検証を、専門家なら数か月かかるところを11時間で自動化したと述べる",
+    "Kochenderferは目標故障率10^-9/飛行時間の考え方と、Llama Guardと困惑度を使う適応的ストレステストのLLM応用を紹介する",
+    "Barrettは3〜5年でAIと形式手法によりシステムは安全にできると予測しつつ、巨大モデル自体の証明は困難で境界を守るべきだとする"
+  ],
+  "moments": [
+    {"t": 369, "label": "Hugging Face事件の報道と実際"},
+    {"t": 673, "label": "最大の懸念はオープンウェイトの悪用"},
+    {"t": 1040, "label": "Clark Barrettの講演開始（AIと自動推論）"},
+    {"t": 1472, "label": "英語仕様から検証済みコードを生成するデモ"},
+    {"t": 1932, "label": "適応的ストレステストをLLMへ応用"},
+    {"t": 2731, "label": "AI版NTSBの必要性を議論"},
+    {"t": 3130, "label": "サイバーセキュリティは3〜5年で解決可能か"},
+    {"t": 3777, "label": "多層防御のSwiss cheeseモデル"}
+  ],
+  "kind": "talk",
+  "topics": ["safety", "coding", "models"],
+  "audience": "AI安全性を技術的根拠から考えたい研究者・開発者",
+  "rating": 3,
+  "rating_reason": "Stanfordの研究者2名が形式検証と安全性検証の具体的手法を示し、討論も深い",
+  "entities": ["Clark Barrett", "Mykel Kochenderfer", "Stanford Center for AI Safety", "Lean", "CSLib", "ACAS X", "BetterBench"],
+  "basis": "transcript"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "8804JYm81cc",
+  "title_ja": "Higgsfield：自ら計算資源を確保するエージェントの構築｜DevDay 2026",
+  "tldr": "HiggsfieldのCEO Alex Mashrabovが、モデルを選びGPU基盤を自ら立ち上げるエージェントと、Astraを使った動画制作の事例を語る。",
+  "summary": "OpenAI DevDay 2026で、Snapで生成AIを率いたHiggsfield共同創業者兼CEOのAlex Mashrabovが話す対談。Higgsfieldはマーケターが広告キャンペーンを一貫して作れるマルチメディアAI基盤で、開発者向けにHiggsfield APIも提供する。10分の動画を一貫して編集するスキルの開発には3万ドル超を要し、モデル選択と出力品質の自己評価が鍵だったという。一貫した実行のため、自らGPU基盤を立ち上げるエージェントをSupercomputerで構築した。Astraは10〜12のツールを代わりに操作でき、少人数のチームを後押しすると述べ、配信者Neonと組んだ10時間超のAI生成ライブ配信も紹介する。",
+  "points": [
+    "10分の長尺動画を一貫して編集するスキルの実現に3万ドル超を費やし、用途ごとのモデル選択と出力品質の自己評価が重要だったと語る",
+    "一貫した実行のために決定論的なワークフローを重視し、Supercomputerでは自らGPU基盤を立ち上げるエージェントを構築した",
+    "従来15人以上が10〜12のツールを使い分けていた制作工程を、Astraがサブエージェント経由でツールを操作して少人数で担えるようにすると説明",
+    "人気配信者NeonとのAI生成ライブ配信では、ニューヨークを歩く様子をAstraが再構成し、配信は10時間を超えたという",
+    "企業向けにはガードレールとGPUの境界内での安全なデプロイを用意し、AI動画編集スキルはオープンソース化。Higgsfieldは18カ月で構築したと語る"
+  ],
+  "moments": [
+    {
+      "t": 170,
+      "label": "10分動画の編集スキルに3万ドル超"
+    },
+    {
+      "t": 261,
+      "label": "自らGPU基盤を立ち上げるエージェント"
+    },
+    {
+      "t": 322,
+      "label": "Astraによる複数ツールの代行操作"
+    },
+    {
+      "t": 445,
+      "label": "Neonとの10時間超のAI生成ライブ配信"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "creative",
+    "agents",
+    "startup"
+  ],
+  "audience": "生成AIで動画やインタラクティブ作品を作る開発者",
+  "rating": 2,
+  "rating_reason": "具体的な事例と費用感はあるが、仕組みの技術的な説明は浅い",
+  "entities": [
+    "Higgsfield",
+    "Alex Mashrabov",
+    "Higgsfield API",
+    "Astra",
+    "Supercomputer",
+    "OpenAI DevDay 2026",
+    "GPU"
+  ],
+  "basis": "transcript"
+}

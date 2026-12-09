@@ -1,0 +1,28 @@
+{
+  "id": "Jv5B5CEaPJI",
+  "title_ja": "ロボット操作エージェント：汎用モデルがロボティクスで勝つ理由",
+  "tldr": "汎用LLMがロボットを直接操作する「ロボット操作エージェント」の研究的背景と、ハーネス・評価・実用化までの課題が分かる対談。",
+  "summary": "Y Combinator の番組 Decoded で、LLM にロボットを操作させるハーネスを作る Waddle Labs と、物理AIの評価を手がける RoboCurve の創業者が議論する。RT-2 による VLA の確立、Code as Policies や Voyager を経て、コーディング能力の高い汎用モデルが追加のロボットデータなしでロボットを制御できるようになった流れを整理。インコンテキスト学習の限界、学習した動作をスキルとして再利用する設計、Platonic Representation Hypothesis、computer use データが空間理解に効く理由を論じ、Astra が画像を見ながらブロックを器に入れるデモも示す。",
+  "points": [
+    "RT-2 は Web の文章と画像で事前学習した言語モデルにエンドエフェクタの姿勢を出力させ、事前学習の恩恵で専用モデルを上回ったと説明",
+    "Code as Policies では pick up などの関数を Python で与えるだけで、LLM が追加のロボットデータなしにワンショットで複雑な作業を組み立てられた",
+    "インコンテキスト学習は安価に改善できるが改善が非単調で、20〜40例程度で頭打ちになり、学習時のコンテキスト長の半分程度を超えると悪化するという実験談",
+    "毎回モデルが考えると遅いため、繰り返し作業はコードやスキルに固め、失敗検知など変動する部分だけに VLM を入れる設計を語る",
+    "computer use や CAD のデータが空間推論を教えたと推測し、2年以内に「有能な10代が手でできること」をこなす汎用ロボットが来るとの見方を示す"
+  ],
+  "moments": [
+    {"t": 127, "label": "RT-2 と VLA の仕組みを解説"},
+    {"t": 584, "label": "Code as Policies の初期成果"},
+    {"t": 678, "label": "インコンテキスト学習の飽和実験"},
+    {"t": 1004, "label": "Astra がブロックを器に入れるデモ"},
+    {"t": 1259, "label": "Platonic Representation Hypothesis の議論"},
+    {"t": 1595, "label": "汎用ロボット実現の時期の見通し"}
+  ],
+  "kind": "interview",
+  "topics": ["robotics", "models", "agents"],
+  "audience": "LLMによるロボット制御の研究動向を追う人",
+  "rating": 3,
+  "rating_reason": "研究の系譜から実装上の課題、デモまで当事者が具体的に語る濃い対談のため",
+  "entities": ["Waddle Labs", "RoboCurve", "Philip Isola", "RT-2", "VLA", "Code as Policies", "Platonic Representation Hypothesis"],
+  "basis": "transcript"
+}

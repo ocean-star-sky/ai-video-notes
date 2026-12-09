@@ -1,0 +1,27 @@
+{
+  "id": "KGhCcTWy-Ew",
+  "title_ja": "Microsoft Fabric の Database Agents の使い方",
+  "tldr": "Microsoft Fabric の Database Agents がブロッキングや性能低下を自動検出する仕組みと有効化手順、記憶を持つエージェントへの構想が分かる。",
+  "summary": "Data Exposed の回で、Anna Hoffman が Patrick LeBlanc に Microsoft Fabric の Database Agents を聞く。LeBlanc は、利用者から遅いと言われて初めて動く受け身の DBA 業務から、データベース側が先に問題を知らせる証拠ベースの運用へ移ると説明する。デモでは管理ポータルと Database Hub での有効化、監視シナリオの選択、検出されたブロッキングの詳細表示、文脈付きで SSMS を開き GitHub Copilot で対処する流れを示す。現時点の機能は検出が中心で、今後はユーザーとのやり取りを記憶して信頼を得たうえで自律性を高める構想を語る。",
+  "points": [
+    "有効化にはテナント管理者が管理ポータルで Database Hub と Database Agent の両方をオンにする必要がある。11月第1週に全体で利用可能になる予定",
+    "監視対象はブロッキング、クエリ性能、インデックス調整、リソース逼迫など。有効化後約15分で、しきい値を超えた問題が Agent preview タブに出る",
+    "現在の対応は SQL のみで、Postgres と Cosmos を順次追加中。検出結果から SSMS を文脈付きで開き、GitHub Copilot で対処を相談できる",
+    "現段階は検出が中心で、調査と推奨は SSMS と Copilot で補う。Ignite で関連発表があると予告した",
+    "LeBlanc は Kusto に蓄積された Database Hub のテレメトリを照会するスキルを試作中で、DBA の対応を記憶して段階的に自律化することを目指す"
+  ],
+  "moments": [
+    {"t": 69, "label": "受け身の DBA 業務からの転換"},
+    {"t": 258, "label": "Database Agents の有効化デモ"},
+    {"t": 371, "label": "検出したブロッキングの詳細表示"},
+    {"t": 464, "label": "SSMS と GitHub Copilot で対処"},
+    {"t": 583, "label": "テレメトリと会話するスキルの試作"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "business"],
+  "audience": "Fabric や Azure SQL を運用する DBA・開発者",
+  "rating": 2,
+  "rating_reason": "新機能の設定と画面が具体的に分かるが、対象は SQL 運用者に限られる製品紹介",
+  "entities": ["Microsoft Fabric", "Database Agents", "Database Hub", "SSMS", "GitHub Copilot", "Patrick LeBlanc", "Anna Hoffman"],
+  "basis": "transcript"
+}

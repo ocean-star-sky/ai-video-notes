@@ -1,0 +1,23 @@
+{
+  "id": "p5KxBTUncoE",
+  "title_ja": "ChatGPTモバイルアプリでdotを設定する",
+  "tldr": "常時稼働の先回り型エージェントdotをChatGPTのモバイルアプリで設定し、名前やアバターを決めて使う流れが分かる。",
+  "summary": "OpenAIでモバイル版dotsを担当するAlexが、ChatGPTモバイルアプリでのdotの設定方法を紹介する。dotは常時稼働し先回りして作業を引き受けるエージェントで、これまではデスクトップとWebのみだったがiOSとAndroidでも設定できるようになった。アプリ左上の「Meet dot」からスレッドを作ると、dotがカレンダーやメールへの接続を求める。名前とアバターを設定した後、音声でiOSウィジェットの試作を依頼し、Codexでの作業開始やSlackでの担当者確認、スレッドへの招待まで任せる様子を実演する。",
+  "points": [
+    "dotはこれまでデスクトップとWebのみだったが、iOSとAndroidのChatGPTアプリでも設定できるようになった。",
+    "アプリ左上の「Meet dot」を押すとdotとのスレッドができ、カレンダーやメールの接続を求められる。接続を推奨している。",
+    "dotには名前とアバターを付けられ、アバターはカスタム作成のほかCodex Petも選べる。",
+    "dotは自分専用のコンピュータとユーザーのコンピュータにアクセスでき、音声でiOSウィジェットの試作やSlack確認を依頼する様子を見せる。"
+  ],
+  "moments": [
+    {"t": 30, "label": "Meet dotからスレッドを作り接続を設定"},
+    {"t": 61, "label": "dotに通話してウィジェット試作を依頼"}
+  ],
+  "kind": "tutorial",
+  "topics": ["agents", "howto"],
+  "audience": "ChatGPTのdotをスマートフォンで使い始めたい人",
+  "rating": 2,
+  "rating_reason": "設定手順と使用例が簡潔に分かるが、機能の詳細な説明は少ない",
+  "entities": ["ChatGPT", "dot", "OpenAI", "Codex", "Slack", "iOS", "Android"],
+  "basis": "transcript"
+}

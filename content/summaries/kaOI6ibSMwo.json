@@ -1,0 +1,28 @@
+{
+  "id": "kaOI6ibSMwo",
+  "title_ja": "AIなしで賢い検索を作る: SQLのあいまい文字列マッチング",
+  "tldr": "Azure SQLとSQL Serverに加わるあいまい文字列マッチング関数の仕組みと使い分けを、デモで学べる回。",
+  "summary": "Data ExposedでAnna HoffmanがAbhiman Tiwariに、AIを使わない検索の手段としてAzure SQLとSQL Serverの新しいあいまい文字列マッチング機能を聞く。既存のSoundexとDIFFERENCEは発音ベースだと整理したうえで、制限付きDamerau-Levenshtein（OSA）による編集距離と類似度、Jaro-Winklerによる類似度を紹介する。デモでは単語ペアの比較、最大距離の指定、郵便番号と組み合わせた重複検出、OCRの誤読チェックを実行。carとautomobileのような意味の近さは扱えないため、その場合はベクトル検索を使うべきだとし、完全一致・パターン・あいまい・意味検索の使い分けでまとめる。",
+  "points": [
+    "編集距離は制限付きDamerau-Levenshtein（OSA）で、隣接1文字の入れ替えを1編集と数える。完全版はメモリ消費が大きいため採用しなかった",
+    "類似度は（1−距離÷最大長）×100で計算し、4文字から1文字削ると75、6文字なら83と文字列長で重みが変わる",
+    "Jaro-Winklerは先頭文字が一致するほど類似度が高くなり、接頭辞が重要な比較に向く",
+    "最大距離を指定すると、超えた場合は計算を打ち切って最大距離＋1を返し、処理量と誤検出を抑えられる",
+    "郵便番号で候補を絞り類似度92以上を同一とみなす重複検出や、OCRで0とOを取り違えた文字列の照合を実演"
+  ],
+  "moments": [
+    {"t": 255, "label": "既存のSoundexとDIFFERENCE"},
+    {"t": 301, "label": "Damerau-Levenshteinの仕組み"},
+    {"t": 543, "label": "Jaro-Winklerとの使い分け"},
+    {"t": 627, "label": "単語ペアを使ったデモ開始"},
+    {"t": 856, "label": "郵便番号と組み合わせた重複検出"},
+    {"t": 1040, "label": "検索手法の使い分けのまとめ"}
+  ],
+  "kind": "tutorial",
+  "topics": ["coding", "howto"],
+  "audience": "SQLで表記ゆれや重複データを扱う開発者",
+  "rating": 2,
+  "rating_reason": "新機能のアルゴリズムと実例を短く示す実務向け解説で、対象者には有用",
+  "entities": ["Azure SQL", "SQL Server", "Damerau-Levenshtein", "Jaro-Winkler", "Soundex", "fuzzy matching", "Data Exposed"],
+  "basis": "transcript"
+}

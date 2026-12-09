@@ -1,0 +1,26 @@
+{
+  "id": "hUhr0JiVZZs",
+  "title_ja": "Codex Securityで初めてのスキャンを実行する",
+  "tldr": "Codex Securityプラグインの導入からスキャン、修正パッチの生成とGitHubへのPR、CLIによる自動化までの流れが分かる。",
+  "summary": "OpenAIのサイバー導入エンジニアDan Shanahanが、Codex Securityの使い始めを実演する。CodexでDaybreak Blueのアクセスを確認し、プラグインを検索してインストールする。新規スキャンでは対象リポジトリ、モデル（Daybreak）と推論レベル、ディープスキャンの有無を選び、追加コンテキストで認証サービスに焦点を当てるよう指示する。スキャンはコードベースの理解、脅威モデルの作成、候補の洗い出しを経て脆弱性を列挙し、要約・攻撃経路・証拠を示す。修正は新しいCodexスレッドで生成し、確認後にGitHubへPRとして送る。最後にnpmで入れるCodex Security CLIでCI/CDへの組み込みを示す。",
+  "points": [
+    "前提としてCodexの設定でDaybreak Blueのアクセスを確認し、プラグイン一覧からCodex Securityを入れる",
+    "スキャンでは対象リポジトリ、モデルと推論レベル、ディープスキャンを選び、追加コンテキストで分析の焦点を指示できる",
+    "スキャンはコードベースの理解、脅威モデルの作成、候補の洗い出しを経て、要約・攻撃経路・証拠付きで脆弱性を示す",
+    "修正は新しいCodexスレッドで生成し、変更を確認した後でGitHubにPRとして送り、通常のレビューで取り込む",
+    "Codex Security CLIはnpmで導入でき、複数リポジトリの分析やCI/CDへの組み込みに使える"
+  ],
+  "moments": [
+    {"t": 32, "label": "Daybreak Blueの確認とプラグイン導入"},
+    {"t": 94, "label": "新規スキャンの設定と追加コンテキスト"},
+    {"t": 184, "label": "修正パッチの生成とレビュー"},
+    {"t": 278, "label": "Codex Security CLIでスキャンを自動化"}
+  ],
+  "kind": "tutorial",
+  "topics": ["coding", "safety", "howto"],
+  "audience": "Codexでセキュリティ診断を始めたい開発者",
+  "rating": 2,
+  "rating_reason": "導入からパッチ作成、CLI化まで一連の手順を短く具体的に示す",
+  "entities": ["Codex Security", "Codex", "Daybreak Blue", "Dan Shanahan", "GitHub", "CI/CD", "npm"],
+  "basis": "transcript"
+}

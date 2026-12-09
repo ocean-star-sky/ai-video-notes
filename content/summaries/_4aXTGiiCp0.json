@@ -1,0 +1,27 @@
+{
+  "id": "_4aXTGiiCp0",
+  "title_ja": "Jensen HuangのNvidia CEO辞任と「AIバブル」への影響",
+  "tldr": "Jensen Huangの辞任がNvidiaの株価、AI業界の資金の流れ、米中関係、経営者個人への依存リスクに何を意味するかをEconomistの記者陣が議論する。",
+  "summary": "The Economistの編集長Zanny Minton Beddoesと記者陣が、Jensen HuangのNvidia CEO辞任を議論する。中国の工作員とされる女性との不倫を認め、部下との2件目の関係も報じられて辞任に至り、株価は1日で約11%下落し、時価総額の5000億ドル近くが失われたとする。Nvidiaはチップ設計に加え業界への資金供給も担う「AIの中央銀行」のような存在で、取引の多くがHuang個人の関係に依っていたと指摘する。後継者は不在で財務責任者が暫定的に就く。Trumpや中国政策当局とのつながりの喪失、Musk、Zuckerberg、Dario、Samら創業者への権力集中のリスクも論じる。",
+  "points": [
+    "辞任の発表で株価は1日で約11%下落し、時価総額の5000億ドル近くが失われたとする。前夜の予測市場では年内退任は約30%だった",
+    "Nvidiaはチップ設計と業界への資金供給の両面でAIの中心にあり、取引の多くがHuang個人の関係で成り立っていたと指摘する",
+    "直属の部下は約60人で明確な後継者がおらず、財務責任者が暫定的に就く。代わりの経営者で十分かは判断が難しいとする",
+    "HuangはTrumpに近く、中国への販売やオープンソースモデルを支持し、中国の政策当局とも話せた。米中AI業界の関係がさらに冷え込む可能性を挙げる",
+    "Musk、Zuckerbergら個人への権力集中の是非を論じ、創業者を失ったAppleの例や、政府が最終的な「大株主」だという視点も示す"
+  ],
+  "moments": [
+    {"t": 62, "label": "株価の反応と予測市場の見通し"},
+    {"t": 99, "label": "AI業界の「中央銀行」としてのNvidia"},
+    {"t": 163, "label": "CEO不在でNvidiaは機能するか"},
+    {"t": 264, "label": "Trump、中国との関係への影響"},
+    {"t": 330, "label": "テック企業の経営者個人への依存リスク"}
+  ],
+  "kind": "interview",
+  "topics": ["infra", "business", "society"],
+  "audience": "Nvidiaの経営と市場への影響を追う投資家や業界関係者",
+  "rating": 2,
+  "rating_reason": "記者陣による論点整理で有用だが、当事者の一次情報は含まない短い議論",
+  "entities": ["Jensen Huang", "Nvidia", "The Economist", "Zanny Minton Beddoes", "Donald Trump", "Elon Musk", "key man risk"],
+  "basis": "transcript"
+}

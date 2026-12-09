@@ -1,0 +1,26 @@
+{
+  "id": "la8wDFOcAbM",
+  "title_ja": "他の人も使えるSiteを作る（ChatGPT Sites入門 第2回）",
+  "tldr": "ChatGPT Sitesで複数人が使うSiteを作る方法として、データベース、ファイル保存、Sign in with ChatGPT、共有設定を説明する。",
+  "summary": "OpenAIのGabrielが、他の人も使えるChatGPT Sitesの作り方を示す。2人対戦のゲームでは別ブラウザの操作がリアルタイムに反映され、家族用の献立プランナーではスマートフォンで消した買い物項目がノートPCにも反映される。デザイン依頼を集めるフォームとチームのダッシュボードも例に挙げる。Siteには構造化データ用のデータベースとPDFなどを保存するファイルストレージがあり、Sitesタブで中身を確認できる。Sign in with ChatGPTで利用者のメールアドレスを得て、入力の補完やアクセス制御に使える。PlusやProでは非公開・公開の選択に加え、許可メール一覧やパスコードで制限でき、Business・Enterpriseではワークスペースのメンバーに閲覧・編集権限を割り当てる。",
+  "points": [
+    "2人対戦ゲームや家族の共有買い物リストのように、変更が他の利用者の画面にリアルタイムで反映されるSiteを作れる",
+    "Siteにはスプレッドシートのようなデータベースと、写真やPDFを保存するファイルストレージがあり、Sitesタブで中身を確認できる",
+    "Sign in with ChatGPTで利用者を識別し、メールアドレスをフォームの補完や許可リストによるアクセス制御に使える",
+    "PlusやProでは公開範囲を選べ、パスコードを環境変数（シークレット）として設定できる。変更後は再デプロイで反映する",
+    "Business・Enterpriseではワークスペースのメンバーを選んで閲覧者や編集者に設定する。カスタムURLや分析機能もある"
+  ],
+  "moments": [
+    {"t": 0, "label": "2人対戦ゲームと共有買い物リスト"},
+    {"t": 57, "label": "データベースとファイルストレージの仕組み"},
+    {"t": 85, "label": "Sign in with ChatGPTで利用者を識別"},
+    {"t": 114, "label": "個人プランでの共有とアクセス制限"}
+  ],
+  "kind": "tutorial",
+  "topics": ["howto"],
+  "audience": "ChatGPT Sitesで家族やチーム向けアプリを作りたい人",
+  "rating": 2,
+  "rating_reason": "データ保存と共有・権限設定の基本を短くまとめた入門回",
+  "entities": ["ChatGPT Sites", "Sign in with ChatGPT", "OpenAI", "ChatGPT Plus", "ChatGPT Enterprise"],
+  "basis": "transcript"
+}

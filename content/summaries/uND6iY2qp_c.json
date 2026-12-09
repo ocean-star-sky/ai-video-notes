@@ -1,0 +1,29 @@
+{
+  "id": "uND6iY2qp_c",
+  "title_ja": "AlphaGenome 2: AIでヒトゲノム全体を読み解く",
+  "tldr": "非コードDNAの変異が細胞に与える影響を予測するAlphaGenome、AlphaGenome Atlas、AlphaGenome 2の仕組みと限界が分かる対談。",
+  "summary": "Hannah FryがGoogle DeepMindのŽiga AvsecとAdam Gayosoに聞く対談。ゲノムの98%を占める非コード領域が遺伝子発現を制御するという前提から、AlphaMissenseを経てAlphaGenomeで入力長を100万塩基、解像度を1塩基に広げた経緯を説明する。全90億通りの1塩基変異を事前計算したAlphaGenome Atlasと単一の変異影響スコアで、Broad Instituteの研究者が小児てんかんの原因変異を特定した例を紹介。AlphaGenome 2は細胞種レベルの予測に対応し、29万塩基離れた遺伝子を制御する変異を予測した。高精度・低再現率の研究用ツールであり、仮想細胞はまだ遠いと述べる。",
+  "points": [
+    "AlphaGenomeは前世代モデルから入力長を20万から100万塩基へ、解像度を128塩基から1塩基へ引き上げた",
+    "AlphaGenome Atlasはヒトゲノムで起こりうる約90億の1塩基変異の影響を事前計算し、ノーコードのWebサイトで公開している",
+    "変異影響スコアは0〜約80の値で、集団で頻出する変異か未観測の変異かを予測するモデルで作られ、候補変異の優先順位付けに使う",
+    "AlphaGenome 2は細胞種レベルで予測でき、炎症性腸疾患関連の領域で29万塩基離れた遺伝子への作用を予測し、Crick Instituteの実験結果と一致した",
+    "モデルは高精度・低再現率で見逃しが多く、臨床用ではなく研究用ツールだと位置づける。利用者は自前のデータを追加して予測でき、公開APIもある"
+  ],
+  "moments": [
+    {"t": 401, "label": "ゲノムの98%を占める非コード領域の役割"},
+    {"t": 645, "label": "AlphaMissenseからAlphaGenomeへの発展"},
+    {"t": 707, "label": "AlphaGenome Atlasと変異影響スコアの説明"},
+    {"t": 1083, "label": "小児てんかんの原因変異を特定した事例"},
+    {"t": 1549, "label": "AlphaGenome 2で細胞種レベルの予測へ"},
+    {"t": 1889, "label": "高精度・低再現率という現状の限界"},
+    {"t": 2139, "label": "仮想細胞という長期ビジョン"}
+  ],
+  "kind": "interview",
+  "topics": ["science", "models"],
+  "audience": "ゲノム研究へのAI応用に関心がある研究者",
+  "rating": 3,
+  "rating_reason": "開発者本人がモデルの設計、検証事例、限界まで具体的に語る一次情報の対談",
+  "entities": ["AlphaGenome 2", "AlphaGenome Atlas", "AlphaMissense", "Google DeepMind", "Hannah Fry", "Žiga Avsec", "GWAS"],
+  "basis": "transcript"
+}

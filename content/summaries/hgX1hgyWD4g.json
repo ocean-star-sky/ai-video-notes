@@ -1,0 +1,32 @@
+{
+  "id": "hgX1hgyWD4g",
+  "title_ja": "Realpage が ChatGPT Work で AI 研修を作る方法",
+  "tldr": "Realpage の AI イネーブルメント責任者が、ChatGPT Work でチームや役割別の AI 研修資料を作っている事例を紹介する。",
+  "summary": "OpenAI が公開した54秒の事例映像。Realpage で AI イネーブルメントのディレクターを務める Austin Braham が、社員が日々の仕事で AI を実用的に使えるよう支援する役割を説明する。チームや職種、スキルレベルの異なる相手に向けて個別の研修資料を常に作る必要があり、ChatGPT Work を使って自分のアイデア、メモ、元資料をまとめ、完全な研修パッケージに仕上げているという。これにより、より適切で一貫した AI 教育を提供でき、顧客と事業によい成果をもたらせると語る。",
+  "points": [
+    "Austin Braham は Realpage で AI イネーブルメントのディレクターを務める",
+    "チーム、職種、スキルレベルごとに個別化した研修資料を常に作る必要があるという",
+    "ChatGPT Work でアイデア、メモ、元資料から研修パッケージ一式を作成している"
+  ],
+  "moments": [
+    {
+      "t": 30,
+      "label": "ChatGPT Work で研修パッケージを作る"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "business",
+    "society"
+  ],
+  "audience": "社内の AI 研修を企画する担当者",
+  "rating": 1,
+  "rating_reason": "54秒の短い事例紹介で、具体的な作成手順や成果の数値が無いため",
+  "entities": [
+    "Realpage",
+    "Austin Braham",
+    "ChatGPT Work",
+    "OpenAI"
+  ],
+  "basis": "transcript"
+}

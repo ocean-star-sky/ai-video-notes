@@ -1,0 +1,27 @@
+{
+  "id": "b7l_Dhe1h8M",
+  "title_ja": "Harness-as-a-Service：Agents APIでエージェントを構築する",
+  "tldr": "Codexのハーネスをマネージドで提供するAgents APIの設計上の課題と、航空便の振替を題材にした実装デモを紹介するDevDayセッション。",
+  "summary": "OpenAIの開発者体験チームのCharlieとAPIチームのSteveが、Agents APIを解説するDevDay 2026の講演。Assistants API、Responses API、Agents SDKの経緯を振り返り、開発者はツールやデータ、実行環境を決め、ハーネスはOpenAIが運用するという分担を示す。課題として、クラウドのハーネスと任意のサンドボックスの間でのコマンド中継、進行状況の可視化、数時間に及ぶタスクの状態保持を挙げる。デモでは欠航便の乗客振替を2つのセッションで並行処理し、サブエージェントによる確認と人の承認を経て提案を確定させる。",
+  "points": [
+    "Agents APIはCodexのハーネスを土台にしたマネージドサービスで、開発者はツール・データ・指示と実行環境を指定し、ハーネスはOpenAIが運用する",
+    "持ち込みのサンドボックスとOpenAIがホストするサンドボックスの両方に対応し、新たにAPI経由のコンピューター操作を追加したと発表",
+    "社内チームの要望を受け、ツール呼び出しと応答をターン単位で取得できるようにした。長時間タスクにはコンパクションとサーバー入れ替え時の再開で対応する",
+    "デモではセッション作成が十数行未満のJavaScriptで書け、スキル、MCPサーバー、同時実行2のサブエージェント、検証用Pythonスクリプトの出力を組み合わせた",
+    "導入例としてNotionの外部エージェント、Rakuten、Bainの合成オーディエンスを挙げ、AWSのBedrock managed agentsからも利用できると述べた"
+  ],
+  "moments": [
+    {"t": 274, "label": "Agents APIの基本構想とハーネス運用の分担"},
+    {"t": 300, "label": "クラウド化・可視化・状態保持の3つの課題"},
+    {"t": 420, "label": "API経由のコンピューター操作の追加を発表"},
+    {"t": 691, "label": "欠航便の乗客振替デモ開始"},
+    {"t": 1063, "label": "Notion、Rakuten、Bainの導入例"}
+  ],
+  "kind": "talk",
+  "topics": ["agents", "coding"],
+  "audience": "OpenAIのAPIでエージェント製品を作る開発者",
+  "rating": 2,
+  "rating_reason": "設計上の課題とコード付きデモが具体的で、APIを使う開発者には有用",
+  "entities": ["OpenAI", "Agents API", "Codex", "Responses API", "GPT-6 Astra", "MCP", "Bedrock managed agents"],
+  "basis": "transcript"
+}

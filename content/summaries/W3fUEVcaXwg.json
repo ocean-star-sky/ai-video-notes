@@ -1,0 +1,22 @@
+{
+  "id": "W3fUEVcaXwg",
+  "title_ja": "NokiaとNVIDIAが進めるAIネイティブなネットワーク",
+  "tldr": "NokiaとNVIDIAがAI-RANで5G網をソフトウェア定義化し、6Gを見据えてAIサービスにつなげる構想を示す紹介映像。",
+  "summary": "NVIDIAとNokiaが共同で進めるAI-RANの紹介映像。信号処理とAI推論に最適化されたソフトウェア定義・プログラム可能な無線網を、5Gで今使え6Gに備えるものとして示す。1年でNokia anyRANソフトウェアがNVIDIAのアクセラレーテッド・コンピューティング基盤上で動くようになり、周波数利用効率の改善やエッジでのAI推論を実現し、通信事業者をAIサービス提供者に変えると述べる。用途として産業向けフィジカルAI、ビジョンAI、遠隔医療、緊急通報向け音声AI、ロボット協調、AIエージェントによる網運用を挙げる。",
+  "points": [
+    "Nokia anyRANソフトウェアがNVIDIAの基盤上で動き、周波数利用効率の改善とエッジ推論を行う",
+    "AI-RANはソフトウェア定義の網で、5Gで現在使え、6Gにも備えたものだとする",
+    "用途として、ビジョンAI、遠隔地の医療、緊急通報向け音声AI、ロボット協調などを挙げる"
+  ],
+  "moments": [
+    {"t": 33, "label": "anyRANがNVIDIA基盤で稼働"},
+    {"t": 65, "label": "AI-RANの用途例を列挙"}
+  ],
+  "kind": "promo",
+  "topics": ["infra"],
+  "audience": "通信インフラとAIの融合に関心がある人",
+  "rating": 1,
+  "rating_reason": "約2分のPR映像で、具体的な性能値や導入事業者名は示されない",
+  "entities": ["Nokia", "NVIDIA", "AI-RAN", "anyRAN", "6G"],
+  "basis": "transcript"
+}

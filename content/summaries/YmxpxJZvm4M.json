@@ -1,0 +1,28 @@
+{
+  "id": "YmxpxJZvm4M",
+  "title_ja": "Cyber at the Frontier: Daybreak Red TeamとDefense Factoryの発表",
+  "tldr": "OpenAIがCodexプラグインDaybreakとして発表した攻撃検証のRed Teamと、脆弱性修正を自動化するDefense Factoryの内容とデモ。",
+  "summary": "OpenAIのイベントCyber at the Frontierの本編。Greg Brockmanがサイバー防御の現状とPHPの脆弱性対応の事例を語り、Fouad MatinがGPT-6 Cyberの性能と範囲遵守の評価を示す。Clint GiblerはFirefox、PHP、Linuxでの脆弱性発見の成果を報告。続いてAlexander Thiemannが稼働中のアプリをエージェント群で攻撃検証するDaybreak Red Team（早期アクセス）を、Matt Boyleが他ツールの検出結果の重複排除、担当者割り当て、クラウド開発環境での修正検証を行うDaybreak Defense Factory（提供開始）をデモする。最後にIntuit、Block、Sophosの活用例を紹介する。",
+  "points": [
+    "Daybreak Red Teamはエージェント群が共有タスクキューと知識ベースで連携して稼働中のアプリを攻撃検証し、攻撃手順と最小限の修正案を示す",
+    "Daybreak Defense FactoryはWizやRed Teamなどの検出結果を重複排除し、担当者を割り当て、クラウド開発環境で検証した修正PRを作る",
+    "GPT-6 Cyberは範囲外の標的を試す評価で、安全策なしで99.9%、本番の安全策ありで100%認可範囲内に留まったと説明",
+    "GPT-6 Cyberを使ったパイプラインでLinuxのローカル権限昇格脆弱性を約1000件検証・修正し、3か月前のGPT-5.6 Cyberの5倍超だった",
+    "Sophosは検知・対応案件の52%をエージェントが最後まで処理し、平均対応時間が38分から89秒に短縮したと紹介"
+  ],
+  "moments": [
+    {"t": 202, "label": "PHPの脆弱性対応で協調開示した事例"},
+    {"t": 538, "label": "GPT-6 Cyberのベンチマークと安全性評価"},
+    {"t": 780, "label": "Firefox、PHP、Linuxでの脆弱性発見の成果"},
+    {"t": 1055, "label": "Daybreak Red Teamのデモ開始"},
+    {"t": 1452, "label": "Daybreak Defense Factoryのデモ開始"},
+    {"t": 1821, "label": "Intuit、Block、Sophosの活用事例"}
+  ],
+  "kind": "announcement",
+  "topics": ["safety", "agents", "coding"],
+  "audience": "AIによる脆弱性対策を検討するセキュリティ担当者",
+  "rating": 3,
+  "rating_reason": "新製品2つの発表本編で、デモと具体的な成果数値がまとまっており一次情報として有用",
+  "entities": ["Daybreak Red Team", "Daybreak Defense Factory", "GPT-6 Cyber", "Codex", "OpenAI", "Greg Brockman", "Linux"],
+  "basis": "transcript"
+}

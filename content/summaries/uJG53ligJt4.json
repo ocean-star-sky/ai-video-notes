@@ -1,0 +1,28 @@
+{
+  "id": "uJG53ligJt4",
+  "title_ja": "NVIDIA SC26 特別講演",
+  "tldr": "NVIDIAのIan BuckがSC26で、科学計算向けのRubin HPC、Nemotron for Science、量子誤り訂正などの発表と研究事例を紹介する講演。",
+  "summary": "NVIDIAのIan BuckがSupercomputing 2026で行った特別講演。2006年のSCで始まったCUDAの20年を振り返り、南極のIceCube観測所でDGX Sparkによりデータを現地処理する例や、DGX Spark向けHPCツールキットを紹介する。cuPhotonによるM87ブラックホールの再構成、Gordon Bell賞候補の銀河形成シミュレーション、IBMやFermilabとの量子誤り訂正の協業を説明。後半は科学向けのオープンモデルとエージェント開発ツールNemotron for Science、Vera CPUを採用したDKRZのスーパーコンピュータ、FP64からFP4まで対応するRubin HPC、光電融合スイッチを発表した。",
+  "points": [
+    "Rubin HPCはRubinアーキテクチャの科学計算向け派生GPUで、CUDAコア数を2倍超に増やし、Hopperの3倍超とする。2028年に投入予定",
+    "Nemotron for Scienceはオープンモデルと微調整・強化学習・エージェント構築の道具一式で、Argonneでは結合タンパク質設計のエージェントが新たな結合部位を2つ見つけた",
+    "JUPITERでの量子計算機のデジタルツイン・シミュレーションで、magic state cultivationにより論理演算1回に必要な操作数を10分の1にできると示した",
+    "CUDA-Qベースの新デコーダーにより、量子誤り訂正の実験データ処理が12週間から約45分に短縮されたという",
+    "Vera CPUを採用するDKRZの新システムは既存CPUクラスタ比でシミュレーション性能を2倍にし、消費電力は4分の1で済むと説明"
+  ],
+  "moments": [
+    {"t": 464, "label": "南極のIceCube観測所でのDGX Spark活用"},
+    {"t": 754, "label": "空間生物学や電子顕微鏡向けの新CUDA-Xライブラリ"},
+    {"t": 1341, "label": "量子計算の誤り訂正の研究と協業"},
+    {"t": 1776, "label": "Nemotron for Scienceの発表"},
+    {"t": 2221, "label": "Vera CPUとエージェント処理でのCPUの役割"},
+    {"t": 2514, "label": "科学計算向けGPU、Rubin HPCの発表"}
+  ],
+  "kind": "talk",
+  "topics": ["infra", "science", "agents"],
+  "audience": "HPCや科学計算の基盤に関わる研究者・技術者",
+  "rating": 3,
+  "rating_reason": "Rubin HPCなど新製品の発表本編で、科学計算での具体的な成果事例と数値が多い",
+  "entities": ["Ian Buck", "Rubin HPC", "Nemotron for Science", "Vera CPU", "DGX Spark", "CUDA-Q", "SC26"],
+  "basis": "transcript"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rlro5E4qhkw",
+  "title_ja": "RTX Sparkと私の物語: Gerardo Delgado Cabrera",
+  "tldr": "NVIDIAの社員が、RTX Sparkで子どもとAIの絵本を作り、出張先でゲームも楽しむ様子を語るPR動画。",
+  "summary": "NVIDIAでLocal AI担当のSenior Director of ProductであるスペインのGerardo Delgado Cabreraが、PCとの関わりを語る。子どもの頃にPentiumのPCで兄弟とDiabloを遊び、自作PCに魅了された。今は毎晩子どもと、その日の冒険の希望からAIで小さな絵本を作って楽しむ。出張中にはホテルで仲間とWorld of Warcraftのレイドを普段と同じFPSで遊べたとし、RTX Sparkは妥協しなくて済む初めてのシステムだと述べる。",
+  "points": [
+    "毎晩子どもとその日の冒険のアイデアを出し、AIで小さな絵本を作って一緒に読んでいる",
+    "概要欄によれば、仕事やゲームと同じノートPC上のオンデバイスAIで寝る前の物語を作っている",
+    "出張先のホテルでWorld of Warcraftのレイドを普段と同じFPS・環境で遊べたと話す"
+  ],
+  "moments": [
+    {"t": 34, "label": "子どもとAIで絵本を作る話"}
+  ],
+  "kind": "promo",
+  "topics": ["infra", "creative"],
+  "audience": "RTX Sparkに関心があるPCユーザー",
+  "rating": 1,
+  "rating_reason": "社員の体験談によるPR動画で、製品の具体的な仕様や性能の情報はない",
+  "entities": ["NVIDIA RTX Spark", "Gerardo Delgado Cabrera", "オンデバイスAI", "World of Warcraft"],
+  "basis": "transcript"
+}

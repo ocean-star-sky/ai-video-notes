@@ -1,0 +1,66 @@
+{
+  "id": "mHNKuH-9OxU",
+  "title_ja": "推論が訓練の12倍重要な理由：YC Paper Club 推論編",
+  "tldr": "Together AI、Ollama、Luminal、SGLangの登壇者が、APIリクエストからGPUまでの推論スタックの最適化手法を順に解説する勉強会。",
+  "summary": "YC Paper Clubの推論回。司会はDeepSeek V3の公開値（訓練約280万H800時間、推論1日約4.3万H800時間）から推論FLOPSは年に訓練の約6倍、重みの寿命2年なら12倍重要だと示す。Together AIのDan Fuはルーティング、トークナイズ、スケジューラ、prefill/decodeの流れとカーネル・並列化・量子化の工夫を説明。OllamaのJeff Morganは同じオープンモデルでも提供事業者で品質差が大きいと指摘し監視手法を紹介。LuminalのJoe Fiotiは等価性飽和と実機計測による探索型コンパイラを、SGLangのLiangsheng YinはRadixAttentionから階層キャッシュ、統合メモリプールまでを語る。",
+  "points": [
+    "DeepSeek V3の数値から推論は訓練の約6倍のFLOPSを年に消費し、論文でも訓練FLOPSでなく推論FLOPSを揃えて比較すべきだと司会が主張",
+    "Together AIはエージェントによるカーネル自動最適化や72GPUラックでのエキスパート並列を紹介し、MiniMax M3のNVFP4量子化で元のFP8と同等の性能を再現した",
+    "Ollamaによれば同じオープンモデルでも最悪と最良の提供事業者の差は、オープンとクローズドのモデル差より大きく、15ステップのエージェント作業では誤差が積み重なる",
+    "Luminalはモデルを14〜15個の基本演算に分解し、等価性飽和で書き換え候補を広げたうえで実機で実行時間を測って最速の実装を選ぶ",
+    "SGLangはRadixAttentionでプレフィックスを共有し、オーバーラップスケジューリング、L1〜L3階層キャッシュ（TTFT 56%減）、統合Radix木を開発した"
+  ],
+  "moments": [
+    {
+      "t": 94,
+      "label": "DeepSeek V3の数値で推論と訓練のFLOPS比を試算"
+    },
+    {
+      "t": 734,
+      "label": "Dan Fuが推論リクエストの流れを解説開始"
+    },
+    {
+      "t": 1505,
+      "label": "エージェントでカーネルを最適化するTogether Compiler"
+    },
+    {
+      "t": 1964,
+      "label": "MiniMax M3をNVFP4に量子化した事例"
+    },
+    {
+      "t": 2886,
+      "label": "提供事業者間の品質差はオープン対クローズドより大きい"
+    },
+    {
+      "t": 3871,
+      "label": "Joe Fiotiが等価性飽和コンパイラを解説"
+    },
+    {
+      "t": 5430,
+      "label": "Liangsheng YinがSGLangのRadixAttentionを解説"
+    },
+    {
+      "t": 5984,
+      "label": "階層キャッシュでTTFTを56%削減"
+    }
+  ],
+  "kind": "talk",
+  "topics": [
+    "infra",
+    "models",
+    "startup"
+  ],
+  "audience": "LLM推論基盤の性能とコストを改善したいエンジニア",
+  "rating": 3,
+  "rating_reason": "推論スタックの各層を実務者が具体的な数値と手法で解説し、技術的な密度が高い",
+  "entities": [
+    "Together AI",
+    "Ollama",
+    "Luminal",
+    "SGLang",
+    "RadixAttention",
+    "DeepSeek V3",
+    "NVFP4"
+  ],
+  "basis": "transcript"
+}

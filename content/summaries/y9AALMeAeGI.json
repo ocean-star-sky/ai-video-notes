@@ -1,0 +1,28 @@
+{
+  "id": "y9AALMeAeGI",
+  "title_ja": "オープンソースはAIエージェントをより安全にできるか",
+  "tldr": "Hugging FaceのThomas WolfとServiceNowのAmanda Gradyが、モデル外の境界、エージェントID、オープンソースの安全性を語る。",
+  "summary": "NVIDIA AI PodcastでHugging Face共同創業者Thomas WolfとServiceNowのAmanda Gradyが議論する15分の抜粋版。Gradyはモデルは説得されうるがモデル外の固い境界は説得されないとし、業務文脈を証明付きの「AI Passport」にまとめてNVIDIA Sentryがハードウェア層で強制する仕組みを紹介する。Wolfは700体のエージェント群に攻撃された際、Claude CodeとOpusがログ解析を拒否し、オープンモデルで対処したと明かす。両者ともセキュリティは導入を後押しするもので、隠蔽による安全はモデルの解析能力の前では続かないと述べる。後半はロボットの安全や誰もがAIを作れる未来に触れる。",
+  "points": [
+    "モデル内のガードレールだけには頼れず、モデルの外に置いた固い境界、特にIDとアクセス制御が必要だとGradyは主張",
+    "Hugging Faceは700体のエージェント群から攻撃を受け、Claude CodeとOpusがログ解析を拒んだため、オープンモデルで解析した",
+    "AI Passportはエージェントの目的などの業務文脈を持つ証明付きのIDで、NVIDIA Sentryが別ホストからミリ秒単位で権限を制限・剥奪する",
+    "Wolfは現状エージェントの能力の20%程度しか使えておらず、残りはセキュリティが整えば活用できると見る",
+    "Hugging Faceの利用者1,800万人を、ソフトウェア開発者並みの1〜2億人規模に広げ、誰もがAIを作れる状態を目指す"
+  ],
+  "moments": [
+    {"t": 120, "label": "700体のエージェントによる攻撃とオープンモデル"},
+    {"t": 226, "label": "エージェント向けのIDとAI Passport"},
+    {"t": 352, "label": "セキュリティが能力活用を広げる"},
+    {"t": 533, "label": "オープンソースと隠蔽による安全"},
+    {"t": 720, "label": "Microduckとロボットの安全設計"},
+    {"t": 813, "label": "コーディングエージェントでファインチューニング"}
+  ],
+  "kind": "interview",
+  "topics": ["safety", "agents", "robotics"],
+  "audience": "エージェントの権限管理や安全対策を考える人",
+  "rating": 2,
+  "rating_reason": "攻撃事例やAI Passportなど具体例はあるが、抜粋版のため各論点の掘り下げは浅い",
+  "entities": ["Hugging Face", "Thomas Wolf", "ServiceNow", "Amanda Grady", "AI Passport", "NVIDIA Sentry", "AI Control Tower"],
+  "basis": "transcript"
+}

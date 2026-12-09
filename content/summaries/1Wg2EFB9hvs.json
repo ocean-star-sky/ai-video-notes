@@ -1,0 +1,23 @@
+{
+  "id": "1Wg2EFB9hvs",
+  "title_ja": "Decisionsによる組み込み委任（GPT-Live講座）",
+  "tldr": "GPT-LiveをDecisions APIと連携して定義済みの質問に素早く答えを得る委任の設定と、会話を評価するトリガーの使い方を解説する。",
+  "summary": "OpenAI の GPT-Live 講座の1レッスン。前回の Responses 委任に続き、組み込み連携の Decisions を扱う。Decisions はテキスト・画像・JSON を入力に取り、yes/no 条件が真である確率を返す predicate、選択肢から選ぶ choice、低・中・高などの段階に照らして数値を返す score の3種類の質問に対応する。設定では質問と回答の指示、選択肢や段階を定義し、GPT-Live にいつ委任するかを指示する。会話文脈は GPT-Live が自動で渡し、ブラウザはデータチャネルで答えを受け取る。委任とは別に、ユーザーや GPT-Live の発話を随時評価するトリガーとしても使え、アバターの表情調整などに使えるという。",
+  "points": [
+    "Decisionsはテキスト・画像・JSONを入力に、predicate、choice、scoreの3種類の質問へ素早く答える",
+    "predicateは条件が真である確率を返し、scoreは低・中・高などの段階の間に入り得る数値を返す",
+    "委任の設定では質問と回答指示、選択肢や段階を定義し、会話文脈はGPT-Liveが自動で渡す。質問はセッション中に更新できる",
+    "Decisionsのトリガーは発話の書き起こしを随時評価し、委任とは独立に動くためResponsesバックエンドと併用できる"
+  ],
+  "moments": [
+    {"t": 19, "label": "predicate・choice・scoreの3種類の質問"},
+    {"t": 62, "label": "Decisionsトリガーによる発話の評価"}
+  ],
+  "kind": "tutorial",
+  "topics": ["coding", "agents"],
+  "audience": "GPT-Liveで音声エージェントを作る開発者",
+  "rating": 2,
+  "rating_reason": "Decisionsの質問の種類と設定の流れを簡潔に説明しており、実装前の把握に向く",
+  "entities": ["GPT-Live", "Decisions API", "Responses", "predicate", "OpenAI"],
+  "basis": "transcript"
+}

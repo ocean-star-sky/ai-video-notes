@@ -1,0 +1,17 @@
+{
+  "id": "soNLXvgUqNY",
+  "title_ja": "いとこ会「La Cousinade」",
+  "tldr": "63人のいとこが集まるいとこ会のためにChatGPTでサイトを作った例を描く、OpenAIの30秒の短い動画。",
+  "summary": "OpenAIが公開した30秒の動画。字幕は無く、概要欄には63人のいとこが集まるいとこ会と、ChatGPTで作ったサイトという2点だけが書かれている。サイトの内容や作り方の説明は概要欄からは分からない。",
+  "points": [
+    "概要欄によれば、63人のいとこが集まる会のためのサイトをChatGPTで作った例を扱う"
+  ],
+  "moments": [],
+  "kind": "promo",
+  "topics": ["creative"],
+  "audience": "ChatGPTの日常的な使われ方の例を見たい人",
+  "rating": 1,
+  "rating_reason": "字幕が無く概要欄も2文だけの短いPR動画で、得られる情報が少ない",
+  "entities": ["ChatGPT", "OpenAI"],
+  "basis": "description"
+}

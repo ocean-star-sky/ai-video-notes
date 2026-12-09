@@ -1,0 +1,24 @@
+{
+  "id": "7yJ3U57vyaA",
+  "title_ja": "FineART：ScaleとHugging Faceのロボティクスデータセットとモデル",
+  "tldr": "Scaleがサブタスク注釈付きのオープンなロボティクスデータセットFineARTと、Hugging Faceと作ったFineART VLAを発表する。",
+  "summary": "Scaleが初のオープンソースのロボティクスデータセットFineARTを発表する。4万件超のエピソードすべてにサブタスク注釈を付け、サブタスク数は50万を超える。Hugging FaceのLeRobotチームと共同で、高レベルの計画器と低レベルの動作実行器を1つにまとめたFineART VLAも公開し、LeRobotにネイティブ統合された初のデュアルシステムVLAだとする。3,400回の実機評価では、FineARTでのミッドトレーニングにより空間指示タスクの成功率が68ポイント、朝食準備タスクが60ポイント上がった。データ、モデルの重み、学習コードはHugging Faceで公開している。",
+  "points": [
+    "FineARTは4万件超のエピソードを含み、すべてにサブタスク注釈が付き、サブタスクは50万超。",
+    "FineART VLAは高レベルの計画器と低レベルの動作実行器を統合し、LeRobotにネイティブ統合された。",
+    "トークン化した行動、サブタスクのテキスト、連続値の行動の3つを目的に学習し、階層推論とフラット推論に対応する。",
+    "3,400回の実機評価で、空間指示タスクの成功率が68ポイント、朝食準備タスクが60ポイント向上した。",
+    "新しいタスクや形態の異なるロボットへのゼロショット転移も確認したとしている。"
+  ],
+  "moments": [
+    {"t": 31, "label": "計画器と実行器を統合したFineART VLA"},
+    {"t": 93, "label": "ミッドトレーニングによる成功率の向上"}
+  ],
+  "kind": "announcement",
+  "topics": ["robotics", "models"],
+  "audience": "ロボット学習のデータやVLAを扱う研究者",
+  "rating": 2,
+  "rating_reason": "短い発表だが、データ規模や評価結果など一次情報の数値がそろっている。",
+  "entities": ["FineART", "FineART VLA", "Scale", "Hugging Face", "LeRobot", "VLA", "RoboAnnotate"],
+  "basis": "transcript"
+}

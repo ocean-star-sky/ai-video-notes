@@ -1,0 +1,44 @@
+{
+  "id": "ndtnt5kWT5A",
+  "title_ja": "NVIDIA Halos SAFE：路上試験からシミュレーションまでの自動運転安全評価",
+  "tldr": "NVIDIAが発表した自動運転の安全評価の枠組みHalos SAFEが、実車試験、シミュレーション、車載ハードをどう一つのループでつなぐかを説明する。",
+  "summary": "NVIDIAが自動運転車の安全評価の枠組みHalos SAFEを発表した。路上試験、シミュレーション、フリートデータを一つの安全ループで結び、各国のNCAP試験向けテスト群と、L2運転支援からL4ロボタクシーまでの評価を提供する。テストコースの計測を正解とし、Omniverse NuRecで再構成した場面で同じ試験を再現して比較する。DRIVE AGX Thorを含むハードウェア・イン・ザ・ループ試験や、実車に仮想の危険を入力する試験も行い、Cosmosで照明、天候、路面、交通の変種を数千通り生成する。冒頭ではMercedes-Benz CLAが2025年のEuro NCAP最優秀車だったことに触れる。",
+  "points": [
+    "Halos SAFEはNCAP試験向けのテスト群と、L2からL4ロボタクシーまでの安全評価を提供する",
+    "テストコースの計測を正解とし、Omniverse NuRecで再構成したシミュレーション結果と照合する",
+    "DRIVE AGX Thorを含むハードウェア・イン・ザ・ループ試験や、実車に仮想の障害物を見せる試験を行う",
+    "Cosmosで照明、天候、路面、交通条件を変えた数千通りの変種をオフラインで生成する",
+    "各結果を安全目標と照らし合わせて合否と理由を把握し、次のソフトウェア版の開発と再試験に戻す"
+  ],
+  "moments": [
+    {
+      "t": 34,
+      "label": "実走行の計測を正解データとして使う"
+    },
+    {
+      "t": 64,
+      "label": "ハードウェア・イン・ザ・ループと仮想危険の試験"
+    },
+    {
+      "t": 97,
+      "label": "Cosmosで条件の変種を生成"
+    }
+  ],
+  "kind": "announcement",
+  "topics": [
+    "robotics",
+    "safety"
+  ],
+  "audience": "自動運転の安全検証や認証に関わる技術者",
+  "rating": 2,
+  "rating_reason": "短いが、評価ループの構成要素と各工程の役割が具体的に説明される",
+  "entities": [
+    "NVIDIA Halos SAFE",
+    "Omniverse NuRec",
+    "NVIDIA Cosmos",
+    "DRIVE AGX Thor",
+    "Euro NCAP",
+    "Mercedes-Benz CLA"
+  ],
+  "basis": "transcript"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "mFv4VRoFj-k",
+  "title_ja": "垂直統合と水平オープン：CUDAとCUDA-Xが支えるAIファクトリー",
+  "tldr": "NVIDIAの「垂直統合・水平オープン」の意味と、CUDA/CUDA-Xライブラリの役割、エージェントスキル化が開発者の仕事に与える影響が分かる。",
+  "summary": "NVIDIAのAI Factory Insider第5回。ホストのKaushik Shirhattiが、業界ソリューション担当VPのPradeep GuptaとCUDAアーキテクトのStephen Jonesに話を聞く。垂直統合は性能を最大化するフルスタック設計、水平オープンは各層をパートナーに開くことだと定義。CUDAは「アプリとGPUをつなぐ層の集合」で、CUDA-Xは最適化済みの再利用ライブラリ群だと説明する。「オープン」は無償で許可なく使え、その上の事業は利用者のIPになるという意味だと整理。ハードとの協調設計で旧世代GPUにも改良を届ける方針や、全CUDA-Xライブラリをエージェントのスキルとして提供する計画、開発者が「エージェントの管理者」になる変化も語る。",
+  "points": [
+    "垂直統合は性能のためのフルスタック設計、水平オープンはハード・ミドルウェア・モデル開発者など全層をエコシステムに開放すること",
+    "Stephen Jonesは入社1週目にCUDA用のprintfを書いたと回想。初期は性能デバッガが無く、ExcelのスプレッドシートからVisual Profilerが生まれた",
+    "CUDA-Xは900以上のライブラリ（cuBLAS、cuDF、BioNeMo、MONAIなど）でパートナー製も含む。cuDNNはcuBLASやCUTLASSの上に構築",
+    "CUDAの「オープン」はオープンソースやベンダー中立ではなく、無償で使えて上に築いた事業が利用者のものになること、C++などの標準準拠を指すという",
+    "全CUDA-Xライブラリをエージェントのスキルとして提供する方針。Jonesは今年ほぼコードを書かずプロンプトで開発し、3倍の量をこなせると語る"
+  ],
+  "moments": [
+    {
+      "t": 95,
+      "label": "「垂直統合・水平オープン」の定義"
+    },
+    {
+      "t": 541,
+      "label": "CUDAとは何か、CUDA初期とprintfの逸話"
+    },
+    {
+      "t": 856,
+      "label": "CUDAとCUDA-Xライブラリの違い"
+    },
+    {
+      "t": 1527,
+      "label": "ハードとソフトの協調設計と旧世代GPU対応"
+    },
+    {
+      "t": 1861,
+      "label": "CUDA-Xライブラリをエージェントのスキルに"
+    },
+    {
+      "t": 1979,
+      "label": "エージェント時代の開発者の仕事の変化"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "infra",
+    "coding",
+    "agents"
+  ],
+  "audience": "CUDAエコシステムの全体像を知りたい開発者",
+  "rating": 2,
+  "rating_reason": "社内関係者の対談でCUDAの位置づけは分かるが、技術的な深掘りや新発表は少なめ。",
+  "entities": [
+    "CUDA",
+    "CUDA-X",
+    "Stephen Jones",
+    "Pradeep Gupta",
+    "cuDNN",
+    "Agent Skills",
+    "AI Factory"
+  ],
+  "basis": "transcript"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "UOfmD1fY-i8",
+  "title_ja": "AIで法務の未来をつくる Legora CEO Max Junestrand",
+  "tldr": "法務向けAIのLegoraを率いるMax Junestrandが、顧客での効果、創業の経緯、OpenAIのモデルとの関係を語る短い事例動画。",
+  "summary": "OpenAIの「Intelligence at Work」シリーズで、Legoraの共同創業者兼CEOのMax Junestrandが登場する。Legoraを「法務の業務を動かすOS」と位置付け、法務サービスは需要に供給が追いつかず、全契約のレビューや事前のデューデリジェンスができていないと指摘。Fortune 100の顧客で契約の処理時間が90%短縮、外部費用を2,000万ドル以上削減した例を挙げる。BERTで構想しGPT-3.5で実現の目処が立ち大学を離れた経緯や、成長してもAIネイティブであり続ける方針も語る。",
+  "points": [
+    "Fortune 100の顧客では契約の処理時間を90%短縮し、外部の訴訟・デューデリジェンス費用を2,000万ドル以上削減、弁護士1人あたり週9.5時間を生んだという。",
+    "法務分野は供給制約が根本にあり、全契約のレビューやIC前のデューデリジェンスができていないとJunestrandは述べる。",
+    "構想はGoogleのBERTの頃に生まれたが、難しいユースケースはGPT-3.5で初めて機能し、それを機に大学を離れたという。",
+    "Legoraを速いF1カー、OpenAIのモデルをそのエンジンに例え、急成長しても低い自尊心でAIネイティブを保つ方針を示す。"
+  ],
+  "moments": [
+    {"t": 0, "label": "Fortune 100顧客での削減効果"},
+    {"t": 95, "label": "BERTからGPT-3.5へ、創業の経緯"}
+  ],
+  "kind": "case",
+  "topics": ["business", "startup"],
+  "audience": "法務分野でのAI活用に関心のある人",
+  "rating": 1,
+  "rating_reason": "数値はあるが4分弱の顧客紹介映像で、製品の具体的な仕組みは語られない",
+  "entities": ["Legora", "Max Junestrand", "OpenAI", "GPT-3.5", "BERT", "Intelligence at Work"],
+  "basis": "transcript"
+}

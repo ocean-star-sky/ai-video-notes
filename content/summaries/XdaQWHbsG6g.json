@@ -1,0 +1,27 @@
+{
+  "id": "XdaQWHbsG6g",
+  "title_ja": "Microsoft 365 Copilot入門：Chatと各アプリでの活用",
+  "tldr": "Copilot製品チームの担当者が、スーパーアプリ化の狙い、ChatとCoworkの使い分け、Word・Excel・Teamsなどでの便利な機能を紹介する。",
+  "summary": "Microsoft Copilotの製品チームに立ち上げ時から在籍する担当者が、Copilot Chatを中心に入門的な機能紹介をする。Work IQによる個人と組織の文脈理解、モデル選択、エージェント基盤、統制機能を概観し、Copilotを1つのスーパーアプリにまとめる理由として競合動向、製品を切り替えない体験、利用が増えるほど個人理解が深まる仕組みの3点を挙げる。Chatはアプリ内での日常的な支援、Coworkは委任する複雑な多段階作業と整理する。データソースの切り替え、組織独自のプロンプト候補、音声とVision、Word・Excel・PowerPoint・Outlook・Teamsでの活用例とプロンプトの工夫を紹介する。",
+  "points": [
+    "スーパーアプリ化の理由は、市場の流れへの対応、タスクが変わっても製品を移らない体験、利用ごとに個人理解が深まるフライホイールの3点",
+    "Chatは全社員向けにアプリ内で下書き・要約・議事録などを支援し、Coworkは委任する複雑な多段階作業に向くと整理する",
+    "プラスメニュー内の「データソースの変更」で参照先を切り替えられる。組織独自のプロンプト候補を追加でき、Prompt Galleryは名称がPrompt Labに変わった",
+    "PowerPointは組織のブランドキットに沿って作成でき、Outlookは優先する相手を指定して会議出欠の返信を任せられる",
+    "Teamsではファシリテーターを会議に加えると、議題の進行管理、リアルタイムのメモ、アクション項目の整理を任せられる"
+  ],
+  "moments": [
+    {"t": 152, "label": "Copilotをスーパーアプリにする3つの理由"},
+    {"t": 277, "label": "ChatとCoworkの違い"},
+    {"t": 482, "label": "プラスメニューとデータソースの切り替え"},
+    {"t": 886, "label": "Word・Excel・PowerPointでの活用"},
+    {"t": 1138, "label": "Teamsのファシリテーター機能"}
+  ],
+  "kind": "explainer",
+  "topics": ["howto", "business"],
+  "audience": "Microsoft 365 Copilotを使い始めた一般ユーザー",
+  "rating": 2,
+  "rating_reason": "見落としがちな機能の紹介は実用的だが、入門的な製品紹介で深い議論はない",
+  "entities": ["Microsoft 365 Copilot", "Copilot Chat", "Copilot Cowork", "Work IQ", "Prompt Lab", "Microsoft Teams"],
+  "basis": "transcript"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "87DwPZhcdTQ",
+  "title_ja": "GPT-Liveの紹介",
+  "tldr": "OpenAIの音声モデルGPT-Liveの特徴である全二重の会話と処理の委任を実演し、API向け講座の構成を示す導入回。",
+  "summary": "OpenAIの開発者向けGPT-Live講座の第1回。講師のAartiがGPT-Live自身に特徴を説明させながら、2つの要点を示す。1つ目は話しながら聞ける全二重（full duplex）で、相づちには話し続け、質問で割り込まれると応答する。2つ目は委任で、複雑な処理を別のモデルやエージェントに渡し、会話を続けたまま結果を戻す。既存のテキスト型アプリやワークフローを裏側につなげば音声で使えるようになるという。利用例としてYelp、Speak、Fin、CognitionのDevinを挙げ、講座ではAPI接続、音声選択とプロンプト、ResponsesやDecisionsとの連携、クライアント委任、評価までを扱うと予告する。",
+  "points": [
+    "GPT-LiveはChatGPTで使われている新世代の音声モデルで、APIを通じて自分のアプリに組み込める",
+    "全二重のため、「mm」などの相づちでは話し続け、質問で割り込まれるとそれに応じる",
+    "委任により複雑な処理を別モデルやエージェントへ渡し、会話を続けながら結果を会話に戻せる。既存のバックエンドも接続先にできる",
+    "利用例はYelpの予約・注文、Speakの語学レッスン、Finのサポート、CognitionのDevinへの音声追加",
+    "講座は接続と最初のアプリ作成、音声とプロンプトの調整、Responses・Decisions連携、トランスクリプトトリガー、クライアント委任、評価で構成"
+  ],
+  "moments": [
+    {"t": 30, "label": "GPT-Liveが全二重の会話を実演"},
+    {"t": 94, "label": "委任の仕組みと既存バックエンドの接続"}
+  ],
+  "kind": "tutorial",
+  "topics": ["howto", "models", "agents"],
+  "audience": "音声AIを自社アプリに組み込みたい開発者",
+  "rating": 2,
+  "rating_reason": "GPT-Liveの要点と講座の範囲を短く把握できる導入回",
+  "entities": ["GPT-Live", "OpenAI", "full duplex", "Responses", "Decisions", "Devin", "Yelp"],
+  "basis": "transcript"
+}

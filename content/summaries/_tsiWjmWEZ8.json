@@ -1,0 +1,36 @@
+{
+  "id": "_tsiWjmWEZ8",
+  "title_ja": "NVIDIA RTX Spark：Windows PC の新たな始まり",
+  "tldr": "NVIDIA RTX Spark 搭載 Windows ノート PC の CM。開発、制作、ゲームを1台でこなせると訴える。",
+  "summary": "NVIDIA による75秒の CM。ナレーションは「初めての PC を覚えているか」と問いかけ、他人が作った世界で遊ぶことから自分の世界を想像するようになり、アイデアが大きくなるにつれて PC への要求も増えたと振り返る。そのうえで新しい時代に入ったとして、1台の高性能ノート PC で開発、制作、ゲームのすべてができると締めくくる。概要欄では AI をローカルで構築できる点も挙げ、RTX Spark を Windows PC の新たな始まりと位置付ける。性能値や価格は示されない。",
+  "points": [
+    "ナレーションは初めての PC の記憶から、創作への要求が大きくなる流れを描く",
+    "1台の高性能ノート PC で開発、制作、ゲームのすべてができる点を訴求する",
+    "概要欄は AI のローカル構築も用途に挙げ、RTX Spark を Windows PC の新たな始まりと呼ぶ",
+    "仕様、性能値、価格など購入判断に使える具体的な情報は、映像でも概要欄でも示されない"
+  ],
+  "moments": [
+    {
+      "t": 32,
+      "label": "PC も新しい時代に入ったと語る"
+    },
+    {
+      "t": 62,
+      "label": "1台のノート PC で開発・制作・ゲーム"
+    }
+  ],
+  "kind": "promo",
+  "topics": [
+    "infra",
+    "creative"
+  ],
+  "audience": "AI 対応の Windows ノート PC を検討する人",
+  "rating": 1,
+  "rating_reason": "75秒の CM で、仕様や価格など判断材料になる具体情報が無いため",
+  "entities": [
+    "NVIDIA RTX Spark",
+    "NVIDIA",
+    "Windows"
+  ],
+  "basis": "transcript"
+}

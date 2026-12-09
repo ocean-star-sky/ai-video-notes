@@ -1,0 +1,21 @@
+{
+  "id": "WFxgq6HWT0k",
+  "title_ja": "AIグラスで美術を感じる: 視覚障害者向け美術館ツアー",
+  "tldr": "MilanのPinacoteca di Breraで、視覚障害者がAIグラスで絵画の音声解説を聞くMetaの試験的取り組みを紹介する。",
+  "summary": "Meta、Pinacoteca di Brera、EssilorLuxotticaによる試験的な取り組み「Sensing Art」の紹介映像。視覚障害のある来館者が絵の前でグラスのつるに触れると作品が認識され、Associazione Nazionale Subvedentiが開発したDescriVedendoの音声解説が始まる。CaravaggioのThe Supper at Emmausの例や、「Hey Meta」でCaravaggioの代表作を尋ねる場面が映る。美術館側は収蔵品を誰にでも届けることが国立美術館の目標だと語る。概要欄によると対象は8作品で、グラスは無料で貸し出す。",
+  "points": [
+    "絵の前でグラスのつるに触れると作品を認識し、DescriVedendoの音声解説が流れる",
+    "Hey Metaで作家の代表作を尋ねるなど、追加の質問にも答える",
+    "概要欄によると8作品が対象で、形態の描写、美術史的背景、作家の経歴と移動案内を開放型スピーカーで聞ける"
+  ],
+  "moments": [
+    {"t": 38, "label": "Caravaggio作品の解説とHey Metaへの質問"}
+  ],
+  "kind": "case",
+  "topics": ["society", "creative"],
+  "audience": "AIによるアクセシビリティ支援に関心がある人",
+  "rating": 2,
+  "rating_reason": "短い紹介だが、使い方と解説の仕組みが実際の場面で分かる",
+  "entities": ["Meta AI glasses", "Pinacoteca di Brera", "EssilorLuxottica", "DescriVedendo", "Sensing Art", "Caravaggio"],
+  "basis": "transcript"
+}

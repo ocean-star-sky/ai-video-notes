@@ -1,0 +1,25 @@
+{
+  "id": "NNw_VdIL18o",
+  "title_ja": "Azure Cosmos DBでAIエージェントを本番運用する",
+  "tldr": "旅行プランナーを例に、本番のAIエージェントを観測・評価・最適化の3段階で運用する枠組みと、Azure Cosmos DBが果たす役割を説明する。",
+  "summary": "Code with Azure Cosmos DBシリーズの最終回。MicrosoftのMarko HottiとMadeline Eganが、AIエージェントを本番で運用するための観測・評価・最適化の流れを説明する。観測では、ツール呼び出しやルーティング、記憶の読み書きを含むトレースをLangSmithやMicrosoft Agent Framework、Microsoft Foundryで確認し、OpenTelemetryで既存の監視基盤にも流せるとする。評価ではLLM-as-a-judgeや回帰テスト、CI/CDへの組み込みに加え、前回の「深夜便を使わない」という好みを新しいセッションで守れるかを検証する例を示す。最適化はCosmos DBのRU、検索、記憶、LLMの4層で考えると述べる。",
+  "points": [
+    "各リクエストのトレースにツール呼び出し、ルーティング判断、Azure Cosmos DBへの記憶の読み書きが記録され、LangSmithで一括して見られる",
+    "評価はソフトウェアのテストと同様に扱い、LLM-as-a-judgeによる自動チェック、回帰テスト、CI/CDでの事前検証を行う",
+    "Cosmos DB固有の評価として、保存した好み（深夜便を避ける）が別セッションで正しく思い出されるかを永続化された状態に対して検証する",
+    "最適化はインデックス・パーティション・クエリ設計によるRU削減、検索の調整、会話履歴の要約・圧縮、プロンプトの絞り込みによるトークン削減の4層"
+  ],
+  "moments": [
+    {"t": 91, "label": "トレースでエージェントの挙動を観測する"},
+    {"t": 156, "label": "LLM-as-a-judgeと回帰テストによる評価"},
+    {"t": 188, "label": "記憶した好みを別セッションで検証する評価"},
+    {"t": 249, "label": "RU・検索・記憶・LLMの4層での最適化"}
+  ],
+  "kind": "explainer",
+  "topics": ["agents", "coding"],
+  "audience": "AIエージェントを本番運用する開発者",
+  "rating": 2,
+  "rating_reason": "運用の観点が整理されていて実務の参考になるが、具体的な設定や数値は示されない",
+  "entities": ["Azure Cosmos DB", "LangSmith", "Microsoft Agent Framework", "Microsoft Foundry", "OpenTelemetry", "LLM-as-a-judge"],
+  "basis": "transcript"
+}

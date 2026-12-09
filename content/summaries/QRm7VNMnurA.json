@@ -1,0 +1,27 @@
+{
+  "id": "QRm7VNMnurA",
+  "title_ja": "Sites と次世代の Web アプリ（DevDay 2026）",
+  "tldr": "OpenAI の Sites で、Codex への指示からサイトを作り、プラグインや定期タスク、注釈、WebMCP で共同作業・エージェント対応する方法を示す。",
+  "summary": "OpenAI DevDay 2026 のセッションで、Developer Experience チームの Katja と Sites のリードエンジニア John が Sites を紹介する。社内アプリを Codex から手軽にデプロイする試作が広まって製品化した経緯を語り、すでに800万サイトをホストしていると述べる。デモでは、リリース管理用のスプレッドシートを Codex への指示だけで一覧・ボード・カレンダー表示のサイトにし、Google Drive の資料から毎朝更新する定期タスクを設定する。さらに閲覧者ごとの Linear 連携、編集用のカスタム注釈、WebMCP で利用者のエージェントがサイトを操作するギフトボックス作成アプリを実演する。",
+  "points": [
+    "Sites は公開から数か月で800万サイトをホストし、OpenAI 社内では従業員の70%超がスライドや表計算の代わりなどに自作している",
+    "Sites には SQLite データベースが付き、プラグインと定期タスクでデータを更新すれば再デプロイなしで表示が変わる。サイト向け定期タスクを今回発表",
+    "非公開サイトは Sign-in with ChatGPT で認証され、閲覧者が自分のプラグインを持ち込める。同じサイトでも各自の Linear チケットを表示・更新できる",
+    "ChatGPT のアプリ内ブラウザに注釈の拡張機能を追加。HTML に提案プロンプトや独自の操作部品を埋め込み、Codex による編集を助ける",
+    "WebMCP はサイトがツールを公開し、利用者のエージェントが UI のクリックではなくツール経由で操作するブラウザ標準。computer use より速く安価になり得る"
+  ],
+  "moments": [
+    {"t": 149, "label": "スプレッドシートからサイトを作る指示"},
+    {"t": 266, "label": "プラグインと定期タスクの説明"},
+    {"t": 635, "label": "閲覧者ごとの Linear データ表示"},
+    {"t": 725, "label": "カスタム注釈による編集"},
+    {"t": 926, "label": "WebMCP でエージェントがサイトを操作"}
+  ],
+  "kind": "talk",
+  "topics": ["coding", "agents", "creative"],
+  "audience": "社内ツールや Web アプリを手早く作りたい開発者",
+  "rating": 2,
+  "rating_reason": "新機能を実演で具体的に示すが、Sites 利用者向けの製品紹介が中心",
+  "entities": ["OpenAI Sites", "Codex", "ChatGPT", "WebMCP", "Sign-in with ChatGPT", "Linear", "DevDay 2026"],
+  "basis": "transcript"
+}

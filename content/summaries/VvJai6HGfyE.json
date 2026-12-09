@@ -1,0 +1,45 @@
+{
+  "id": "VvJai6HGfyE",
+  "title_ja": "プロンプトから歩くロボットへ：NVIDIA RTX Sparkでの開発",
+  "tldr": "Hugging FaceのロボットMicro Duckを、RTX Spark上のエージェントとIsaac Sim、クラウドのIsaac Labで歩かせる流れのデモ。",
+  "summary": "NVIDIAがRTX Sparkを使ったロボット開発の流れを2分半で見せる。開発者はコースと学習内容を説明し、エージェントがコースに必要な物体を計画する。GPT-6 AstraがFreeCADで3Dモデルを作り、Blenderで材質を付け、SimReadyの資産で物理特性を加え、Isaac Simでシーンを組む。Micro Duckの関節やアクチュエーターを設定してNewton物理エンジンで動きを確かめ、クラウドのIsaac Labで多数の個体を並列に強化学習させる。Omniverseでカメラを模擬して知覚も学ばせ、得たポリシーをRTX Spark上のIsaac Simで複数ロボットを使って検証してから実機に配備する。",
+  "points": [
+    "エージェントがFreeCAD、Blender、SimReadyの資産をつなぎ、Isaac Simの訓練環境を自動で組み立てる",
+    "Micro Duckの関節やアクチュエーターを設定し、Newton物理エンジンで動きを模擬する",
+    "大規模な学習はクラウドのIsaac Labで数千体を並列に回し、転倒のたびにポリシーを改善する",
+    "学習済みポリシーをRTX Sparkに戻してIsaac Simで検証し、実機のMicro Duckに配備する"
+  ],
+  "moments": [
+    {
+      "t": 39,
+      "label": "エージェントが3D資産を作りシーンを構成"
+    },
+    {
+      "t": 73,
+      "label": "関節設定とIsaac Labでの並列学習"
+    },
+    {
+      "t": 135,
+      "label": "ポリシーを検証し実機へ配備"
+    }
+  ],
+  "kind": "demo",
+  "topics": [
+    "robotics",
+    "agents",
+    "infra"
+  ],
+  "audience": "シミュレーションでロボット学習を試したい開発者",
+  "rating": 2,
+  "rating_reason": "短いが、資産作成から学習・検証・実機配備までの工程が具体的に示される",
+  "entities": [
+    "NVIDIA RTX Spark",
+    "Micro Duck",
+    "GPT-6 Astra",
+    "Isaac Sim",
+    "Isaac Lab",
+    "Newton",
+    "Omniverse"
+  ],
+  "basis": "transcript"
+}

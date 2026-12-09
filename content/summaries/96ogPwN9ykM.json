@@ -1,0 +1,22 @@
+{
+  "id": "96ogPwN9ykM",
+  "title_ja": "ChatGPT Voiceで用事を片付ける",
+  "tldr": "ChatGPT Voiceがプラグイン連携やChatGPT Workに対応し、話すだけで予定調整や作業をこなす様子を寸劇で見せるCM。",
+  "summary": "OpenAIがChatGPT Voiceの機能拡張を寸劇仕立てで紹介する動画。声だけでカレンダーに予定を入れ、口座の二重請求を見つけて返金依頼メールを送り、陶芸品を売るWebサイトに決済ページを加え、マリーナにボートのレンタルを問い合わせて予約する。概要欄によると、メール・カレンダー・Slackなどのプラグインを使えるようになり、GPT-6 Astra、Sol、Lunaで動き、Web版とモバイル版のChatGPT Workで文書やスライド、サイトの作成もできる。最新版アプリで全世界に順次提供する。",
+  "points": [
+    "概要欄によると、ChatGPT Voiceがメール、カレンダー、Slackなどのプラグインを使えるようになった。",
+    "GPT-6 Astra、Sol、Lunaで動作し、ChatGPT Workでは話すだけで文書やサイトを作れる。",
+    "寸劇では、二重請求の発見と返金メール送信、Webサイト作成、ボート予約を声だけでこなす。"
+  ],
+  "moments": [
+    {"t": 30, "label": "二重請求を見つけて返金依頼メールを送る"},
+    {"t": 60, "label": "マリーナの返信を確認しボートを予約"}
+  ],
+  "kind": "promo",
+  "topics": ["agents", "howto"],
+  "audience": "ChatGPTの音声機能を使っている人",
+  "rating": 1,
+  "rating_reason": "寸劇中心のCMで、新機能の詳細は概要欄の箇条書きに限られる。",
+  "entities": ["ChatGPT Voice", "ChatGPT Work", "GPT-6 Astra", "Sol", "Luna", "OpenAI"],
+  "basis": "transcript"
+}

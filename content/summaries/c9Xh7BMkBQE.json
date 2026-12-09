@@ -1,0 +1,49 @@
+{
+  "id": "c9Xh7BMkBQE",
+  "title_ja": "エージェントの賢さはコンテキスト次第",
+  "tldr": "調達エージェントを例に、Web・Foundry・Fabric・Workの4つのMicrosoft IQでエージェントを業務データにつなぐ方法を見せるデモ。",
+  "summary": "Microsoftの担当者が、Foundry Hosted Agentで作った「Supply Autopilot」でMicrosoft IQの使い方を実演する。ツールボックス経由で4つのIQにつなぎ、天気などはWeb IQ、交換・返金の可否はAzure AI Searchのインデックスを束ねたFoundry IQ、サプライヤーの順位付けはFabric IQのデータエージェントが答える。Fabric IQではセマンティックモデルとオントロジーを問いで使い分け、Work IQはメール送信などを担う。後半はエージェントに独自のメールアドレスを与えて受信箱のエスカレーションに自ら返信させ、Agent 365での管理とTeams対応にも触れる。",
+  "points": [
+    "Microsoft IQはWeb IQ、Foundry IQ、Fabric IQ、Work IQの4つで、Foundryのツールボックス経由でHosted Agentから使い分ける",
+    "Foundry IQのナレッジベースは複数のAzure AI Searchインデックスを知識ソースとして束ね、質問に応じて参照先を選び引用付きで答える",
+    "Fabric IQではサプライヤーのOTIF順位のような集計はセマンティックモデル、成分と製品の関係のような問いはオントロジーから答える",
+    "Work IQは最初は利用者の代理としてメールを送るが、独自IDを持たせたエージェントは自分のアドレスで顧客のエスカレーションに返信する",
+    "Agent 365でエージェントのテンプレートとインスタンス、ライセンス、委任権限を管理し、Teamsで使うにはボットIDの割り当てが必要"
+  ],
+  "moments": [
+    {
+      "t": 128,
+      "label": "Foundry IQのナレッジベースで回答"
+    },
+    {
+      "t": 190,
+      "label": "Fabric IQのセマンティックモデルとオントロジー"
+    },
+    {
+      "t": 282,
+      "label": "Work IQで代理としてメールを送信"
+    },
+    {
+      "t": 345,
+      "label": "独自IDを持つエージェントが自ら対応"
+    }
+  ],
+  "kind": "demo",
+  "topics": [
+    "agents",
+    "business"
+  ],
+  "audience": "Microsoft環境で業務エージェントを構築する開発者",
+  "rating": 2,
+  "rating_reason": "4つのIQの役割と使い分けが具体的に分かるが、製品紹介の色が強い",
+  "entities": [
+    "Microsoft IQ",
+    "Microsoft Foundry",
+    "Foundry IQ",
+    "Fabric IQ",
+    "Work IQ",
+    "Web IQ",
+    "Agent 365"
+  ],
+  "basis": "transcript"
+}

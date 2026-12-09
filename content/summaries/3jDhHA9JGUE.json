@@ -1,0 +1,28 @@
+{
+  "id": "3jDhHA9JGUE",
+  "title_ja": "防御側の猶予期間：サイバーセキュリティ基調講演",
+  "tldr": "OpenAIのサイバー担当者が、最先端モデルを脆弱性の発見から修正まで使う「defense factory」の考え方と製品、社内実績を示す講演。",
+  "summary": "OpenAIのサイバー部門が欧州の顧客向けに行った基調講演。最先端モデルとオープンウェイトモデルの能力差がある今を「defender's window」と呼び、組織ごとに脆弱性の発見を修正までつなぐ「defense factory」を作るべきだと主張する。GPT-6 Astraのサイバー能力と安全対策、Daybreakプログラムの2つの区分、新たに発表したCodex Security Redを説明し、Codex Securityでオープンソースのブラウザ「Ladybird」をスキャンしてパッチやJiraチケット、PRまで作る実演を行う。後半では社内で250人を動員した取り組みと、誤検知率1%未満などの成果を示す。",
+  "points": [
+    "GPT-6 AstraはExploitGymでGPT-5.6 Soulより約40%多く課題を達成し、出力トークンは大幅に少なかったと説明",
+    "Astraは同社で初めてサイバー能力が「critical」の閾値に達したモデルで、範囲外の標的を突く挙動はSoulの約48%に対し0件だった",
+    "DaybreakはRedとBlueの2区分で、Redは承認済みチーム向けの攻撃検証用、BlueはSoul・Luna、後にAstraを防御業務に提供する",
+    "Codex Security Redを発表し、スコープ設定、隔離サンドボックス、guardian agentによる通信審査を備えた侵入テストを提供する",
+    "社内のdefense factoryでは、動的検証の誤検知率1%未満、担当者の割り当て精度約90%、修正の差し戻し率1%未満を達成した"
+  ],
+  "moments": [
+    {"t": 522, "label": "defense factoryの枠組みの説明"},
+    {"t": 928, "label": "ExploitGymでのAstraとSoulの比較"},
+    {"t": 1231, "label": "Codex Security Redの発表"},
+    {"t": 1418, "label": "Codex SecurityでLadybirdをスキャンする実演"},
+    {"t": 2099, "label": "社内defense factoryの構築方法"},
+    {"t": 2372, "label": "誤検知率や担当割り当ての成果"}
+  ],
+  "kind": "talk",
+  "topics": ["safety", "coding", "agents"],
+  "audience": "AIで脆弱性対応を自動化したいセキュリティ責任者",
+  "rating": 3,
+  "rating_reason": "新製品発表、実演、社内運用の具体的な数値がそろい、セキュリティ実務に直結する",
+  "entities": ["OpenAI", "Daybreak", "Codex Security", "GPT-6 Astra", "ExploitGym", "Patch the Planet", "Ladybird"],
+  "basis": "transcript"
+}

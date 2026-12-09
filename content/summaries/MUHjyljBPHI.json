@@ -1,0 +1,23 @@
+{
+  "id": "MUHjyljBPHI",
+  "title_ja": "SophosがOpenAI Daybreakで脅威対応時間を96%短縮",
+  "tldr": "SophosのCTOが、OpenAIのモデルを使ったエージェントでMDRの調査を自動化し、平均対応時間を38分から89秒にした経緯を語る。",
+  "summary": "SophosのCTO John Petersonが、同社のマネージド検知・対応（MDR）事業でのOpenAI活用を説明する。エージェントは顧客の状況、脅威情報、検知内容やIOCをOpenAIの計画用モデルに渡し、同社が作った計画・実行・観察のループで調査を進める。人手中心だった調査が大部分自動化され、約18か月前に約38分だった平均対応時間は、エージェント展開後に89秒まで縮んだ。Daybreakは自社製品の脆弱性発見や、ガードレールの制約が少ないエージェント設計に役立つと述べる。",
+  "points": [
+    "エージェントは顧客の状況、脅威情報、検知内容とIOCをOpenAIの計画用モデルに渡す",
+    "計画・実行・観察のループで、人手中心だった調査プロセスを大部分自動化した",
+    "MDRの平均対応時間は約18か月前の約38分から89秒に短縮（概要欄ではエージェント利用案件の値）",
+    "Daybreakにより、自社製品の脆弱性発見や、制約の少ないガードレールのエージェント設計が可能になった"
+  ],
+  "moments": [
+    {"t": 61, "label": "計画・実行・観察ループによる調査の自動化"},
+    {"t": 92, "label": "平均対応時間38分から89秒へ"}
+  ],
+  "kind": "case",
+  "topics": ["safety", "agents", "business"],
+  "audience": "SOCやMDRでAIエージェント導入を検討する人",
+  "rating": 2,
+  "rating_reason": "短い事例だが、エージェントの構成と対応時間の変化が具体的",
+  "entities": ["Sophos", "John Peterson", "OpenAI Daybreak", "MDR", "IOC"],
+  "basis": "transcript"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "-B9pIyQfaSU",
+  "title_ja": "Adrian TwarogとMicrosoft Foundryで初めてのエージェントを作る",
+  "tldr": "Microsoft Foundryでアカウント作成からエージェント構築、MCP接続、公開までを一通り試す手順と、作者との対談が分かる。",
+  "summary": "開発者のAdrian TwarogがMicrosoft Foundryを初回ログインから操作する。GitHubでサインインし、別途Azureサブスクリプションを作成したうえでエージェントを作り、プレイグラウンドで動作を確認する。GPT-6 Lunaなどのモデル利用にはクォータ申請が必要で承認に1〜2日かかる点も示す。ZapierのMCPサーバーをメール検索と下書き作成だけに権限を絞って接続し、Gmailの取得や返信下書きを実行。公開後はAzure SDKから呼び出せる。後半はMicrosoftのAdam Bogobowiczと対談し、エージェント作成時にモデルも同時にデプロイされる分かりにくさや、利用量と費用をAzureで一元管理できる企業向けの利点を語る。",
+  "points": [
+    "Foundryのログイン後に別途Azureサブスクリプション作成が必要で、氏名や住所、クレジットカード情報の入力を求められる",
+    "モデルのデプロイにはクォータ申請フォームの提出が必要で、GPT-6 Lunaの割り当て確認には1〜2日かかると説明",
+    "ZapierのMCPサーバーを「メール検索」と「下書き作成」の2権限だけに限定し、キー認証でFoundryに接続した",
+    "エージェントを作るとモデルも同時にデプロイされるため、初心者は二つの操作を一度にしている点に気付きにくいと指摘",
+    "Twarogは主な対象を企業とみなし、モデル数・クレジット・支出をAzureで一元把握し制御できることを重視した"
+  ],
+  "moments": [
+    {"t": 120, "label": "Foundryのアカウント作成とAzure登録"},
+    {"t": 233, "label": "エージェントの作成とプレイグラウンドでの確認"},
+    {"t": 421, "label": "権限を絞ったZapier MCPサーバーの接続"},
+    {"t": 640, "label": "Adam Bogobowiczとの対談開始"}
+  ],
+  "kind": "tutorial",
+  "topics": ["howto", "agents", "coding"],
+  "audience": "Microsoft Foundryを初めて試す開発者やIT担当者",
+  "rating": 2,
+  "rating_reason": "基本操作を一通り追える入門だが、スポンサー動画で各機能の踏み込みは浅い",
+  "entities": ["Microsoft Foundry", "Adrian Twarog", "Adam Bogobowicz", "MCP", "Zapier", "Azure SDK", "GPT-6 Luna"],
+  "basis": "transcript"
+}

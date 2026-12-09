@@ -1,0 +1,18 @@
+{
+  "id": "pmOJIq7Ah00",
+  "title_ja": "ChatGPT for Salesの紹介",
+  "tldr": "Salesプラグインと30以上のパートナープラグインで、営業の顧客情報やツールをChatGPTにまとめるChatGPT for Salesの紹介動画。",
+  "summary": "OpenAIがChatGPT for Salesを紹介する51秒の動画。字幕は無い。概要欄によれば、新しいSalesプラグインと、30以上の新規・拡張されたパートナープラグインにより、顧客の文脈と営業ツールをChatGPTに集約する。チームが既に使うツールの情報をもとに、商談の準備、提案の調整、フォローアップを速めるとしている。",
+  "points": [
+    "新しいSalesプラグインと30以上の新規・拡張パートナープラグインを提供する",
+    "既存の営業ツールの情報を使い、商談準備、提案の調整、フォローアップを支援するという"
+  ],
+  "moments": [],
+  "kind": "announcement",
+  "topics": ["business", "agents"],
+  "audience": "営業業務へのChatGPT導入を検討する人",
+  "rating": 1,
+  "rating_reason": "字幕が無い1分弱の紹介動画で、情報は概要欄の数行に限られる",
+  "entities": ["ChatGPT for Sales", "OpenAI", "Sales plugin"],
+  "basis": "description"
+}

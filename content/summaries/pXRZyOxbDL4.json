@@ -1,0 +1,19 @@
+{
+  "id": "pXRZyOxbDL4",
+  "title_ja": "MozillaがGPT-6 CyberでFirefoxのセキュリティを強化",
+  "tldr": "MozillaのBrian GrinsteadがGPT-6 Cyberを使ってFirefoxの未知の脆弱性を見つけ、修正をユーザーに届けた経験を語る短い事例動画。",
+  "summary": "MozillaでFirefoxを担当するDistinguished EngineerのBrian Grinsteadが、GPT-6 Cyberの利用経験を語る1分弱の事例動画。Firefoxは2026年時点で世界でも特に堅牢化・精査されたコードベースで、残るバグは微妙で見つけにくいと説明する。初期テストでGPT-6 Cyberは新規の脆弱性を効率よく特定し、多層防御をさらに固める改善点も示したという。再現可能なテストケースと修正パッチが付いていたため、エンジニアは素早く修正を取り込み、数百万のユーザーに届けられたと述べる。",
+  "points": [
+    "Firefoxは高度に堅牢化されたコードベースで、残るバグは微妙で見つけにくい状態だったと説明する",
+    "GPT-6 Cyberは初期テストで新規の脆弱性を特定し、多層防御を強化する改善点も示した",
+    "再現可能なテストケースと修正パッチが付くため、エンジニアが素早く修正を取り込み数百万ユーザーへ配布できた"
+  ],
+  "moments": [],
+  "kind": "case",
+  "topics": ["safety", "coding"],
+  "audience": "AIによる脆弱性発見に関心があるセキュリティ担当者",
+  "rating": 1,
+  "rating_reason": "1分弱の導入事例PRで、発見した脆弱性の詳細や手法には触れない",
+  "entities": ["Mozilla", "Firefox", "GPT-6 Cyber", "Brian Grinstead", "OpenAI"],
+  "basis": "transcript"
+}

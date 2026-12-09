@@ -1,0 +1,26 @@
+{
+  "id": "9GFsX1UwIQE",
+  "title_ja": "Database Agentsでデータベースの障害調査を簡単にする",
+  "tldr": "Azure SQLのDatabase Agentsに加わった、検出した問題をCopilotがその場で説明する機能と、今後の自律運用の構想を紹介する。",
+  "summary": "Data ExposedでAnna HoffmanがPMのPatrick LeBlancに、Database Agentsの改善点を聞く。従来は検出された問題が専門用語の多い文章で届き、DBAでない開発者には分かりにくかった。新たに問題画面のボタンからCopilotチャットが文脈付きで開き、根本原因の要約、推奨策の理由説明、遅いクエリ上位5件の個別分析を行えるようになった。対応はまずCPUと長時間クエリのシナリオで、SSMSと同じスキルを使う。今後はワークロードを学習して問題を予報し、修正まで任せる自律運用を目指すと述べた。",
+  "points": [
+    "Database Hubから数クリックで有効化でき、現在はSQLのみ対応。PostgresとCosmosは今後対応予定",
+    "問題ページのAIボタンでCopilotチャットが問題の文脈付きで開き、根本原因と詳細を要約する",
+    "推奨策ごとの理由説明は保存され、再表示のたびにCopilotクレジットを使わずに済む",
+    "Analyze Slow Queryで上位5件の遅いクエリを個別に分析し、インデックス追加や書き換えを提案する",
+    "AI機能はまずCPUと長時間クエリに対応し、SSMSのCopilotと同じスキルを共有している"
+  ],
+  "moments": [
+    {"t": 104, "label": "Database Hubでのエージェント有効化"},
+    {"t": 224, "label": "問題ページからCopilotで原因を調べる"},
+    {"t": 312, "label": "遅いクエリの個別分析"},
+    {"t": 426, "label": "問題を予報して直す自律運用の構想"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "coding"],
+  "audience": "Azure SQLを運用する開発者やDBA",
+  "rating": 2,
+  "rating_reason": "新機能を画面で確認できるが、短い製品紹介で対象シナリオも限定的",
+  "entities": ["Database Agents", "Azure SQL", "Copilot", "Database Hub", "SSMS", "Patrick LeBlanc", "Anna Hoffman"],
+  "basis": "transcript"
+}

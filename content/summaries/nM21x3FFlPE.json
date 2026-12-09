@@ -1,0 +1,35 @@
+{
+  "id": "nM21x3FFlPE",
+  "title_ja": "祖父のチェスセットを完成させる：RTX Sparkと作り手の物語",
+  "tldr": "クリエイターのAllyson VasquezがRTX Spark上でComfyUIとBlenderを使い、祖父の手彫りチェス駒の欠けた分を3Dで作る様子を描くPR映像。",
+  "summary": "NVIDIAのRTX Spark紹介シリーズの1本。Allyson Vasquezは10歳頃からPCゲームのMODや自作テクスチャに熱中し、制作過程をYouTubeに投稿してきた。今回は亡くなった祖父が手彫りしたチェスセットの欠けた駒を作るため、駒の画像やスキャンをComfyUIで3Dメッシュに変換し、同時にBlenderで造形を整え、3Dプリンターで出力して家族に贈る取り組みを語る。RTX Spark上でこれらを並行して動かせることで作業がはかどったと述べ、子どもの頃の遊びと同じことをより大きな規模でしていると振り返る。",
+  "points": [
+    "RTX Spark上でComfyUIを使い、画像やスキャンから3Dメッシュを生成する",
+    "同じマシンでBlenderを開いて造形し、3Dプリンターで欠けたチェス駒を出力する",
+    "祖父の駒を3D化する私的な制作が、本業の仕事にもつながったと本人が語る"
+  ],
+  "moments": [
+    {
+      "t": 31,
+      "label": "祖父の手彫りチェス駒を3D化する計画"
+    },
+    {
+      "t": 61,
+      "label": "ComfyUIとBlenderを並行して使う工程"
+    }
+  ],
+  "kind": "promo",
+  "topics": [
+    "creative"
+  ],
+  "audience": "ローカルAIで3D制作をしたいクリエイター",
+  "rating": 1,
+  "rating_reason": "約1分半の製品PRで、性能や設定などの技術的な情報はほとんどない",
+  "entities": [
+    "NVIDIA RTX Spark",
+    "ComfyUI",
+    "Blender",
+    "Allyson Vasquez"
+  ],
+  "basis": "transcript"
+}

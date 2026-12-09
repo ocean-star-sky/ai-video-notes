@@ -1,0 +1,40 @@
+{
+  "id": "z1t-bp9UC3E",
+  "title_ja": "scikit-learnの開発者が率いるスタートアップProbabl",
+  "tldr": "scikit-learnの開発者によるProbablが、GPU対応と表形式データAIへの取り組み、NVIDIA Inceptionとの関係を語る。",
+  "summary": "NVIDIAのスタートアップ紹介動画で、Probabl共同創業者のYann Lechelle（名前は概要欄による）が話す。同社は生成AIではなく統計的機械学習を軸にする。scikit-learnはフランスの研究機関Inriaで生まれ、累計50億ダウンロードを超え、130万のGitHubプロジェクトが依存している。元はCPU向けだが、一部のアルゴリズム（estimator）はGPUへのオフロードが有利になっており、新世代のチップが抽象化レイヤーにそのまま乗る形にして毎回の書き直しを避ける。概要欄ではArray APIの活用と新製品Skoreにも触れる。5年で世界の表形式データAI企業になることを目指し、過去12か月の20億ダウンロードの大半はエージェントによるものだという。",
+  "points": [
+    "scikit-learnは累計50億ダウンロードを超え、130万のGitHubプロジェクトが依存しているという",
+    "CPU向けに設計されたが、一部のestimatorはGPUへオフロードし、新世代チップには抽象化レイヤーで対応する",
+    "5年以内に世界をリードする表形式データAI企業になることを目標に掲げる",
+    "過去12か月の20億ダウンロードの大半はエージェントによるものだと述べる"
+  ],
+  "moments": [
+    {
+      "t": 34,
+      "label": "GPUへのオフロードと抽象化レイヤー"
+    },
+    {
+      "t": 95,
+      "label": "ダウンロードの大半がエージェント由来"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "startup",
+    "infra"
+  ],
+  "audience": "scikit-learnを使うデータサイエンティスト",
+  "rating": 1,
+  "rating_reason": "2分弱の企業紹介映像で、技術的な説明は数文にとどまる",
+  "entities": [
+    "Probabl",
+    "scikit-learn",
+    "Yann Lechelle",
+    "NVIDIA Inception",
+    "Inria",
+    "Skore",
+    "Array API"
+  ],
+  "basis": "transcript"
+}

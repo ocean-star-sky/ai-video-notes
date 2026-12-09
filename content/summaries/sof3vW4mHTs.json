@@ -1,0 +1,58 @@
+{
+  "id": "sof3vW4mHTs",
+  "title_ja": "Anthropicができるまで",
+  "tldr": "Anthropicの共同創業者7人が、創業の理由、公益法人という形、初期のClaude開発、出遅れからの巻き返し、Mythosの限定公開の判断を振り返る。",
+  "summary": "共同創業者のDario Amodei、Daniela Amodei、Tom Brown、Jack Clark、Jared Kaplan、Sam McCandlish、Chris Olahが歩みを語る。OpenAI在籍時、計算量とデータを増やすほど能力が予測可能に伸びる傾向に恩恵と危険の両方を見て、2021年1月26日に公益法人として設立した。初期の混乱、2022年半ばの最初のClaude、2023年3月の公開後に最先端から遅れた時期、Claude 3 Opus、Sonnet 3.5、Claude Codeでの巻き返しを振り返る。脆弱性発見に長けたMythosをProject Glasswingで一部企業に限定提供した判断と、科学や医療での成果にも触れる。",
+  "points": [
+    "計算量とデータを増やすと能力が予測可能に伸びる「big blob of compute」の傾向を見て、人間並みのAIが生きているうちに来ると考えた",
+    "利益より使命を優先する場面を想定し、2021年1月26日に公益法人として設立した。社名はJared Kaplanの提案で、ドメインが安かったことも決め手",
+    "2022年半ばに「Junior」と呼ばれたモデルが初めてまともに会話でき、Claudeになった。2023年3月の公開時は最先端から大きく遅れていた",
+    "計算資源の確保とアルゴリズム改善を積み重ね、Claude 3 Opus、Sonnet 3.5、社内ツールから生まれたClaude Codeで競争力を得た",
+    "専門家並みに脆弱性を見つけるMythosは、Project Glasswingで一部企業に限定提供し、防御側が先に修正できるようにした"
+  ],
+  "moments": [
+    {
+      "t": 104,
+      "label": "OpenAI時代とスケーリングの傾向の発見"
+    },
+    {
+      "t": 266,
+      "label": "公益法人として設立した経緯"
+    },
+    {
+      "t": 443,
+      "label": "初期モデルの開発と「helpful, harmless, honest」"
+    },
+    {
+      "t": 549,
+      "label": "Claudeの公開と最先端からの遅れ"
+    },
+    {
+      "t": 600,
+      "label": "Claude 3 Opus、Sonnet 3.5、Claude Code"
+    },
+    {
+      "t": 691,
+      "label": "Mythosのリスクと限定公開の判断"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "startup",
+    "safety",
+    "models"
+  ],
+  "audience": "Anthropicの成り立ちと方針を知りたい人",
+  "rating": 2,
+  "rating_reason": "創業者本人の証言で一次情報はあるが、回顧的な構成で技術的な深掘りは少ない",
+  "entities": [
+    "Anthropic",
+    "Dario Amodei",
+    "Daniela Amodei",
+    "Jared Kaplan",
+    "Claude Code",
+    "Mythos",
+    "Project Glasswing"
+  ],
+  "basis": "transcript"
+}

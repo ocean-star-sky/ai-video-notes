@@ -1,0 +1,26 @@
+{
+  "id": "NXDwvNO4_HI",
+  "title_ja": "Codexで創造性を広げる",
+  "tldr": "OpenAIのChad NelsonがCodexで作った3Dシーンやスキーゲームを見せ、反復しながら試作する創作プロセスを語る。",
+  "summary": "OpenAIのRomain Huetが、映画やゲーム出身のクリエイティブ担当Chad Nelsonに、Codexを使った制作の進め方を聞く。Chadは、3Dの雪だるまとコピーを配置して画像モデルで写実的な広告ビジュアルを生成する自作ツール、1枚の滝の画像から45分かけて作らせた3D森林シーン、自宅のスキー動画とDiamond Peakの地形データから作ったスキーゲームとそのスロープ編集機能を実演。DevDayのAstra Adventuresでは、GPT Liveで背景設定を持つ僚機パイロットと会話できる要素も見せた。",
+  "points": [
+    "Codexにまず自分の創作用ツールを作らせる使い方から始め、広告案を3D配置して画像モデルで仕上げる例を示した",
+    "滝の画像から2Kテクスチャの3D森林シーンを、指示どおり品質が出るまで45分作業させて作った",
+    "iPhoneで撮った子どものスキー動画とLake Tahoeの地形データから、ジャンプやトリック付きのスキーゲームを作った",
+    "一度の長いプロンプトに頼らず、遊びながら思いついた機能（スロープ編集など）を反復的に足していく",
+    "企画を通す場面で、ムードボードの代わりに動く試作を見せられることが利点だと述べた"
+  ],
+  "moments": [
+    {"t": 30, "label": "3Dと画像モデルで広告案を作るツール"},
+    {"t": 91, "label": "滝の画像から3D森林シーンを生成"},
+    {"t": 150, "label": "ホームビデオからスキーゲームを作る"},
+    {"t": 273, "label": "Astra AdventuresとGPT Liveの僚機会話"}
+  ],
+  "kind": "interview",
+  "topics": ["coding", "creative"],
+  "audience": "Codexで試作やゲーム制作をしたいクリエイター",
+  "rating": 2,
+  "rating_reason": "具体的な制作例は多いが短い紹介で、手順や設定の詳細はほとんど無い",
+  "entities": ["Codex", "Chad Nelson", "Romain Huet", "GPT-6.2 Astra", "GPT Live", "DevDay"],
+  "basis": "transcript"
+}

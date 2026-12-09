@@ -1,0 +1,28 @@
+{
+  "id": "kVrbqGu1NQM",
+  "title_ja": "Ollamaが1000万人の開発者を16人で支える方法",
+  "tldr": "Ollama共同創業者Michael Chiangが、ピボットの経緯、16人で1000万開発者を支える体制、台湾のハードウェア網とローカルAIの機会を語る。",
+  "summary": "Startup School TaipeiでYCのDiana HuがOllama共同創業者Michael Chiangに話を聞く。OllamaはKubernetes向けインフラ事業からのピボットで、AI企業の利用を調べる中でllama.cppを使った簡単な実行環境を作り、2023年7月にHacker Newsで公開した。今年はKimi、GLM、Qwenなどのオープンモデルがエージェント用途で実用的になったと述べる。GitHubスター18万超、開発者1000万人を16人で支え、顧客通話のタスク化などをAIに任せる。後半は台湾出身の経歴、Bay Areaに身を置く意義、NVIDIAのRTX Sparkに参加した経験から、ハードウェアを先に知る台湾の強みを語る。",
+  "points": [
+    "AI企業向けのセキュリティを探る過程でllama.cppを使った実行ツールを作り、2023年7月18日にHacker Newsで公開した",
+    "DeepSeek R1以降、Kimi・GLM・Qwenなどのオープンモデルがエージェントやコーディングに使えるようになったとみる",
+    "GitHubスター18万超、開発者1000万人を16人で支える。Docker時代は同規模の開発者を100人超で支えていた",
+    "採用する前にAIへ任せられる業務を考え、顧客との通話内容をToDoやチケットに落とす作業などをエージェントに任せている",
+    "RTX SparkはNVIDIA、MediaTek、TSMC、ASUS、MSIなど台湾のサプライチェーンで実現し、Ollamaもローンチパートナーだった"
+  ],
+  "moments": [
+    {"t": 61, "label": "Kubernetes事業からOllamaへのピボット"},
+    {"t": 248, "label": "エージェントに使えるオープンモデルの台頭"},
+    {"t": 371, "label": "1000万開発者を16人で支える体制"},
+    {"t": 818, "label": "Bay Areaに身を置く意義"},
+    {"t": 1103, "label": "RTX Sparkと台湾のサプライチェーン"},
+    {"t": 1224, "label": "統合メモリ時代のローカル推論の機会"}
+  ],
+  "kind": "interview",
+  "topics": ["startup", "models", "infra"],
+  "audience": "少人数で開発者向け製品を作りたい起業家",
+  "rating": 2,
+  "rating_reason": "創業者本人の経験談と数値はあるが、技術や経営の掘り下げは浅めの対談",
+  "entities": ["Ollama", "Michael Chiang", "Diana Hu", "llama.cpp", "RTX Spark", "Docker", "Y Combinator"],
+  "basis": "transcript"
+}

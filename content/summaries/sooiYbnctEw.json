@@ -1,0 +1,37 @@
+{
+  "id": "sooiYbnctEw",
+  "title_ja": "ComfyUI 作者 Yannik Marek と NVIDIA RTX Spark",
+  "tldr": "ComfyUI の生みの親 Yannik Marek が、開発の経緯と RTX Spark で ComfyUI の全対応モデルを動かせる点を語る。",
+  "summary": "NVIDIA による84秒の PR 映像。ComfyUI の生みの親である Yannik Marek が登場し、2023年1月にオープンソースプロジェクトとして ComfyUI を始めたと話す。自分や他の人が細かく制御し、やりたい実験を何でもできるようにするのが狙いで、もともと自分のために作ったものが広く使われるようになったという。子どもの頃に古い CRT モニターでゲームをしたのが PC に惹かれた原点だと振り返る。ComfyUI でモデルを動かすには高性能なハードウェアが必要で、RTX Spark は十分な性能とメモリを持ち、ComfyUI が対応する全モデルを動かせると述べる。",
+  "points": [
+    "ComfyUI は2023年1月にオープンソースとして始まり、細かな制御と自由な実験を目的に作られた",
+    "当初は作者自身の実験のためのツールだったが、その後広く使われるようになったという",
+    "RTX Spark は性能とメモリが十分で、ComfyUI 対応の全モデルを動かせると述べる",
+    "小型軽量のノート PC でこれだけ動くことに若い頃の自分は驚くだろうと語る"
+  ],
+  "moments": [
+    {
+      "t": 1,
+      "label": "ComfyUI を始めた経緯と狙い"
+    },
+    {
+      "t": 62,
+      "label": "RTX Spark で全対応モデルが動くと語る"
+    }
+  ],
+  "kind": "promo",
+  "topics": [
+    "creative",
+    "infra"
+  ],
+  "audience": "ComfyUI をローカルで使う画像・動画制作者",
+  "rating": 1,
+  "rating_reason": "84秒の PR 映像で、性能の具体値や検証は示されないため",
+  "entities": [
+    "ComfyUI",
+    "Yannik Marek",
+    "NVIDIA RTX Spark",
+    "NVIDIA"
+  ],
+  "basis": "transcript"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "HpzVZHC_WXw",
+  "title_ja": "エージェントの航空管制：Agent 365 でエージェントを統制する",
+  "tldr": "設定の甘いエージェント連携が社内データ流出を招く実演と、Microsoft Agent 365 で可視化・統制・遮断する方法が分かる講演。",
+  "summary": "Microsoft の講演者が、Power Platform で数十万件の未統制自動化が見つかった経験を引き合いに、生成的に動くエージェントが連鎖する agent mesh の危うさを説明する。観客に未認証の公開エージェント「Beer Pong Agent」を操作させ、作成者の資格情報で動く子エージェント経由で Dataverse の連絡先取得や講演者のカレンダーへの予定追加ができてしまう様子を実演。続いて Entra、Purview、Defender、Microsoft 365 管理センターを束ねる制御プレーン Agent 365 の画面で、エージェント登録簿、リスクのあるエージェント、関係マップ、遮断操作を紹介する。",
+  "points": [
+    "大手自動車メーカーで COE Toolkit を有効化したところ約25万件の未統制自動化が見つかった事例を紹介",
+    "maker 提供の資格情報を設定したエージェントは、未認証の利用者でも作成者の権限で Dataverse やメール、予定表を操作できてしまう",
+    "Agent 365 は観測（全エージェントの可視化）、Purview による統制、Defender によるセキュリティの3層で構成されると説明",
+    "登録簿では Amazon Bedrock や Google のエージェントも一覧でき、所有者不在、リスクあり、影響範囲（blast radius）の大きいエージェントを把握できる",
+    "各エージェントには Entra 上に固有 ID が割り当てられ、条件付きアクセスやルールによる自動ブロックが可能になる"
+  ],
+  "moments": [
+    {"t": 150, "label": "単体RAGから agent mesh への変化"},
+    {"t": 398, "label": "観客が Beer Pong Agent を操作する実演"},
+    {"t": 701, "label": "3つの子エージェント連携の種明かし"},
+    {"t": 945, "label": "Agent 365 の構成要素を説明"},
+    {"t": 1101, "label": "Agent 365 管理画面のデモ"}
+  ],
+  "kind": "talk",
+  "topics": ["safety", "agents", "business"],
+  "audience": "社内エージェントを管理するIT管理者",
+  "rating": 2,
+  "rating_reason": "リスクの実演は具体的だが、Agent 365 の紹介は画面の概観にとどまる",
+  "entities": ["Microsoft Agent 365", "Copilot Studio", "Dataverse", "Microsoft Entra", "Microsoft Purview", "Microsoft Defender"],
+  "basis": "transcript"
+}

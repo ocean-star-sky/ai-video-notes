@@ -7,6 +7,7 @@
   content/meta.json            YouTube の実メタデータ（--cache 指定時は cache/info/*.json から更新）
   content/summaries/<id>.json  字幕ベースの日本語要約（無い動画は「要約なし」として収録）
   content/digests.json         テーマ別ダイジェスト（任意）
+  content/collected.json       新着動画の収集日（tools/discover_videos.py が記録）
   notes_index.json / 旧ノートHTML  収集日・旧ファイル名の引き継ぎ用
 出力:
   data/videos.json（一覧用）, data/details.json（要約本文など）, feed.xml
@@ -141,6 +142,8 @@ def main():
         print("meta refreshed from cache:", n)
 
     legacy = legacy_info()
+    # tools/discover_videos.py が記録した新着動画の収集日（旧ボット停止後に集めた分）
+    collected = load_json(os.path.join(ROOT, "content", "collected.json"), {})
     topic_ids = {k for k, _ in TOPICS}
     kind_ids = {k for k, _ in KINDS}
     videos, problems = [], []
@@ -157,7 +160,7 @@ def main():
             "channel": m["channel"],
             "org": org_of(m["channel"]),
             "published": m.get("published"),
-            "added": lg.get("added") or m.get("published"),
+            "added": lg.get("added") or collected.get(vid) or m.get("published"),
             "duration": m.get("duration") or 0,
             "views": m.get("views"),
             "chapters": m.get("chapters") or [],

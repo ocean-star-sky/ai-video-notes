@@ -1,0 +1,22 @@
+{
+  "id": "Y39uub4n0LA",
+  "title_ja": "Lila SciencesのAIと自動化ラボが新薬探索を加速する仕組み",
+  "tldr": "Lila SciencesがAIエージェントと自律ラボをつなぎ、設計・仮想実験・ロボット実験を循環させる流れが分かる短い事例映像。",
+  "summary": "NVIDIAによるLila Sciencesの紹介映像。患者自身の免疫細胞でB細胞リンパ腫と闘う治療法の設計を例に、科学者の目標から実験計画を立てるLila Iris（NVIDIA NemotronとNVIDIA Agent Toolkitで構築）、BioNeMoで作ったドメイン特化モデルによる数百万件の仮想実験での候補絞り込み、AI Science Factoryでの自律ロボットによる合成と試験という流れを示す。ロボットの開発・シミュレーションにはIsaacとOmniverse、計算にはJetsonとThorを使い、結果がIrisに戻って次の設計に反映される。",
+  "points": [
+    "Lila IrisはNVIDIA NemotronとAgent Toolkitで構築され、科学者の目標から実験計画を立てる",
+    "BioNeMoで構築したモデルで数百万件の仮想実験を行い、実験前に候補を絞り込む",
+    "AI Science Factoryで自律ロボットが候補を作って試験し、結果を次の設計に戻すループを回す"
+  ],
+  "moments": [
+    {"t": 31, "label": "Lila Irisが実験計画を作成"},
+    {"t": 62, "label": "自律ロボットが候補を合成・試験"}
+  ],
+  "kind": "case",
+  "topics": ["science", "agents", "robotics"],
+  "audience": "AIを使った創薬・研究自動化に関心がある人",
+  "rating": 1,
+  "rating_reason": "約1分半の紹介映像で、仕組みの概略のみで成果の数値などはない",
+  "entities": ["Lila Sciences", "Lila Iris", "NVIDIA Nemotron", "NVIDIA BioNeMo", "NVIDIA Agent Toolkit", "AI Science Factory"],
+  "basis": "transcript"
+}

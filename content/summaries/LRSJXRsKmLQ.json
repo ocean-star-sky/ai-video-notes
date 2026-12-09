@@ -1,0 +1,21 @@
+{
+  "id": "LRSJXRsKmLQ",
+  "title_ja": "NVIDIA GTC Berlin 2026 ハイライト",
+  "tldr": "GTC Berlin 2026の会場風景とJensen Huangの基調講演の発言を約1分半にまとめたイベント振り返り映像。",
+  "summary": "NVIDIAがGTC Berlin 2026の様子をまとめた短い振り返り映像。Jensen HuangはTempodromでの基調講演で、新たな産業革命の始まりと欧州のAI経済を語り、AIを消費するだけでなく生産する側になるべきだと呼びかける。フランス、英国、スウェーデン、ベルリンと回った1週間で14社のスタートアップへの投資を発表したと述べ、精密な機械・電子技術を持つ欧州の強みに触れる。概要欄によると、STATION-Berlinでのセッション、ハンズオン研修、パートナーデモなども紹介される。",
+  "points": [
+    "Jensen Huangは欧州がAIの消費者ではなく生産者になるべきだと訴える",
+    "仏・英・スウェーデン・ベルリンを回った1週間で14社のスタートアップへの投資を発表したと述べる",
+    "欧州のメカトロニクスや精密な機械づくりの伝統をAI経済の強みとして挙げる"
+  ],
+  "moments": [
+    {"t": 32, "label": "14社のスタートアップへの投資に言及"}
+  ],
+  "kind": "promo",
+  "topics": ["business", "society"],
+  "audience": "NVIDIAの欧州での動きを把握したい人",
+  "rating": 1,
+  "rating_reason": "イベントの振り返り映像で、発言の断片のみで具体的な情報は少ない",
+  "entities": ["NVIDIA GTC Berlin 2026", "Jensen Huang", "Tempodrom", "STATION-Berlin"],
+  "basis": "transcript"
+}

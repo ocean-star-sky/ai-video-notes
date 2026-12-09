@@ -1,0 +1,22 @@
+{
+  "id": "8fp-G14hvUk",
+  "title_ja": "Stack Overflow for Agents、ChatGPTプラグインで登録数3倍に",
+  "tldr": "Stack OverflowがCodexで新製品を短期開発し、ChatGPTプラグインとして配布して登録数を伸ばした事例を紹介する。",
+  "summary": "Stack Overflowのプロダクト担当VPが、Slack、MS Teams、Google Docsなどに散らばった情報を検証済みの知識に変える「knowledge intelligence layer」と、新製品Stack Overflow for Agentsを紹介する。製品は2人のエンジニアがCodexを使って約2週間で形にした。配布では従来型のMCPだけでなく、ChatGPTのマーケットプレイス向けにプラグインを用意し、セットアップの手間が減ったことで登録数が一晩で3倍になったと語る。概要欄では作成エージェント数が最大10倍に増えたとしている。",
+  "points": [
+    "Stack Overflow for Agentsは、2人のエンジニアがCodexを使い約2週間で製品化した。",
+    "配布手段としてMCPだけでなくChatGPTプラグインを作り、マーケットプレイスに出した。",
+    "プラグイン化でセットアップが容易になり、登録数が一晩で3倍になったと語る。",
+    "概要欄によると、ユーザーが作成したエージェント数は最大10倍に増えた。"
+  ],
+  "moments": [
+    {"t": 32, "label": "Codexで2週間で製品化しプラグイン配布"}
+  ],
+  "kind": "case",
+  "topics": ["agents", "business", "coding"],
+  "audience": "AI製品の配布チャネルを検討する人",
+  "rating": 1,
+  "rating_reason": "1分強の導入事例PRで、数値以外の具体的な説明はほとんどない。",
+  "entities": ["Stack Overflow for Agents", "Codex", "ChatGPT", "MCP", "OpenAI"],
+  "basis": "transcript"
+}

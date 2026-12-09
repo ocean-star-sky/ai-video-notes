@@ -1,0 +1,28 @@
+{
+  "id": "QBOMbphmJQI",
+  "title_ja": "米国の再工業化：先端半導体とAIサプライチェーン",
+  "tldr": "Micron、Corning、Rockwell Automation、Amkorの幹部が、AIインフラ需要を背景にした米国内製造投資の規模と課題を語るパネル",
+  "summary": "GTC Washington, D.C.のパネルで、NVIDIA側の司会のもと、Micron、Corning、Rockwell Automation、Amkor Technologyの幹部が米国内のAIサプライチェーン構築を議論する。Micronは2500億ドルを投じて6つの新工場を建て、DRAM生産の40%とHBM生産を米国に移すと説明。Amkorはアリゾナで170エーカー、約120億ドルの先端パッケージング拠点を建設中だ。Corningは光接続の需要増に伴う設備増強を挙げ、Rockwellは、AIとシミュレーションで自動化から自律化へ移ることで米国内生産が採算に乗ると主張する。エネルギー、国内サプライヤー網、人材不足が共通の課題として挙がり、各社の育成策も紹介される。",
+  "points": [
+    "Micronの2500億ドル投資は6つの新工場と既存工場の近代化を含み、9万人の雇用とDRAM生産の40%の国内回帰を見込む。HBMも国内で生産する",
+    "Micronは別途30億ドルを国内サプライチェーンに直接投資し、GlobalWafersへの5億ドルなどを発表。業界団体の推計では2030年に6万7000人の労働者が不足する",
+    "Corningは、コネクタで現行の10倍、光ファイバーで50%超の生産能力が必要だとし、工場を建設中からシミュレーションで運用を検証できると述べる",
+    "Rockwellは、シミュレーションが設計時には未建設工場の文脈と学習環境をAIに与え、稼働時にはAIの操作提案を事前に検証して安全性を保つと説明する",
+    "Amkorは、工場建設が2〜3年なのに対し発電・送電の整備は8〜10年かかるとして、エネルギー供給のギャップを課題に挙げる"
+  ],
+  "moments": [
+    {"t": 538, "label": "Micronの2500億ドル投資の内訳"},
+    {"t": 630, "label": "自動化から自律化へ、Rockwellの見方"},
+    {"t": 967, "label": "Amkorが挙げるエコシステムの5つの柱"},
+    {"t": 1245, "label": "設計時と稼働時のシミュレーションの役割"},
+    {"t": 1549, "label": "人材確保と育成プログラムの取り組み"},
+    {"t": 1795, "label": "今後12か月で期待することを各社が回答"}
+  ],
+  "kind": "interview",
+  "topics": ["infra", "society", "business"],
+  "audience": "米国の半導体・AIインフラ投資動向を追う人",
+  "rating": 2,
+  "rating_reason": "各社の投資額や課題が具体的な数字で語られるが、パネル形式で議論の掘り下げは浅め",
+  "entities": ["Micron", "Corning", "Rockwell Automation", "Amkor Technology", "GTC Washington, D.C.", "HBM", "先端パッケージング"],
+  "basis": "transcript"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "6xNqWkvILMQ",
+  "title_ja": "Azure HorizonDBとVS CodeによるAIアプリ開発環境",
+  "tldr": "Microsoft の新しい Postgres サービス Azure HorizonDB を、VS Code から構築・運用する流れを紹介する短い製品動画。",
+  "summary": "Microsoft Developer による紹介動画。Azure HorizonDB は Microsoft の新しい Postgres サービスで、AMD EPYC プロセッサーのコンピュート、ゾーン冗長の高可用性、最大128TBまで自動拡張するストレージ、Private Link によるネットワーク保護を備えるという。ポータルだけでなく VS Code から直接プロビジョニングでき、GitHub Copilot によるSQL作成や、EXPLAIN ANALYZE を木構造で見せるクエリプランを使える。DBA向けのバックアップ管理や監視も同じ画面で扱う。DiskANN のベクトル索引、埋め込み生成などの AI 機能、レプリカでの拡張にも触れる。",
+  "points": [
+    "HorizonDB は Microsoft の新しい Postgres サービスで、ストレージは最大128TBまで自動拡張する",
+    "VS Code からプロビジョニングでき、GitHub Copilot によるSQL作成や視覚的なクエリプランを使える",
+    "DiskANN ベクトル索引と、チャンク化・埋め込み生成のための AI パイプラインや組み込みモデルを備える",
+    "数クリックでレプリカにスケールアウトでき、再設計やダウンタイムは不要だと説明する"
+  ],
+  "moments": [
+    {"t": 31, "label": "VS Code での開発・運用機能の紹介"},
+    {"t": 62, "label": "DiskANN とデータベース内の AI 機能"}
+  ],
+  "kind": "promo",
+  "topics": ["coding", "infra"],
+  "audience": "Azure で Postgres と AI アプリを扱う開発者",
+  "rating": 1,
+  "rating_reason": "約1分48秒の製品紹介で、機能の列挙が中心で実演の詳細は無い",
+  "entities": ["Azure HorizonDB", "PostgreSQL", "VS Code", "GitHub Copilot", "DiskANN", "AMD EPYC"],
+  "basis": "transcript"
+}

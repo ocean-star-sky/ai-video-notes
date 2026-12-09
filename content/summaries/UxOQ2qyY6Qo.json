@@ -1,0 +1,40 @@
+{
+  "id": "UxOQ2qyY6Qo",
+  "title_ja": "ノーコード企業AIを支えるSimplismartとNVIDIA Inception",
+  "tldr": "推論基盤を手がけるSimplismartが、NVIDIA GPU向けの最適化やNIMへの貢献、Inceptionプログラムから得た支援を語る。",
+  "summary": "約4年前に創業したSimplismartのNVIDIA Inception紹介動画。モデルの本番投入に6〜9か月かかる状況をなくすことを目指し、現在は生成AIモデルの推論に注力する。NVIDIA GPUに特化し、独自カーネルを書いてコスト、スループット、レイテンシ、精度のどれを優先するかに合わせて最適化する。銀行の例では、債権回収の音声エージェントは往復300ミリ秒以内のレイテンシ、文書解析モデルはスループット効率を重視するという。H100やBlackwellなどへの最適化でNVIDIAの支援を受け、NIMの初期貢献者でもある。Inceptionには3年参加し、企業紹介やVC連携、クレジット、展示機会を得たという。",
+  "points": [
+    "モデルの本番投入に6〜9か月かかる状況をなくす目的で約4年前に創業し、現在は推論に注力する",
+    "独自カーネルでNVIDIA GPUを最適化し、コスト、スループット、レイテンシ、精度の優先度に合わせる",
+    "銀行の例では、債権回収の音声エージェントは300ミリ秒以内、文書解析はスループット重視と要件が異なる",
+    "Inceptionには3年参加し、企業やVCとの接点、クレジット、GTCなどでの展示機会を得たという"
+  ],
+  "moments": [
+    {
+      "t": 40,
+      "label": "銀行の音声エージェントと文書解析の例"
+    },
+    {
+      "t": 115,
+      "label": "Inceptionプログラムから受けた支援"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "infra",
+    "startup"
+  ],
+  "audience": "GPU推論の最適化に関心がある企業",
+  "rating": 1,
+  "rating_reason": "スポンサー色の強い短い紹介映像で、技術的な掘り下げは少ない",
+  "entities": [
+    "Simplismart",
+    "NVIDIA Inception",
+    "NVIDIA NIM",
+    "TensorRT-LLM",
+    "Triton Inference Server",
+    "H100",
+    "Blackwell"
+  ],
+  "basis": "transcript"
+}

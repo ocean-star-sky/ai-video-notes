@@ -1,0 +1,26 @@
+{
+  "id": "5YXlrzC_RYE",
+  "title_ja": "GPT-Live に関する質問に答える",
+  "tldr": "OpenAI の音声モデル GPT-Live と GPT Realtime の違い、カスタム音声、委譲（delegation）の安定化と文脈管理の実践的なコツが分かる。",
+  "summary": "OpenAI の Aarti が、視聴者から寄せられた GPT-Live の質問に答える。音声モデルは3モデルを連結したカスケード方式から、単一モデルの音声対音声である GPT Realtime へ進化したが、ターン制のため相づちと割り込みの区別が難しかった。GPT-Live は聞きながら話す全二重と、複雑な処理をバックエンドのモデルやシステムに任せる委譲の2点が変わったと説明する。後半では雑音環境での振る舞い、Yelp や Cognition などの利用例、フランス語を含む新音声とカスタム音声の作り方、委譲が起きない・起きすぎる場合の対処、長い会話での文脈管理を扱う。",
+  "points": [
+    "GPT-Live は全二重で相づちと割り込みを区別でき、会話担当と、複雑な処理を担うバックエンドを分離する委譲の設計を持つ",
+    "バックエンドを分けたことで新しい世代のモデルに差し替えやすく、既存のテキスト向けアプリに音声体験を追加できるとする",
+    "利用例は Yelp の予約・注文電話、Fin のカスタマーサポート、Speak の語学レッスン、Cognition の Devin への音声追加",
+    "GPT-Live のプロンプトは短くし委譲すべき条件だけを明示する。GPT-Live 1 では SpawnThinking トークンや Decisions API による強制委譲が有効",
+    "委譲しすぎを防ぐには client delegation で次に聞く項目と必要な項目一覧を渡す。重要情報は圧縮で失われ得るためアプリ側で保存を推奨"
+  ],
+  "moments": [
+    {"t": 10, "label": "カスケード方式から GPT-Live までの進化"},
+    {"t": 186, "label": "開発者による利用例の紹介"},
+    {"t": 216, "label": "フランス語の新音声とカスタム音声"},
+    {"t": 302, "label": "委譲が起きない問題への対処"}
+  ],
+  "kind": "explainer",
+  "topics": ["models", "agents", "howto"],
+  "audience": "GPT-Live で音声エージェントを作る開発者",
+  "rating": 2,
+  "rating_reason": "公式による実装上の具体的な助言があり、音声エージェント開発者には有用",
+  "entities": ["GPT-Live", "GPT Realtime", "Decisions API", "client delegation", "full duplex", "Cognition", "Yelp"],
+  "basis": "transcript"
+}

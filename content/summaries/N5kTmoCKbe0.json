@@ -1,0 +1,21 @@
+{
+  "id": "N5kTmoCKbe0",
+  "title_ja": "R&D Part 2：Chip GanassiとOpenAIのIndyCar挑戦",
+  "tldr": "Chip Ganassi RacingとOpenAIの協業を描くPR映像の第2弾。データからのセットアップ判断と、優勝争いの終盤を追う。",
+  "summary": "IndyCarのChip Ganassi RacingとOpenAIの提携を描くシリーズの第2弾。チームが史上最多となる18回目のタイトルを狙うなか、ドライバーAlex Palouの予選や、Nashvilleでの不調からの立て直しを追う。チーム側は、OpenAIが流入するデータから重要なものを見極め、レース戦略や車のセットアップ準備を支援していると説明し、路面状況に応じたスプリングやダンパーの調整を例に挙げる。OpenAI側は、学びを次につなげる点が研究と共通すると語る。映像は2026年の王者決定と、19回目への意気込みで締めくくられる。",
+  "points": [
+    "Chip Ganassi Racingは18回目のタイトル獲得でIndyCar史上最多勝チームになる状況にある。",
+    "OpenAIは流入するデータから重要な情報を見極め、戦略と車のセットアップ準備を支援すると説明する。",
+    "Nashvilleでの不調を「勝つか学ぶか」と捉え、次のMilwaukeeに向けて立て直す過程を描く。"
+  ],
+  "moments": [
+    {"t": 33, "label": "データからセットアップを判断する支援内容"}
+  ],
+  "kind": "promo",
+  "topics": ["business"],
+  "audience": "スポーツでのAI活用事例に関心がある人",
+  "rating": 1,
+  "rating_reason": "レース映像中心のPRで、AI活用の具体的な説明はごく一部に限られる。",
+  "entities": ["Chip Ganassi Racing", "OpenAI", "Alex Palou", "IndyCar"],
+  "basis": "transcript"
+}

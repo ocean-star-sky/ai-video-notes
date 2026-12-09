@@ -1,0 +1,27 @@
+{
+  "id": "QQHy0Ekesgc",
+  "title_ja": "AIエージェントの運用コストはなぜ高くなるのか",
+  "tldr": "エージェントのコストが膨らむ要因と、Microsoft FoundryのModel RouterとAgent Optimizerで費用と品質を最適化する方法が分かる。",
+  "summary": "Azure Essentials Showで、ホストのTakuto HiguchiがMicrosoft CoreAIのエンジニアリングディレクターSindhura Bandhakaviとトークンエコノミクスを語る。コストは総トークン数×単価で決まり、モデル呼び出しが毎回全文脈を送るステートレスであることと、エージェントが1つの成果に何度もモデルを呼ぶことが膨張の原因だと説明。試作時の最上位モデルや想定外の本番トラフィックが過払いを生むとし、トークン削減だけを目標にすべきでないと強調した。デモでは、依頼ごとにモデルを選ぶModel Routerと、本番トレースから評価データを作りプロンプトなどを改善するAgent Optimizerを実演した。",
+  "points": [
+    "コストは総トークン数×トークン単価で、全文脈を毎回送る仕組みとエージェントの多段ループがトークンを増やす",
+    "トークンを減らすと精度を補うため呼び出し回数が増え、かえって悪化する場合があり、削減だけを目標にすべきでない",
+    "Model Routerは品質・コスト・バランスの3モードとモデルの絞り込みを設定でき、住所整形は小型モデル、計算を要する依頼はGPT-5に振り分けた",
+    "Agent Optimizerは本番トレースから評価データを生成して候補を比較する。実行費用は約1ドルと見積もられ、ベースラインより悪化する候補もあった",
+    "予算レビューでは、何に払っているか、依頼ごとに適正額か、利用急増時の上限があるかを確認するよう勧めた"
+  ],
+  "moments": [
+    {"t": 243, "label": "非決定的なAIでコストが読めなくなる理由"},
+    {"t": 337, "label": "トークン削減だけを目標にすべきでない理由"},
+    {"t": 492, "label": "Model Routerのデプロイと設定のデモ"},
+    {"t": 918, "label": "Agent Optimizerによる改善のデモ"},
+    {"t": 1352, "label": "AI予算レビューで確認すべき問い"}
+  ],
+  "kind": "explainer",
+  "topics": ["agents", "business", "coding"],
+  "audience": "エージェントの運用コストとROIを管理したい開発責任者",
+  "rating": 2,
+  "rating_reason": "コスト構造の説明とデモは実務的だが、内容はFoundryの機能紹介が中心",
+  "entities": ["Microsoft Foundry", "Model Router", "Agent Optimizer", "Sindhura Bandhakavi", "Takuto Higuchi", "tokenomics"],
+  "basis": "transcript"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "9PICEmtfpWU",
+  "title_ja": "Gemini 4 Argonで人型ロボットにコーンホールを教える",
+  "tldr": "Google DeepMindが、人の動画からGemini 4にシミュレーションを作らせ、人型ロボットでコーンホールを成功させた社内実験を紹介する。",
+  "summary": "Google DeepMindのロボティクス研究者による社内実験。Gemini 4 Argonに人がコーンホールをする動画を見せ、MuJoCoシミュレーターで練習させた。Gemini自身の説明によれば、手順は4段階。人の腕の振りと離す瞬間をロボットの関節に対応づけ、2台のカメラでボードの3D位置を測って物理シミュレーションを構築し、仮想空間でスタンスと振りを調整し、実機で着地を見ながらリリースを数センチ単位で修正した。ApptronikのApollo 2が7投連続で穴に入れた。概要欄は、数週間かかる手作業のモデリングが数時間に縮まるとしている。",
+  "points": [
+    "人の投てき動画を見せるだけで、Gemini 4がMuJoCo上にシミュレーションを作り練習した。",
+    "人の腕の振りと離す瞬間を追跡し、ロボットの関節と手の動きに対応づけた。",
+    "2台のカメラでボードの3D位置を測り、ロボットの体とボードの物理シミュレーションを構築した。",
+    "実機では着地を見てリリースを数センチ単位で調整し、7投連続で穴に入れた。",
+    "概要欄によると、このVideo-to-Sim-to-Realの流れで数週間の手作業が数時間に縮まる。"
+  ],
+  "moments": [
+    {"t": 32, "label": "Gemini自身が4段階の手順を説明"},
+    {"t": 64, "label": "シミュレーション練習から実機での調整へ"}
+  ],
+  "kind": "demo",
+  "topics": ["robotics", "models"],
+  "audience": "ロボット学習やsim-to-realに関心がある研究者",
+  "rating": 2,
+  "rating_reason": "短いが、動画からシミュレーション、実機へつなぐ手順が具体的に示される。",
+  "entities": ["Gemini 4 Argon", "Google DeepMind", "MuJoCo", "Apptronik Apollo 2", "Video-to-Sim-to-Real"],
+  "basis": "transcript"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "CEEP7RecnFM",
+  "title_ja": "TK Elevatorの技術者がエージェントAIで作業に備える方法",
+  "tldr": "TK Elevatorが、現場前のAIブリーフィングと音声デブリーフィングで技術者の知識を共有し、再出動を減らした事例を紹介する。",
+  "summary": "昇降機メーカーTK Elevatorの導入事例。現場の技術者は制御装置やドア機構が異なる多様な機種を扱うが、手書きメモや同僚への電話に頼る状況だった。同社は「AI-Ready Data」と呼ぶセマンティックモデルを基盤に、Azure Databricksをデータ基盤、Microsoft FoundryをAI処理のオーケストレーションに使い、現場到着前にアプリで作業の推奨を伝えるブリーフィングを導入した。作業後は音声デブリーフィングで内容を記録し、次の技術者に引き継ぐ。Digital Operations Centersが知見を現場の行動につなげ、接続機器では再出動が1年で40%減ったという。",
+  "points": [
+    "技術者は現場到着前に、世界中で集めたデータにもとづく作業の推奨をAIアプリで受け取る。",
+    "「AI-Ready Data」と呼ぶセマンティックモデルを、エージェントAIの基盤に据えている。",
+    "データ基盤にAzure Databricks、AI処理のオーケストレーションにMicrosoft Foundryを使う。",
+    "作業後は音声デブリーフィングで内容を記録し、次に担当する技術者へ引き継ぐ。",
+    "接続された機器では、非接続の機器と比べて再出動が1年で40%減ったと報告する。"
+  ],
+  "moments": [
+    {"t": 32, "label": "AIアプリで現場到着前にブリーフィング"},
+    {"t": 125, "label": "再出動40%減の成果"}
+  ],
+  "kind": "case",
+  "topics": ["agents", "business"],
+  "audience": "現場保守業務へのAI導入を検討する人",
+  "rating": 2,
+  "rating_reason": "短い事例だが、構成要素と再出動40%減という成果が具体的に示される。",
+  "entities": ["TK Elevator", "Azure Databricks", "Microsoft Foundry", "Azure AI Foundry", "Digital Operations Centers"],
+  "basis": "transcript"
+}

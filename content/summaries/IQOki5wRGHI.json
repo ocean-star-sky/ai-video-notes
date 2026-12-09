@@ -1,0 +1,29 @@
+{
+  "id": "IQOki5wRGHI",
+  "title_ja": "クラウド規模のレジリエンス：Azure CTO が語る障害、ハードウェア、AI",
+  "tldr": "Azure CTO の Mark Russinovich が、障害を防ぐ展開・検知の仕組みと、非決定的な AI がもたらす新たなリスクへの備え方を語る対談。",
+  "summary": "Microsoft Azure CTO の Mark Russinovich に Adam Bogobowicz が聞く。2014年、Xbox 向けの Azure Storage の最適化が長さゼロの Blob 要求で無限ループを起こし、世界中に広がりかけた事例から、カナリア領域とパイロット領域を経て段階展開する安全展開ポリシーが生まれた経緯を説明。Chaos Studio による障害注入、SLI の標準化と ML で「正常」を学習する Brain、実機部品を手にしたデータセンター故障の話を経て、後半は AI の非決定性に対する評価、決定的なガードレール、人間の説明責任、可用性に払うコストの判断を論じる。",
+  "points": [
+    "クラウド障害の約70%は変更に起因するとし、2014年の事故を機にカナリア→パイロット→全世界の段階展開と待機時間を設けた",
+    "各サービスの SLI を共通スキーマで Azure Monitor に出させ、Brain が ML で正常な振る舞いを学習して障害の70〜75%を自動検知している",
+    "約1,000万台規模では「1日100万分の1」の故障が毎日10回起きる計算になり、PDU や Azure Boost カードなどの故障が日常的に発生する",
+    "AI には変更内容を決定的に検証する監視を重ね、それが難しい場合は別エージェントによる敵対的レビューを置くべきだと勧める",
+    "AI は責任を負えないため、エージェントを展開した人間が説明責任を持つ必要があり、ドキュメントも今後はエージェントが読む前提になると述べる"
+  ],
+  "moments": [
+    {"t": 75, "label": "2014年の Xbox 向け修正による障害"},
+    {"t": 198, "label": "安全展開ポリシーの段階展開"},
+    {"t": 355, "label": "SLI 標準化と Brain による健全性判定"},
+    {"t": 530, "label": "データセンターで壊れる部品を実物で紹介"},
+    {"t": 775, "label": "AI の非決定性が前提を崩す理由"},
+    {"t": 1100, "label": "決定的なガードレールの具体例"},
+    {"t": 1494, "label": "可用性にいくら払うかの判断"}
+  ],
+  "kind": "interview",
+  "topics": ["infra", "safety"],
+  "audience": "大規模システムの信頼性を担うSREやアーキテクト",
+  "rating": 3,
+  "rating_reason": "Azure CTO 本人による実障害の経緯と具体的な運用手法が聞ける一次情報のため",
+  "entities": ["Mark Russinovich", "Microsoft Azure", "Azure Chaos Studio", "Brain", "Triangle", "Well-Architected Framework", "Azure Boost"],
+  "basis": "transcript"
+}

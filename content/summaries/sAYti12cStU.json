@@ -1,0 +1,23 @@
+{
+  "id": "sAYti12cStU",
+  "title_ja": "NHSの救急隊がMicrosoft Copilotで患者の搬送経路を見直す",
+  "tldr": "Yorkshire Ambulance ServiceがCopilotで複数システムのデータを統合し、救急外来への搬送割合を下げた事例。",
+  "summary": "英国NHSの一部であるYorkshire Ambulance Serviceの導入事例。同サービスは500万人超の地域を担当し、年間350万件超の通報を受ける。Rotherham地区では救急外来に搬送する必要のない患者が運ばれ、病院の負担になっていたが、データが複数システムに分散していて同僚に説明しにくかった。担当者はMicrosoft Copilotに複数のデータセットを入れて改善点を特定し、表ではなくインフォグラフィックで共有した。地域の代替ケア経路の活用で、救急外来への搬送は60%台半ばから56%に下がったという。",
+  "points": [
+    "Yorkshire Ambulance Serviceは500万人超の地域を担当し、年間350万件超の通報を受ける",
+    "通報ごとのデータが複数システムに分散し、課題を同僚に伝えにくかった",
+    "Copilotで複数データセットを統合して改善点を特定し、インフォグラフィックで提示した",
+    "Rotherhamで救急外来への搬送が60%台半ばから56%に低下し、患者が自宅で適切なケアを受ける例が増えた"
+  ],
+  "moments": [
+    {"t": 64, "label": "Copilotで複数データを統合し可視化"},
+    {"t": 94, "label": "救急外来搬送が60%台半ばから56%に低下"}
+  ],
+  "kind": "case",
+  "topics": ["business", "science"],
+  "audience": "医療・公共サービスでのAI活用事例を探す人",
+  "rating": 2,
+  "rating_reason": "短い事例だが、課題、使い方、搬送割合の変化が具体的に示されている",
+  "entities": ["Microsoft Copilot", "NHS", "Yorkshire Ambulance Service", "Rotherham"],
+  "basis": "transcript"
+}

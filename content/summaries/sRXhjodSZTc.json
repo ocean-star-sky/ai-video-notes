@@ -1,0 +1,28 @@
+{
+  "id": "sRXhjodSZTc",
+  "title_ja": "GitHub Copilot のエージェントで会議の文字起こしをプロジェクト計画に変える",
+  "tldr": "会議の文字起こしや提案書PDFから、GitHub Copilot のカスタムエージェントで計画書・タスク一覧・リスクを自動生成する仕組みと実演が分かる。",
+  "summary": "番組 MVP Unplugged で、司会の Justin Garrett が Microsoft MVP の Mahmoud A. Atallah に話を聞く。Atallah は VS Code 上の GitHub Copilot カスタムエージェント「Azure Delivery Factory」を紹介し、入力を Markdown に変換、要件を抽出、Azure MCP Server と Microsoft Learn MCP Server で Well-Architected Framework に沿って補強し、計画書やランブック、キックオフ用の質問、エグゼクティブサマリーを出力する流れを説明する。ダミーの通話記録と提案書PDFで実演し、JSON・Python・PowerShell による定型処理化で生成時間を短縮した工夫も語る。",
+  "points": [
+    "入力が PDF なら先に Markdown へ変換し、スキル単位で要件抽出、MCP による補強、成果物生成と段階的に処理する",
+    "成果物はデリバリーチーム向け（計画、ランブック）と PM 向け（キックオフ質問、一枚の要約）の2系統に並行して作られる",
+    "JSON の定型値とスクリプトを用意したことで、15〜30分かかっていた生成が数分に縮み、トークン消費も減ったという",
+    "既存のプロジェクトフォルダを確認し、過去の成果物との差分（サーバー台数や計画の変更）を反映して更新する",
+    "Microsoft Learn を参照させたことで、自身が知らなかったセキュリティ推奨を約100件追加で得られた経験を紹介"
+  ],
+  "moments": [
+    {"t": 216, "label": "エージェントの処理フローを図で説明"},
+    {"t": 610, "label": "JSON アセットで出力を標準化する理由"},
+    {"t": 800, "label": "ダミーの通話記録から成果物を生成"},
+    {"t": 1056, "label": "技術提案書PDFを入力するデモ"},
+    {"t": 1452, "label": "タスク・担当者付きの計画を確認"},
+    {"t": 1513, "label": "GitHub リポジトリでの公開内容"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "coding", "business"],
+  "audience": "提案や案件立ち上げを効率化したいITコンサルタント",
+  "rating": 2,
+  "rating_reason": "具体的な構成と実演があり実務の参考になるが、個人の事例紹介の域を出ない",
+  "entities": ["GitHub Copilot", "Azure Delivery Factory", "Azure MCP Server", "Microsoft Learn MCP Server", "Well-Architected Framework", "Mahmoud A. Atallah"],
+  "basis": "transcript"
+}

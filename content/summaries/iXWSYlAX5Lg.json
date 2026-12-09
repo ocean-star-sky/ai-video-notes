@@ -1,0 +1,66 @@
+{
+  "id": "iXWSYlAX5Lg",
+  "title_ja": "Theranosに立ち向かった内部告発者 Tyler Shultz",
+  "tldr": "元Theranos社員のTyler Shultzが、社内で見た検査の不正から、内部告発後の法的圧力、WSJ報道と実名公表までを本人の視点で語る対談。",
+  "summary": "Y CombinatorのThe Social Radarsで、Jessica LivingstonとCarolynn LevyがTyler Shultzに聞く（2024年12月収録の再公開）。祖父George Shultzが取締役を務めるTheranosに新卒入社したTylerは、第三者装置での検査、梅毒検査の低精度、規制当局への不正確な報告を目撃し、懸念をメールするとSunny Balwaniに罵倒され退職した。その後WSJのJohn Carreyrouの情報源となり、祖父宅での弁護士の待ち伏せ、署名の強要、尾行、巨額の弁護士費用に耐えた経緯を語る。終盤では内部告発窓口の使い方と、創業者が文化を意図的に作る重要性を述べる。",
+  "points": [
+    "ローンチ時点でTheranos機で検証済みの検査はゼロ、退職時でも7項目。多くの検体はSiemensやRocheの第三者装置で測っていたと証言する",
+    "梅毒検査は陽性既知検体で感度65%（データを消して再試行し80%）、陰性想定の社員検体では20%超が陽性だったが承認され、懸念を上げるきっかけになった",
+    "懸念メールにSunny Balwaniが罵倒で返信。WSJの情報源となった後、祖父宅でBoies Schillerの弁護士に待ち伏せされ、TROや宣誓供述書への署名を拒み続けた",
+    "弁護士費用は約40万〜50万ドル、私立探偵の尾行も受けた。報道後CMSとFDAが査察し、Holmesは2年間ラボ運営を禁じられた",
+    "告発を考える人にはSECなどの保護された窓口と成功報酬型弁護士への無料相談を勧め、創業者には中核的価値観を定め恐怖ではない文化を意図的に作るよう説く"
+  ],
+  "moments": [
+    {
+      "t": 1469,
+      "label": "検証済み7項目、査察時に装置の部屋を施錠した件"
+    },
+    {
+      "t": 1652,
+      "label": "梅毒検査の検証で感度65%、社員の20%超が陽性"
+    },
+    {
+      "t": 2021,
+      "label": "懸念メールへのSunny Balwaniの罵倒の返信"
+    },
+    {
+      "t": 3275,
+      "label": "Khosla VenturesなどのVCが投資を見送った話"
+    },
+    {
+      "t": 5789,
+      "label": "WSJ記者John Carreyrouからの接触"
+    },
+    {
+      "t": 7255,
+      "label": "祖父宅でNDAではなくTROと出廷通知を渡される"
+    },
+    {
+      "t": 8168,
+      "label": "弁護団の編成と約40万〜50万ドルの費用、尾行"
+    },
+    {
+      "t": 10064,
+      "label": "内部告発窓口と創業者への文化づくりの助言"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "startup",
+    "society",
+    "science"
+  ],
+  "audience": "企業統治や組織文化に関心のある創業者・投資家",
+  "rating": 3,
+  "rating_reason": "当事者による一次証言が約3時間にわたり詳細で、告発の実務や組織文化への教訓も具体的なため",
+  "entities": [
+    "Theranos",
+    "Tyler Shultz",
+    "Elizabeth Holmes",
+    "Sunny Balwani",
+    "George Shultz",
+    "John Carreyrou",
+    "David Boies"
+  ],
+  "basis": "transcript"
+}

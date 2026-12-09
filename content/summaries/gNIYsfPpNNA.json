@@ -1,0 +1,21 @@
+{
+  "id": "gNIYsfPpNNA",
+  "title_ja": "ClayはCodexとChatGPTで営業チームをどう支えるか",
+  "tldr": "ClayのHead of AIが、営業向けエージェントでのGPT-6 SolとAstraの使い分けとCodex連携を短く語る事例動画。",
+  "summary": "ClayのHead of AIであるJeff BargがOpenAI DevDayで語る1分強の事例。Clayは企業や人物のリストを作り、エージェントで情報を補強して営業活動に組み込む「self-learning revenue engine」だと説明する。主力モデルはGPT-6 Solで、長期の成果志向タスクに向くとし、難しい作業ではGPT-6 Astraに切り替える。Astraはコードを書きテストを追加・実行し、その記録をPRに上げるまで行う。Codexで営業ワークフローを作り動かす基盤を目指すと述べる。",
+  "points": [
+    "Responses API経由でGPT-6 Solを主力とし、難しいタスクはGPT-6 Astra、コスト重視の作業はGPT-6 Lunaを使う（概要欄）",
+    "Astraはコード作成からテストの追加・実行、記録のPRへのアップロードまで一連の作業をこなす",
+    "データを活用して顧客への価値の伝え方を考えられるため、優秀な営業担当ほど恩恵が大きいと述べる"
+  ],
+  "moments": [
+    {"t": 30, "label": "Astraがテスト実行とPR作成まで担う話"}
+  ],
+  "kind": "case",
+  "topics": ["business", "agents"],
+  "audience": "営業領域でエージェントを使いたい担当者",
+  "rating": 1,
+  "rating_reason": "1分強の事例PRで、モデルの使い分け以外の具体的な情報は少ない",
+  "entities": ["Clay", "Jeff Barg", "GPT-6 Sol", "GPT-6 Astra", "GPT-6 Luna", "Codex", "Responses API"],
+  "basis": "transcript"
+}

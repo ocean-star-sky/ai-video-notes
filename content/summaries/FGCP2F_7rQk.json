@@ -1,0 +1,30 @@
+{
+  "id": "FGCP2F_7rQk",
+  "title_ja": "台湾の屋台料理とAI：Jensen Huangと過ごした数日間",
+  "tldr": "Lex FridmanがJensen Huangと台湾を巡る旅の記録。屋台料理の合間に、台湾半導体史、輸出規制、TSMCとの関係を語る。",
+  "summary": "Lex FridmanがComputex期間中の台湾を訪れ、NVIDIA CEOのJensen Huangと夜市や朝食店を巡った90分の旅動画。大半は食事と群衆の場面だが、合間の会話でJensenは、K. T. Liの構想とPhilipsの誘致から始まる台湾半導体産業の歴史、AIブームを米国の再工業化の好機とする見方、輸出規制より「技術と富のフライホイール」を重視すべきだという主張を語る。後半の朝食では、1990年代にTSMCのMorris Changへ手紙を書いて取引が始まった経緯と、契約で縛らず「rough justice」で30年続いた協業の考え方を振り返る。",
+  "points": [
+    "Computex会場の新システムは100%液冷になり、組み立て時間が2時間から5分に短縮されたとJensenが説明する。",
+    "台湾の半導体産業の起点として、K. T. Liの構想、Philipsの誘致、IBM互換チップセット仕様の公開とPCの普及を挙げる。",
+    "AIブームは電力網・製造業へ投資し米国を再工業化する好機であり、台湾はその戦略的パートナーだと述べる。",
+    "輸出規制については、資源を囲い込むより技術リーダーシップと富が循環するフライホイールを最大化すべきだと主張する。",
+    "TSMCを選んだ理由は「できない」と言う規律と価値観。契約で細かく縛らず30年間協業してきたと語る。"
+  ],
+  "moments": [
+    {"t": 257, "label": "100%液冷化と組み立て5分化の説明"},
+    {"t": 885, "label": "AIブームを米国再工業化の好機と語る"},
+    {"t": 979, "label": "台湾半導体産業の成り立ちとK. T. Li"},
+    {"t": 1956, "label": "中国AI企業の計算資源不足と効率化"},
+    {"t": 2672, "label": "輸出規制への賛否を整理する議論"},
+    {"t": 3083, "label": "英語圏による米国技術スタックの優位"},
+    {"t": 4915, "label": "Morris Changへの手紙と折り返しの電話"},
+    {"t": 5010, "label": "UMCではなくTSMCを選んだ理由"}
+  ],
+  "kind": "interview",
+  "topics": ["infra", "safety", "society"],
+  "audience": "NVIDIAと台湾半導体の背景に関心がある人",
+  "rating": 2,
+  "rating_reason": "輸出規制やTSMC史の発言は貴重だが、大半は屋台料理の旅映像で密度は低い。",
+  "entities": ["Jensen Huang", "Lex Fridman", "NVIDIA", "TSMC", "Morris Chang", "Computex", "輸出規制"],
+  "basis": "transcript"
+}

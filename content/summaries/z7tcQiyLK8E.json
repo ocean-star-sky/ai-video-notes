@@ -1,0 +1,23 @@
+{
+  "id": "z7tcQiyLK8E",
+  "title_ja": "Eli LillyがNVIDIAで創薬を加速する方法",
+  "tldr": "Eli Lilly の幹部が、NVIDIA DGX B300 SuperPOD と長年の実験データを使った AI 創薬の取り組みを語る事例動画。",
+  "summary": "NVIDIA の顧客事例動画。Eli Lilly のインフラ部門の Associate VP、Chris Lesniewski が話す。同社は NVIDIA DGX B300 SuperPOD による LillyPod を導入し、AI を活用した創薬に使っている。創業150年の製薬会社として持つ成功例と数百万件の失敗実験のデータを NVIDIA の技術と組み合わせることで、新薬発見のための科学的な道具になると述べる。ゲノム全体の解析、2,000個の分子の並行設計・試験、物理実験の前に数百万の仮説を検証することが可能になったという。Co-Innovation Lab にも触れ、AI が科学者の重視していなかった分子構造を提案し、新しい研究領域の探索につながった例を紹介する。",
+  "points": [
+    "NVIDIA DGX B300 SuperPOD による LillyPod を AI 支援の創薬に用いている",
+    "成功例と数百万件の失敗実験を含む長年のデータを、新薬発見のための道具として生かすと説明",
+    "ゲノム全体の解析、2,000分子の並行設計・試験、実験前の数百万仮説の検証が可能になったという",
+    "AI が科学者の優先していなかった分子構造を提案し、新しい研究領域の探索につながった"
+  ],
+  "moments": [
+    {"t": 62, "label": "2,000分子の並行設計と仮説検証"},
+    {"t": 92, "label": "AIが提案した分子構造の事例"}
+  ],
+  "kind": "case",
+  "topics": ["science", "infra", "business"],
+  "audience": "製薬・ライフサイエンスでのAI活用に関心のある人",
+  "rating": 1,
+  "rating_reason": "約2分の事例紹介で、数値は出るが手法や成果の詳しい説明は無い",
+  "entities": ["Eli Lilly", "Chris Lesniewski", "NVIDIA DGX B300 SuperPOD", "LillyPod", "創薬"],
+  "basis": "transcript"
+}

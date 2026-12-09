@@ -1,0 +1,22 @@
+{
+  "id": "l16Gw7oVLNQ",
+  "title_ja": "Uber、3万人超の従業員にChatGPT Workを展開",
+  "tldr": "UberがChatGPT Workを全社3万人超へ展開した発表の場で、CTOとGreg Brockmanが業務フロー全体へのAI適用を語る短い映像。",
+  "summary": "1,000人規模の試験導入を経て、UberがChatGPT Workを世界の3万人超の従業員へ展開した。知識労働向けエージェント基盤の全社導入は同社で初めて。CTOのPraveen Neppalli NagaとOpenAI社長Greg Brockmanの対話を短く編集している。Nagaは、エンジニアリング部門で先に使ってきたツールが業務を変え、他部門も導入を待っていたと話す。機能の専門家とエンジニアを組ませて業務フロー全体を見直し、エージェントで一連の流れを自動化したときに効果が出たという。Brockmanは、OpenAIでもトークン利用の多い初期ユーザーはエンジニア以外だと述べ、人間が制御を保つことや力の集中を避ける考えにも触れる。",
+  "points": [
+    "1,000人の試験導入を経て、ChatGPT Workを世界の3万人超の従業員に展開した",
+    "業務部門の専門家とエンジニアを組ませ、業務フロー全体にエージェントを適用したときに効果が出たとNagaは述べる",
+    "Brockmanによれば、OpenAI社内でも早期に使い込んだ利用者の多くはエンジニア以外だった"
+  ],
+  "moments": [
+    {"t": 0, "label": "全社へのChatGPT Work展開を宣言"},
+    {"t": 30, "label": "専門家とエンジニアを組ませた業務自動化"}
+  ],
+  "kind": "case",
+  "topics": ["business", "agents"],
+  "audience": "生成AIの全社展開を検討する企業の担当者",
+  "rating": 1,
+  "rating_reason": "81秒の発表映像で、導入の具体的な方法や成果の数値はほぼない",
+  "entities": ["Uber", "ChatGPT Work", "Praveen Neppalli Naga", "Greg Brockman", "OpenAI"],
+  "basis": "transcript"
+}

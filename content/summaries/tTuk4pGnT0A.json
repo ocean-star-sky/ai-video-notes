@@ -1,0 +1,28 @@
+{
+  "id": "tTuk4pGnT0A",
+  "title_ja": "GPT-6.1 Terra の提供開始",
+  "tldr": "GPT-6.1 Terra の告知映像。字幕は無く、概要欄でコンピューター操作の性能と API 価格50%引き下げが説明される。",
+  "summary": "OpenAI による32秒の告知映像で、字幕は無い。概要欄によると GPT-6.1 Terra は画面を理解してアプリをまたいで操作できるモデルで、GPT-5.6 Terra より性能が上がり、API 標準価格は50%低い。ChatGPT Work と Codex では GPT-6.1 Sol や GPT-6 Astra より利用枠が長持ちする。API 名は gpt-6.1-terra。",
+  "points": [
+    "GPT-6.1 Terra は画面理解とアプリ横断の操作を低価格で提供するとされる",
+    "API の標準価格は前世代の GPT-5.6 Terra より50%低いとされる",
+    "ChatGPT Work と Codex の Plus、Pro、Enterprise、Edu で提供開始し、API 名は gpt-6.1-terra"
+  ],
+  "moments": [],
+  "kind": "announcement",
+  "topics": [
+    "models",
+    "agents"
+  ],
+  "audience": "OpenAI のモデル選定やコストを検討する開発者",
+  "rating": 2,
+  "rating_reason": "映像は短く字幕も無いが、概要欄に価格や提供範囲の具体的な情報があるため",
+  "entities": [
+    "GPT-6.1 Terra",
+    "GPT-5.6 Terra",
+    "OpenAI API",
+    "ChatGPT Work",
+    "Codex"
+  ],
+  "basis": "description"
+}

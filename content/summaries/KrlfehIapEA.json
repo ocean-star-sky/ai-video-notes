@@ -1,0 +1,23 @@
+{
+  "id": "KrlfehIapEA",
+  "title_ja": "ChatGPTのData Agentを紹介",
+  "tldr": "ChatGPT の Data プラグインで何ができるか、入手場所や付属スキルを短く案内する Data Agent シリーズ第1回。",
+  "summary": "OpenAI の Alistair が案内する Data Agent シリーズの第1回。OpenAI 社内ではデータチーム向けに ChatGPT でデータの質問に答える使い方が始まり、営業やマーケティングなど全社に広がったと説明し、その知見を製品化したのが Data プラグインだという。プラグインのマーケットプレイスで Data を探してインストールする手順を示し、Sites や BI ツールでのダッシュボード共有、可視化付きの回答、対話型レポートといった用途を紹介する。ファイル、API、カスタム MCP などと組み合わせられ、データ品質の確認、KPI の定義と追跡、プロダクト・ビジネス分析、市場規模の推計といったスキルが付属する。",
+  "points": [
+    "OpenAI 社内でデータチームから全社に広がった ChatGPT のデータ分析の使い方を製品化したと説明",
+    "プラグインのマーケットプレイスで Data を探してインストールする。利用可否はワークスペース設定による",
+    "ファイル、API、カスタム MCP などと組み合わせて、ChatGPT にデータを持ち込める",
+    "データ品質の確認、KPI の定義と追跡、ビジネス分析、市場規模の推計などのスキルが付属する"
+  ],
+  "moments": [
+    {"t": 32, "label": "ダッシュボードや対話型レポートの用途"},
+    {"t": 62, "label": "連携先と付属スキルの紹介"}
+  ],
+  "kind": "tutorial",
+  "topics": ["howto", "agents", "business"],
+  "audience": "ChatGPTのData プラグインを使い始めたい人",
+  "rating": 1,
+  "rating_reason": "シリーズの導入で機能の一覧紹介が中心のため、実際の操作はほぼ無い",
+  "entities": ["ChatGPT", "Data プラグイン", "Data Agent", "MCP", "Sites", "OpenAI"],
+  "basis": "transcript"
+}

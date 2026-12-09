@@ -1,0 +1,24 @@
+{
+  "id": "vJvFta7e76E",
+  "title_ja": "NVIDIA RTX Sparkへの道のり",
+  "tldr": "NVIDIAが新しいPC「RTX Spark」を、自社技術の歴史とBlackwell GPU・128GBメモリの構成、パートナーの声で紹介するPR映像。",
+  "summary": "NVIDIAがRTX Sparkを「新しいクラスのPC」として紹介する映像。1993年の創業からRIVA 128、最初のGPUとするGeForce 256、2006年のCUDA、2018年のRTXまでの歩みを振り返り、Microsoftとの長年の協業にも触れる。RTX SparkはBlackwell世代のGPUと電力効率の高いCPUを組み合わせ、RTX GPUとして最大の128GBメモリを持つという。CD PROJEKT REDの開発者はThe Witcher 3やCyberpunkの品質をより広い層に届けられると話し、クリエイターはユニファイドメモリによりノートPCでモデルを学習できる点を評価する。",
+  "points": [
+    "RTX SparkはBlackwell世代のGPUと電力効率の高いCPUを組み合わせ、RTX GPUとして最大の128GBメモリを搭載する",
+    "NVIDIAの歩みとしてRIVA 128（1996年）、GeForce 256、CUDA（2006年）、RTX（2018年）を挙げる",
+    "数百人のクリエイター向けデモでは、ローカルモデル、3Dレンダリング、100fps超のゲームを切り替えて見せたという",
+    "薄型軽量のノートPCや小型PCでCUDA、RTコア、Tensorコア、DLSSを使えると強調する"
+  ],
+  "moments": [
+    {"t": 34, "label": "創業からRTXまでの技術の歴史"},
+    {"t": 126, "label": "Blackwell GPUと128GBメモリの構成"},
+    {"t": 188, "label": "CD PROJEKT REDが語るゲーム開発への影響"}
+  ],
+  "kind": "promo",
+  "topics": ["infra", "creative"],
+  "audience": "NVIDIAの新PC製品の概要を知りたい人",
+  "rating": 1,
+  "rating_reason": "製品のPR映像で、性能値や価格などの具体的な仕様情報はメモリ容量程度しか無い",
+  "entities": ["NVIDIA", "RTX Spark", "Blackwell", "CUDA", "CD PROJEKT RED", "Microsoft", "DLSS"],
+  "basis": "transcript"
+}

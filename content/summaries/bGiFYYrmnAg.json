@@ -1,0 +1,26 @@
+{
+  "id": "bGiFYYrmnAg",
+  "title_ja": "School Day：ChatGPTで一日をどんな日にも",
+  "tldr": "休校日に気付いた母娘が、ChatGPTに予定変更や遊園地の手配を任せて一日を楽しむ様子を描いたCM。",
+  "summary": "OpenAI のキャンペーン「Make A Day Do Anything」の60秒CM。忙しい週に学校が休みだと気付いた母親が、ChatGPT に一日の予定の組み替えとキャンセル連絡のメール送信を頼み、娘 Ava と出かける。娘の身長で乗れるコースターを探してチケット購入を手伝わせ、Ava のアレルギーに当たるものがないか確認し、滞在を1時間延ばすよう予定を後ろにずらし、次の予定を翌日に入れる場面が続く。機能説明はなく、生活の中での使い方をドラマで見せる構成。",
+  "points": [
+    "ChatGPTに予定の組み替えと、キャンセルが必要な相手へのメール連絡を頼む場面がある",
+    "娘の身長で乗れる乗り物を探し、チケット購入を手伝わせる（ChatGPTは確認用に2枚を提示）",
+    "アレルギーの確認や、予定を1時間後ろにずらす依頼など、外出中の細かな調整を任せる"
+  ],
+  "moments": [],
+  "kind": "promo",
+  "topics": [
+    "agents",
+    "society"
+  ],
+  "audience": "ChatGPTの広告表現や生活での使われ方に関心がある人",
+  "rating": 1,
+  "rating_reason": "ドラマ仕立ての1分のCMで、機能の詳細や新情報は含まれない",
+  "entities": [
+    "ChatGPT",
+    "OpenAI",
+    "Make a Day Do Anything"
+  ],
+  "basis": "transcript"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "Qm9SPikUi5U",
+  "title_ja": "人間は残る：医療｜Scale",
+  "tldr": "AIは人間が教えた知識で動くが、移植の判断のような難しい決定は人間が下すと訴える、Scale for Healthcare Operationsの短いCM。",
+  "summary": "ScaleがScale for Healthcare Operationsの紹介として公開した51秒のCM。AIが知っていることはすべて誰かが先に知っていたことで、教科書は読み尽くしても現場でしか学べないことは人間が教えると語る。教えたことでAIは既に解決済みの事柄に通じ、候補者を順位付けできるが、誰が移植を受けるかは決められないとする。次の難しい決定を下すのは今も人間だと結ぶ。製品の機能の説明は無い。",
+  "points": [
+    "AIの知識は人間が先に得たもので、現場でしか学べないことは人間が教えると語る",
+    "AIは移植の候補者を順位付けできても、誰が受けるかは決められないとする",
+    "次の難しい決定を下すのは今も人間だと結ぶ。製品の具体的な機能の説明は無い"
+  ],
+  "moments": [],
+  "kind": "promo",
+  "topics": [
+    "science",
+    "business"
+  ],
+  "audience": "医療分野でのAI活用の訴求を追う人",
+  "rating": 1,
+  "rating_reason": "1分弱のイメージCMで、製品の機能や導入例の情報は無い",
+  "entities": [
+    "Scale",
+    "Scale for Healthcare Operations"
+  ],
+  "basis": "transcript"
+}

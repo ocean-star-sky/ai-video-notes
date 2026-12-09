@@ -1,0 +1,18 @@
+{
+  "id": "AhmCKHNqhB8",
+  "title_ja": "ChatGPT for Accountingの紹介",
+  "tldr": "メールから完了した仕事を見つけてQuickBooksの請求書を下書きするなど、月次決算を支えるChatGPT for Accountingの紹介動画。",
+  "summary": "OpenAIがChatGPT for Accountingを紹介する46秒の動画。字幕は無い。概要欄によれば、ChatGPTがメールから完了した仕事を見つけ、確認用にQuickBooksの請求書を下書きし、不明な点を指摘する様子を見せる。Accountingプラグインは、既存のスプレッドシートや接続した会計ツールを使い、取引の照合、請求書・領収書の処理、月次レポートの作成も支援するという。",
+  "points": [
+    "メールから完了した仕事を探し、QuickBooksの請求書を下書きして不明点を指摘する様子を見せる",
+    "Accountingプラグインは取引の照合、請求書・領収書の処理、月次レポート作成も支援するという"
+  ],
+  "moments": [],
+  "kind": "announcement",
+  "topics": ["business", "agents"],
+  "audience": "経理業務へのChatGPT導入を検討する人",
+  "rating": 1,
+  "rating_reason": "字幕が無い1分弱の紹介動画で、情報は概要欄の数行に限られる",
+  "entities": ["ChatGPT for Accounting", "OpenAI", "QuickBooks", "Accounting plugin"],
+  "basis": "description"
+}

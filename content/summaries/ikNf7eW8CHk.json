@@ -1,0 +1,29 @@
+{
+  "id": "ikNf7eW8CHk",
+  "title_ja": "Holiday Extrasで働くdots、BrianとBeastの紹介",
+  "tldr": "Holiday Extrasの社員2人が、BrianとBeastと名付けたdotsを日々の業務でどう使っているかを語る短い事例映像。",
+  "summary": "OpenAI の46秒の顧客事例映像。Holiday Extras のイノベーション＆グロース担当ディレクター David Lee は、通勤中に dot の Brian と電話で話し、会議の助言を受けたりデータを依頼したりして、出社時には資料が用意されていると語る。AIイノベーション担当VPの Liam Thompson は自分の dot を Beast と名付け、仕事以外も含めて朝から晩まで話しかけ、見落としを補ってくれる安心感を語る。概要欄では、新機能の公開翌日に Beast が頼まれる前に成果の数字を報告した例も紹介されている。",
+  "points": [
+    "朝の通勤中にdotと電話で話し、会議への助言を受けたりデータを依頼したりする",
+    "依頼したデータや資料は、出社して席に着く頃には用意されているという",
+    "Liam ThompsonはBeastを仕事以外も含めて一日中使い、見落としを補ってもらっていると語る",
+    "新機能の公開翌日、Beastが頼まれる前にその成果の数字を報告した（概要欄）"
+  ],
+  "moments": [],
+  "kind": "case",
+  "topics": [
+    "agents",
+    "business"
+  ],
+  "audience": "個人用AIエージェントの業務利用例を見たい人",
+  "rating": 1,
+  "rating_reason": "1分未満の事例PRで、使い方は印象的な一言にとどまる",
+  "entities": [
+    "Holiday Extras",
+    "dots",
+    "David Lee",
+    "Liam Thompson",
+    "OpenAI"
+  ],
+  "basis": "transcript"
+}

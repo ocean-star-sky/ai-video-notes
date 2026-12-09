@@ -1,0 +1,66 @@
+{
+  "id": "rySnll4sgu4",
+  "title_ja": "NVIDIA GTC Berlin 2026 基調講演前のライブ番組",
+  "tldr": "Jensen Huang の基調講演前に、欧州の AI 企業・投資家・産業界のトップが主権 AI、安全性、計算基盤、ロボティクスを議論する。",
+  "summary": "Deirdre Bosa と Gavin Baker が司会を務め、ベルリンの Tempodrom から Jensen Huang の基調講演直前まで約2時間配信したパネル番組。5つのパネルで、Mistral AI、Dassault Systèmes、Deutsche Telekom による主権 AI と産業活用、General Catalyst などによる欧州スタートアップと計算資源不足、Hugging Face、CrowdStrike、Red Hat による AI セキュリティ、AI ファクトリーの電力と資金調達、Mercedes-Benz などによるロボティクスと医療を議論した。各社が導入実績の数値や計画を語る。",
+  "points": [
+    "Deutsche Telekom はミュンヘンに構築した最初の1万 GPU が6カ月で完売し、ギガファクトリーを計画。モバイル網のトラフィックの90%を AI が管理しているという",
+    "Mistral AI は自社計算基盤が50MW稼働中で、2029年に向けたギガワット規模の計画が順調だと説明。社内で AI が運用するアプリは約30",
+    "Hugging Face はインシデント対応時に Opus 4.5 にログ解析を拒否され、NVIDIA による GLM 5.2 の派生オープンモデルで対処したと語る",
+    "CrowdStrike は昨年観測した最速のブレイクアウトタイムが27秒で、AI により修復1件あたりのコストが10ドルから3セントに下がったと説明",
+    "Mercedes-Benz はドイツでクリスマス前にポイント・ツー・ポイントの L2++ 運転支援を導入予定。家庭用ヒューマノイドは3〜5年との見方が出た"
+  ],
+  "moments": [
+    {
+      "t": 258,
+      "label": "Mistral AI・Dassault・Telekom の主権 AI パネル"
+    },
+    {
+      "t": 1691,
+      "label": "欧州スタートアップと投資家のパネル開始"
+    },
+    {
+      "t": 3010,
+      "label": "Hugging Face・CrowdStrike・Red Hat の安全性パネル"
+    },
+    {
+      "t": 3443,
+      "label": "Hugging Face がインシデント対応の経緯を説明"
+    },
+    {
+      "t": 4420,
+      "label": "AI ファクトリーの電力と資金調達のパネル"
+    },
+    {
+      "t": 4601,
+      "label": "GPU のオークション型価格設定を説明"
+    },
+    {
+      "t": 5715,
+      "label": "ロボティクスと医療のパネル開始"
+    },
+    {
+      "t": 6178,
+      "label": "Mercedes-Benz がドイツでの L2++ 導入を語る"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "infra",
+    "business",
+    "safety"
+  ],
+  "audience": "欧州の AI 産業動向を追う投資家や事業責任者",
+  "rating": 2,
+  "rating_reason": "多数の経営者が具体的な数値を語るが、各パネルは短く議論の掘り下げは限られるため",
+  "entities": [
+    "NVIDIA GTC Berlin 2026",
+    "Mistral AI",
+    "Deutsche Telekom",
+    "Hugging Face",
+    "CrowdStrike",
+    "Mercedes-Benz",
+    "主権 AI"
+  ],
+  "basis": "transcript"
+}

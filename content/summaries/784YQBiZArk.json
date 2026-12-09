@@ -1,0 +1,42 @@
+{
+  "id": "784YQBiZArk",
+  "title_ja": "SiemensがNVIDIAのAIで生産計画を数分で立てる",
+  "tldr": "SiemensのErlangen工場で、NVIDIA CosmosやFactory Operations Blueprintを使い検査モデル学習と生産計画を短縮する事例。",
+  "summary": "NVIDIAによる、SiemensのErlangen電子機器工場の事例紹介。製品バリエーションが多い現場で、エージェントとデジタルツインを使い生産計画を速めている。従来は新しいバリアントごとに物理的な試作品で検査モデルを学習させていたが、Process Preparation XのエージェントがNVIDIA Cosmosで仮想試作品と合成データを作り、生産前に学習と検証を済ませて市場投入時間を40%短縮したという。新規受注には、Factory Operations Blueprintで作ったIntelligence Center X for Operationsのエージェントが数分で生産計画を提案し、20%のコスト削減の可能性があるとする。",
+  "points": [
+    "従来は製品バリアントごとに物理的な試作品を作り、検査モデルを学習させていた",
+    "Process Preparation XのエージェントがNVIDIA Cosmosで仮想試作品と合成データを作り、市場投入時間を40%短縮",
+    "部品の予期しない変更には、プロンプトとインコンテキスト学習で検査モデルを数分で適応させる",
+    "Factory Operations Blueprintで作ったエージェントが受注・資材・ライン設定を考慮した計画を数分で提案し、20%のコスト削減可能性",
+    "Digital Twin ComposerとNVIDIA Omniverseのライブラリで、物理シミュレーションと実データを使い計画を検証する"
+  ],
+  "moments": [
+    {
+      "t": 33,
+      "label": "Cosmosで仮想試作品と合成データを生成"
+    },
+    {
+      "t": 66,
+      "label": "Digital Twin Composerによる計画の検証"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "robotics",
+    "agents",
+    "business"
+  ],
+  "audience": "製造業でデジタルツインやAI活用を検討する人",
+  "rating": 2,
+  "rating_reason": "短いが具体的な製品名と40%・20%などの数値がそろった製造業の事例のため。",
+  "entities": [
+    "Siemens",
+    "NVIDIA Cosmos",
+    "NVIDIA Factory Operations Blueprint",
+    "NVIDIA Omniverse",
+    "Digital Twin Composer",
+    "合成データ",
+    "デジタルツイン"
+  ],
+  "basis": "transcript"
+}

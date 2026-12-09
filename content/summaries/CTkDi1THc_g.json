@@ -1,0 +1,35 @@
+{
+  "id": "CTkDi1THc_g",
+  "title_ja": "Benefit Street PartnersがCodexで金融分析ツールを作る",
+  "tldr": "Benefit Street PartnersのAnant Kumarが、Codexで融資評価の比較ツールを約1日で作った経緯を語る44秒の事例紹介。",
+  "summary": "Benefit Street PartnersのアナリストでポートフォリオマネージャーのAnant Kumarが、Codexを使って自ら開発もするようになった経験を語る短い事例動画。各社が同じ融資を帳簿上どの水準で評価しているかが関心事になっているが、その情報はSECへの提出書類に散らばっており、従来はEDGARから文書を落として1行ずつ読む作業が必要だったという。Codexで情報収集を自動化するツールを作り、可視化付きのWebサイトまで約1日で仕上げた。分析の質と速度が上がり、意思決定への確信も増したと述べる。",
+  "points": [
+    "関心事は、各社が同じ融資を帳簿上どの水準で評価しているかを横並びで比較すること",
+    "情報はSECの提出書類にあり、従来はEDGARから文書を落として1行ずつ確認していた",
+    "Codexで収集を自動化し、可視化付きのWebサイトまで約1日で作ったという",
+    "分析の質と速度が上がり、より多くの情報をもとに確信を持って判断できるようになったと語る"
+  ],
+  "moments": [
+    {
+      "t": 30,
+      "label": "分析の質と速度が上がったと振り返る"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "business",
+    "coding"
+  ],
+  "audience": "金融分析の自動化に関心がある実務者",
+  "rating": 1,
+  "rating_reason": "1分未満の事例PRで、ツールの仕組みや手順の説明はほぼ無いため。",
+  "entities": [
+    "Codex",
+    "OpenAI",
+    "Benefit Street Partners",
+    "Anant Kumar",
+    "SEC",
+    "EDGAR"
+  ],
+  "basis": "transcript"
+}

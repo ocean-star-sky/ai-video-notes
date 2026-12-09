@@ -1,0 +1,28 @@
+{
+  "id": "XkKdbPhIvbY",
+  "title_ja": "Codexはラップトップを離れる（DevDay 2026）",
+  "tldr": "DevDay 2026で発表されたCodex Cloud、Dots、Slack/Teamsの@ChatGPTなどを、手元のPCに依存しないCodexの使い方としてデモで紹介する。",
+  "summary": "OpenAI開発者体験チームのDominicが、エージェントを長時間動かすためにPCを開いたままにしたり、専用マシンを用意したりする負担を出発点に、DevDayで発表されたCodexの新機能を実演する。Codex Cloudではリポジトリを選ぶと依存関係を調べ、起動スクリプトとスキルを自動で書いて環境を用意する。TailscaleやOIDCで非公開リソースにも接続できる。Figmaプラグインを使ったシェーダー実装、Slackでの共同バグ調査、刷新されたコードレビュータブ、Spaceでの計画共有、Dotsによる見落としたPRの通知とレビューを見せる。CLIのエージェントビューと音声モード、Web版からのクラウドタスク操作も紹介する。",
+  "points": [
+    "Codex Cloudは環境作成時に依存関係を調べ、起動スクリプトと起動スキルを自動生成する。ファイルシステムのスナップショットで2回目以降のタスクも速く始められる",
+    "クラウド環境からTailscale経由で、手元のRaspberry Pi上の非公開APIに接続する様子を見せた。OIDCにも対応する",
+    "Dotsは利用者本人の分身として文脈と記憶を持ち、ローカルとクラウドの両環境を使う。@ChatGPTは共同作業用で、共有クラウド環境だけを使う",
+    "デスクトップアプリのコードレビュータブを刷新し、担当PRの一覧表示、コメント、Codexによるレビュー、PRについての質問ができる",
+    "CLIにエージェントビュー、プラグインの@メンション、ターミナル内での図やLaTeXの表示、音声モードが加わった"
+  ],
+  "moments": [
+    {"t": 198, "label": "Codex Cloud、Dots、@ChatGPTの発表"},
+    {"t": 230, "label": "Codex Cloudの環境作成デモ"},
+    {"t": 463, "label": "Tailscale経由で非公開APIに接続"},
+    {"t": 725, "label": "刷新されたコードレビュータブ"},
+    {"t": 870, "label": "DotsによるPR通知とレビュー"},
+    {"t": 1053, "label": "CLIの刷新とWeb版の紹介"}
+  ],
+  "kind": "demo",
+  "topics": ["coding", "agents"],
+  "audience": "Codexで複数のエージェントを並行して動かす開発者",
+  "rating": 2,
+  "rating_reason": "新機能を実演付きで網羅しているが、紹介中心で各機能の掘り下げは浅い",
+  "entities": ["Codex", "Codex Cloud", "Dots", "@ChatGPT", "Tailscale", "ChatGPT Spaces", "OpenAI DevDay 2026"],
+  "basis": "transcript"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ouNWfNvqlDg",
+  "title_ja": "AudiがデジタルツインとフィジカルAIで生産を再設計",
+  "tldr": "Audiが部品物流の工程でデジタルツインを構築し、人型ロボットを仮想環境で訓練・検証する構想を紹介する1分の映像。",
+  "summary": "Audiの生産現場でのデジタルツインとフィジカルAIの活用構想を紹介する約1分のNVIDIAの映像。Audiは毎日100万点近い部品を車両組み立て用に準備している。計画担当者はDassault SystèmesのDELMIA上で、仮想アシスタントLEOと3DEXPERIENCEプラットフォームの知識を使ってデジタルツインを構築し、NVIDIA Omniverseのセンサー・物理ライブラリで知覚と動作をシミュレーションする。このツインがAgile RobotsとIdealworksのロボットの頭脳を訓練する場となり、多様な作業を検証したうえで複数台のフリートへ拡大する。安全な作業を確かめ、物流工程の将来の試験を数か月短縮できるとする。",
+  "points": [
+    "Audiは毎日100万点近い部品を車両組み立て用に準備しており、そこにフィジカルAIとロボットを適用する",
+    "DELMIAで仮想アシスタントLEOと3DEXPERIENCEの知識を使ってデジタルツインを構築し、Omniverseで知覚と動作を再現する",
+    "Agile RobotsとIdealworksの人型ロボットを仮想環境で検証し、複数台のフリートへ拡大することで物流工程の試験を数か月短縮する"
+  ],
+  "moments": [],
+  "kind": "case",
+  "topics": ["robotics", "business"],
+  "audience": "製造業でロボット導入を検討する生産技術者",
+  "rating": 1,
+  "rating_reason": "1分の構想紹介映像で、成果の数値や技術的な詳細は乏しい",
+  "entities": ["Audi", "NVIDIA Omniverse", "DELMIA", "Dassault Systèmes", "3DEXPERIENCE", "Agile Robots", "Idealworks"],
+  "basis": "transcript"
+}

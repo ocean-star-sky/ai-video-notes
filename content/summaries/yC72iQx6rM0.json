@@ -1,0 +1,22 @@
+{
+  "id": "yC72iQx6rM0",
+  "title_ja": "Qodo、社内の文脈をCodexのコードレビューに取り込む",
+  "tldr": "QodoがCodexと連携し、複数リポジトリにまたがる文脈をレビューに持ち込んで重大バグを防ぐ考え方を語る短い映像。",
+  "summary": "OpenAIの「Behind the Build」で、Qodoの共同創業者Itamar FriedmanとAI DevRel担当のNnenna Ndukweが話す。QodoはCodexと密接に連携し、文脈とレビューを提供する立場で、異なるGitプロバイダーにまたがるコードでも全体を見渡し、深夜に起こされるようなP0バグを見逃さないようにすると説明する。開発者は新機能の構築だけでなくバグの解決まで自動のループにしたがっているとし、エージェント同士が議論して合意できない点だけを人に示す形を望むと語る。",
+  "points": [
+    "QodoはCodexに文脈とレビューを提供し、ソフトウェア全体を見る役割を担うと説明する",
+    "異なるGitプロバイダーにまたがるコードも関連付け、P0級のバグの見逃しを防ぐという",
+    "開発者は機能開発だけでなくバグ解決も自動ループで回したがっていると話す",
+    "書くエージェントと検証するエージェントが議論し、合意できない点だけを人に出す形を目指す"
+  ],
+  "moments": [
+    {"t": 30, "label": "バグ解決を自動ループにする開発者の動き"}
+  ],
+  "kind": "case",
+  "topics": ["coding", "agents"],
+  "audience": "AIコードレビューを導入したい開発チーム",
+  "rating": 1,
+  "rating_reason": "1分半弱の事例PRで、仕組みや効果の具体的な説明は少ない",
+  "entities": ["Qodo", "Codex", "GPT-6 Astra", "Itamar Friedman", "Nnenna Ndukwe"],
+  "basis": "transcript"
+}

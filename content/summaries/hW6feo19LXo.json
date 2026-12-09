@@ -1,0 +1,26 @@
+{
+  "id": "hW6feo19LXo",
+  "title_ja": "エージェントが信頼して使えるツール群を整える",
+  "tldr": "Microsoft FoundryのToolboxで、MCPサーバーやガードレール、スキルを1つのエンドポイントにまとめる手順が分かる。",
+  "summary": "Microsoft Foundryのエージェント構成要素を一元管理するFoundry Toolboxを紹介し、カップケーキ店のエージェントを例に作成手順を示す。エージェントはMCPサーバーによるツール、知識ベース、スキルなどで構成され、ツールごとに設定や認証、ガバナンスを整えるのは手間がかかる。Toolboxはそれらを1つのエンドポイントと1つの認証にまとめ、可観測性やアクセス制御、バージョン管理も担う。デモではSparkle ShopのMCPサーバーとWeb検索ツールを追加し、ジェイルブレイクやプロンプトインジェクション対策のガードレールと注文用スキルを設定して公開する。公開後に得たコードでIDEから接続し、使えるツールを確認する。",
+  "points": [
+    "Toolboxはツール、知識ベース、スキルを1つのエンドポイントと1つの認証で提供し、ガバナンスと可観測性を一元化する",
+    "Sparkle ShopのMCPサーバーとWeb検索ツールを追加し、ほかにComputer UseやFabric IQなども追加できる",
+    "消費者向けアプリのため、ジェイルブレイクやプロンプトインジェクションに備えるガードレールを作成した",
+    "既存のFoundryスキルを使うほか、店の指示を基にした注文用スキルを自作して追加できる",
+    "公開するとGitHub Copilot SDKやLangGraph向けなどのコードが得られ、IDEではToolboxのエンドポイントだけで全ツールを使える"
+  ],
+  "moments": [
+    {"t": 65, "label": "Foundry Toolboxの役割の説明"},
+    {"t": 127, "label": "MCPサーバーとWeb検索ツールを追加"},
+    {"t": 158, "label": "ガードレールと注文用スキルの設定"},
+    {"t": 220, "label": "公開してIDEのコードから接続"}
+  ],
+  "kind": "tutorial",
+  "topics": ["agents", "howto"],
+  "audience": "Foundryで複数エージェントのツールを管理する開発者",
+  "rating": 2,
+  "rating_reason": "Toolboxの作成から接続までの流れが分かる入門的な実演で、内容は基本操作",
+  "entities": ["Microsoft Foundry", "Foundry Toolbox", "MCP", "ガードレール", "GitHub Copilot SDK", "LangGraph"],
+  "basis": "transcript"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dmbT2IHpOKU",
+  "title_ja": "フランスとAI：NVIDIA最初のチップからAIファクトリーへ",
+  "tldr": "NV1をSGS-Thomsonと作った起点からGPU、CUDA、DGX-1までのNVIDIAの歩みを振り返り、フランスのAI活用をたたえるブランド映像。",
+  "summary": "NVIDIAがフランス向けに作ったブランド映像。30年以上前、工場を持たないスタートアップだった同社の設計をSGS-Thomsonが最初のチップNV1として形にしたことを起点に、1999年のGPU発明、2006年のCUDA、2016年にPascal世代のGPUで動く深層学習スーパーコンピューターDGX-1へと歴史をたどる。AIは電気やインターネットのような不可欠な基盤になり、すべての国が構築すると述べ、フランスの技術者や研究者による産業設計、医療、感染症対策などでのAI活用を短く映す。主権を高めるという現地の声も入る。",
+  "points": [
+    "NVIDIA最初のチップNV1は、SGS-Thomsonの協力で製造された",
+    "1999年のGPU、2006年のCUDA、2016年のDGX-1を節目として挙げる",
+    "AIは電気やインターネットのような基盤になり、各国が自ら構築すると位置付ける"
+  ],
+  "moments": [
+    {"t": 37, "label": "NV1からGPU、CUDA、DGX-1への歴史"},
+    {"t": 72, "label": "AIを社会基盤と位置付ける主張"}
+  ],
+  "kind": "promo",
+  "topics": ["infra", "society"],
+  "audience": "NVIDIAの歴史や欧州のAI政策に関心がある人",
+  "rating": 1,
+  "rating_reason": "歴史を振り返るブランド映像で、新しい発表や具体的な事例の詳細はない",
+  "entities": ["NVIDIA", "NV1", "SGS-Thomson", "CUDA", "DGX-1", "AI factory"],
+  "basis": "transcript"
+}

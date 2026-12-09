@@ -1,0 +1,23 @@
+{
+  "id": "roUZ7_Rsf5c",
+  "title_ja": "AIエージェントとNVIDIA Isaacでロボット開発を加速",
+  "tldr": "GPT-6 AstraがNVIDIAのツールを使って訓練用シミュレーション構築から技能の訓練・評価まで進める流れと、参照ロボットAgile ONEを紹介する。",
+  "summary": "NVIDIAが、AIエージェントによるロボット開発の流れを示す映像。開発者がアセット、環境、タスクをプロンプトとデータで記述すると、GPT-6 AstraがNVIDIAのオープンライブラリやモデルをツールとして使って訓練用の世界を作り、実世界の動きを再現して物理パラメータを調整する。続いてIsaac LabとNewtonで技能を訓練し、Isaac Lab-Arenaで大規模に評価する。すべてのツールはDGX Station上でローカルに動く。最後に、Isaac GR00Tを基盤としJetson Thorで動くフルスタックの参照ロボットAgile ONEを発表する。",
+  "points": [
+    "GPT-6 Astraがプロンプトとデータから訓練用シミュレーション環境を作り、物理パラメータも調整する",
+    "技能の訓練にIsaac LabとNewton、大規模評価にIsaac Lab-Arenaを使う",
+    "全ツールをNVIDIA DGX Station上でローカル実行し、試行を速める",
+    "Isaac GR00T基盤でJetson Thor搭載の参照ロボットAgile ONEを開発者の出発点として示す"
+  ],
+  "moments": [
+    {"t": 33, "label": "Astraが訓練環境を構築し物理を調整"},
+    {"t": 96, "label": "参照ロボットAgile ONEの紹介"}
+  ],
+  "kind": "demo",
+  "topics": ["robotics", "agents"],
+  "audience": "ロボット開発にシミュレーションとAIを使う開発者",
+  "rating": 1,
+  "rating_reason": "約2分の紹介映像で、各ツールの名前と流れを示すにとどまる",
+  "entities": ["GPT-6 Astra", "NVIDIA Isaac Lab", "Newton", "Isaac Lab-Arena", "DGX Station", "Agile ONE", "Isaac GR00T"],
+  "basis": "transcript"
+}

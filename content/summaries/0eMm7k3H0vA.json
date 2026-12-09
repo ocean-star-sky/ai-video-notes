@@ -1,0 +1,49 @@
+{
+  "id": "0eMm7k3H0vA",
+  "title_ja": "AIコーディングエージェントでAzure SQLを使ったアプリを作る",
+  "tldr": "Microsoft SQLのエージェントスキルとGitHub Copilotで、ローカルのコンテナーからクラウドまでAzure SQLアプリを作る流れを紹介する。",
+  "summary": "Data ExposedのAnna Hoffmanが、Azure SQLのエージェント主導の成長を担当するIqra Shaikhを迎えた回。デモではAzure SQL Developer Hubのサンプルプロンプトを使い、VS CodeのGitHub CopilotにMicrosoft SQLのスキルとプラグインを読み込ませ、プライベートプレビュー中のAzure SQL DBローカルコンテナーでタスク管理アプリを起動する。続いてスキーマ移行スキルとMicrosoft Entraで、用意済みのクラウドのAzure SQL DBへ移す。スキルのリポジトリでのフィードバック募集や、Claude CodeやCodexでもプラグインが使える点にも触れる。",
+  "points": [
+    "Azure SQL Developer Hubは作りたいものの選択、サンプルプロンプト、セットアップ手順をまとめた入口で、エージェントが情報を見つける場にもなる",
+    "VS CodeのMSSQL拡張からGitHub Copilotを入れるとMicrosoft SQLのスキルが読み込まれ、エージェントがSQLの作法を理解して作業する",
+    "プライベートプレビュー中のAzure SQL DBローカルコンテナーでタスク管理アプリを起動し、クエリを書かずにVS Code上で変更を反映させる",
+    "スキーマ移行スキルとMicrosoft Entraを使い、コンテナーのアプリを事前に用意したクラウドのAzure SQL DBへ移す。無料枠での運用も選べる",
+    "スキルは数週間前に公開されたばかりでGitHubでフィードバックを募集中。プラグインはClaude CodeやCodexなどVS Code以外でも使えるという"
+  ],
+  "moments": [
+    {
+      "t": 93,
+      "label": "Azure SQL Developer Hubの紹介"
+    },
+    {
+      "t": 154,
+      "label": "スキルを読み込みローカルコンテナーを起動"
+    },
+    {
+      "t": 276,
+      "label": "クラウドのAzure SQL DBへ移行"
+    },
+    {
+      "t": 556,
+      "label": "VS Code以外でも使えるプラグイン"
+    }
+  ],
+  "kind": "demo",
+  "topics": [
+    "coding",
+    "howto"
+  ],
+  "audience": "Azure SQLとAIコーディング支援を試したい開発者",
+  "rating": 2,
+  "rating_reason": "新しいスキルとハブの使い方は分かるが、デモは短く技術的な深掘りは少ない",
+  "entities": [
+    "Azure SQL",
+    "Azure SQL Developer Hub",
+    "Microsoft SQL agent skills",
+    "GitHub Copilot",
+    "Anna Hoffman",
+    "Iqra Shaikh",
+    "Data Exposed"
+  ],
+  "basis": "transcript"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "S2rX2NHzwOs",
+  "title_ja": "RFD4-Proteina：IPDとNVIDIAがAIで新しいタンパク質を設計",
+  "tldr": "Baker LabとNVIDIA Researchが共同開発したタンパク質設計モデルRFD4-Proteinaの狙いと実験での成果が分かる短編。",
+  "summary": "ワシントン大学Institute for Protein Design（David Bakerが率いるBaker Lab）とNVIDIA Researchの研究者が、約1年前に始めた共同プロジェクトを紹介する。RFD4-Proteinaは、RFdiffusionシリーズとNVIDIAのProteina Complexaシリーズの考え方を統合したモデル。計算機上の設計をそのまま実験に回すと、狙った標的に結合し、結合の強さが10〜1,000倍向上したという。農薬を分解する酵素の研究者は、1年かけた課題を4日で解き、従来の酵素より1,000倍以上優れた候補を得たと語る。",
+  "points": [
+    "RFD4-ProteinaはRFdiffusionシリーズとNVIDIAのProteina Complexaシリーズの概念を統合したタンパク質設計モデル。",
+    "計算機で設計した分子を直接試験すると標的に結合し、結合の強さが10〜1,000倍高まったと研究者は述べる。",
+    "農薬分解酵素の設計では、1年取り組んだ課題を新モデルで4日で解決し、最良候補は従来比1,000倍以上の性能だった。",
+    "研究者は、創薬は構想から投与可能な薬まで10〜12年、約10億ドルかかるとし、設計の高速化に期待を示す。"
+  ],
+  "moments": [
+    {"t": 63, "label": "RFdiffusionとProteina Complexaの統合"},
+    {"t": 125, "label": "農薬分解酵素を4日で設計した事例"}
+  ],
+  "kind": "case",
+  "topics": ["science", "models"],
+  "audience": "AIによるタンパク質設計や創薬に関心のある人",
+  "rating": 2,
+  "rating_reason": "具体的な成果の数値はあるが3分の紹介映像で手法の詳細は語られない",
+  "entities": ["RFD4-Proteina", "RFdiffusion", "Proteina Complexa", "NVIDIA Research", "Institute for Protein Design", "David Baker"],
+  "basis": "transcript"
+}

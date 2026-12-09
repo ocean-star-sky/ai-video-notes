@@ -1,0 +1,35 @@
+{
+  "id": "Ju-JyxDgV7g",
+  "title_ja": "Oracle が Codex で業務ユーザーの疑問に答える仕組み",
+  "tldr": "Oracle の Richard Lam が、業務ユーザーが望む結果を記述するだけで Codex が社内データから分析やレポートを作る仕組みを語る。",
+  "summary": "OpenAI が公開した69秒の事例映像。Oracle Applications Lab（OAL）のグループバイスプレジデント Richard Lam が登場する。OAL は社内の業務基盤を担う組織で、従来は質問に答えるたびにレポートを作る手間の多いプロセスだったという。現在は業務ユーザーが欲しい結果を記述すると、Codex が計画を立て、どの MCP サービスを呼ぶかを判断して情報を集め、分析、レポート、さらにはアプリケーションの形で結果を示す。Lam はこれを業務変革と呼び、意思決定の迅速化につながると述べる。",
+  "points": [
+    "OAL では従来、質問に答えるたびにレポートを作成する手間の多いプロセスが必要だった",
+    "業務ユーザーが望む結果を記述すると、Codex が計画し、呼び出す MCP サービスを選んで情報を集める",
+    "結果は分析、レポート、さらにはアプリケーションの形で業務ユーザーに提示されるという",
+    "Lam は意思決定を速める業務変革と位置付けるが、効果の数値は示されない"
+  ],
+  "moments": [
+    {
+      "t": 34,
+      "label": "Codex が MCP サービスを選び情報を集める流れ"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "agents",
+    "business",
+    "coding"
+  ],
+  "audience": "社内データ活用にエージェント導入を考える担当者",
+  "rating": 1,
+  "rating_reason": "69秒の短い事例紹介で、構成や効果の具体的な説明が乏しいため",
+  "entities": [
+    "Oracle",
+    "Oracle Applications Lab",
+    "Richard Lam",
+    "Codex",
+    "MCP"
+  ],
+  "basis": "transcript"
+}

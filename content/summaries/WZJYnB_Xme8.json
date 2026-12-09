@@ -1,0 +1,23 @@
+{
+  "id": "WZJYnB_Xme8",
+  "title_ja": "NTT DATAがNVIDIAと構築するソブリンAI基盤",
+  "tldr": "NTT DATAのDaiki Nozaki氏が、規制業種向けに安全でソブリンなAI基盤をNVIDIAと構築する狙いと技術的な課題を語る短い事例映像。",
+  "summary": "NTT DATA Japan の Senior Vice President、Daiki Nozaki が、NVIDIA と組む AI 基盤事業について語る。生成AIが PoC から本番利用へ急速に移ったことで企業の AI 需要が伸び、それが AI 基盤への投資判断につながったと説明する。今後は業界・業務別に最適化した AI エージェントや非構造化データの活用が意思決定を変えるとみる。技術面では高密度 GPU 環境の電力・冷却・高速ネットワーク設計が課題で、継続監視と迅速な障害対応で停止を抑えるという。企業ごとに異なるセキュリティやデータガバナンス要件には、金融や公共分野での知見で対応し、DGX SuperPOD などの参照アーキテクチャも活用する。",
+  "points": [
+    "生成AIがPoCから本番利用へ移り企業のAI需要が伸びたことが、AI基盤へ投資した理由だという",
+    "高密度GPU環境では電力・冷却・高速ネットワーク設計が課題で、継続監視と迅速な障害対応で停止を最小限にするとする",
+    "世界3位のデータセンター事業者としての実績と、DGX SuperPODなどNVIDIAの参照アーキテクチャを組み合わせる",
+    "金融や公共など規制の厳しい業界での知見を生かし、企業ごとのセキュリティ・データガバナンス要件に対応する"
+  ],
+  "moments": [
+    {"t": 63, "label": "高密度GPU環境の技術課題と運用"},
+    {"t": 93, "label": "企業ごとのセキュリティ要件への対応"}
+  ],
+  "kind": "case",
+  "topics": ["infra", "business"],
+  "audience": "国内企業のAI基盤構築に関心がある人",
+  "rating": 1,
+  "rating_reason": "2分程度の企業紹介で、具体的な構成や数値はほとんど示されない",
+  "entities": ["NTT DATA", "Daiki Nozaki", "NVIDIA", "DGX SuperPOD", "ソブリンAI"],
+  "basis": "transcript"
+}

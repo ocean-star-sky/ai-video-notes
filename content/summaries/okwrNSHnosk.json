@@ -1,0 +1,27 @@
+{
+  "id": "okwrNSHnosk",
+  "title_ja": "Copilotをプラグインで拡張する：Work IQ開発者ツールの実演",
+  "tldr": "Work IQ Developer Tools（WIQD）を使い、Microsoft 365 Copilot向けプラグインとエージェントを作成・評価・公開するまでの流れを実演で示す。",
+  "summary": "Microsoftのプロダクトマネージャー Rachitが、Agents Toolkitなどを包んだGitHub Copilot CLI用プラグインWork IQ Developer Tools（WIQD）を紹介する。架空の保険会社Zavaを題材に、CEOのメールとリモートMCPサーバーのURLを指示して、経営層向けExcel報告スキルを持つプラグインと現場向けの請求管理エージェントを生成する。検証、M365環境へのプロビジョニングと同僚への共有、CoworkでのMCPアプリ表示とExcel報告の作成を見せる。Teamsで集めたフィードバックを反映し、15シナリオの評価セットで合格率を6%から80%まで上げた後、テナントのカタログに公開し、利用状況のデータを取得する。",
+  "points": [
+    "WIQDはAgents Toolkit CLIや評価CLI、Work IQを包んだGitHub Copilot CLIのプラグインで、作成から公開までを対話的に進められる",
+    "1つのプロンプトで、Work IQから取得したメールとMCPサーバーを基に、経営層向けプラグインと現場向け宣言型エージェントを生成した",
+    "サーバー側と同じ検証を開発者側でも実行し、Work IQで同僚のアドレスを調べてプロビジョニングと共有まで行う",
+    "15シナリオの評価セットを自動作成し、約2時間の反復で合格率を6%から目標の80%まで改善した",
+    "公開先は現時点でテナントのカタログのみ。Partner Centerやマーケットプレイスへの公開は対応予定とされる"
+  ],
+  "moments": [
+    {"t": 171, "label": "架空企業Zavaのプラグイン作成を開始"},
+    {"t": 472, "label": "CoworkでMCPアプリとExcel報告を確認"},
+    {"t": 716, "label": "Teamsのフィードバックを反映"},
+    {"t": 862, "label": "評価セットの作成と合格率の改善"},
+    {"t": 1095, "label": "テナントのカタログへの公開"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "coding"],
+  "audience": "Microsoft 365 Copilot向けエージェントを開発する開発者",
+  "rating": 2,
+  "rating_reason": "開発から公開までの流れを通しで実演しているが、製品デモの範囲にとどまる",
+  "entities": ["Work IQ Developer Tools", "Microsoft 365 Copilot", "GitHub Copilot CLI", "MCP", "Agents Toolkit", "Copilot Cowork", "宣言型エージェント"],
+  "basis": "transcript"
+}

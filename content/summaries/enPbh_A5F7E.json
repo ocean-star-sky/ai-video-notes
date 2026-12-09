@@ -1,0 +1,24 @@
+{
+  "id": "enPbh_A5F7E",
+  "title_ja": "Codexコミュニティを育てる",
+  "tldr": "OpenAIのPauline NarvasとVBが、Codex Ambassadorプログラムの成り立ちと規模、印象に残ったイベント、アンバサダーに求める資質を語る。",
+  "summary": "OpenAIのPauline NarvasとVBが、Codexのコミュニティ活動について対談する。Codex Ambassadorプログラムは当初15〜20人の想定で始まったが、現在は80以上の国に150人超のアンバサダーがおり、オンラインと対面で300件超のイベントを開催したという。印象的な事例として、インドのコーチで走行中のメトロを使ったコーディングイベントと、GPT-5.6シリーズ公開に合わせて1週間で60件超のイベントが世界各地で開かれたBuild Weekを挙げる。アンバサダーには好奇心と、人に教え、質問しやすい場を作る姿勢を求めると話す。",
+  "points": [
+    "Codex Ambassadorプログラムは15〜20人規模の想定から、80以上の国・150人超・イベント300件超に拡大した",
+    "インドのコーチではアンバサダーが走行中のメトロ車内でCodexのコミュニティイベントを開いた",
+    "GPT-5.6シリーズの公開に合わせたBuild Weekでは、東京、インド、ロンドン、SFなどで1週間に60件超のイベントが開かれた",
+    "アンバサダーの条件は好奇心と、包摂的で質問しやすい場を作る姿勢。Codexを全部知っている必要はないという"
+  ],
+  "moments": [
+    {"t": 33, "label": "Codex Ambassadorプログラムの始まりと規模"},
+    {"t": 155, "label": "GPT-5.6公開時のBuild Week"},
+    {"t": 246, "label": "アンバサダーに求める資質"}
+  ],
+  "kind": "promo",
+  "topics": ["coding", "society"],
+  "audience": "Codexのコミュニティ活動に参加したい開発者",
+  "rating": 1,
+  "rating_reason": "コミュニティ紹介が中心のPR動画で、製品や技術の情報はほとんど無い",
+  "entities": ["OpenAI", "Codex", "Codex Ambassador", "Build Week", "GPT-5.6", "Pauline Narvas"],
+  "basis": "transcript"
+}

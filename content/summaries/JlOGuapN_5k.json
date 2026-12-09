@@ -1,0 +1,25 @@
+{
+  "id": "JlOGuapN_5k",
+  "title_ja": "Cooking with Codex 第2回",
+  "tldr": "グリルドチーズを焼きながら、ChatGPT Images 2.6やDecisions API、新モデル、ロボットアームの絵画、コミュニティ作品を紹介する番組。",
+  "summary": "OpenAIのAlexとRachelがグリルドチーズを作りながら最近のリリースを紹介するバラエティ形式の回。Astraに作らせたチーズを伸ばせるグリルドチーズのシミュレーターを見せ、ChatGPT Images 2.6のGIF生成、画像やテキストを高速に分類するDecisions API、GPT-6.2 AstraとSolを短く説明する。ゲストのThijs Simonianは、数台のカメラとAstraでロボットアームを制御し、グリルドチーズの絵を描かせる。後半はゴミを拾うローバーや手で遊ぶテーブルサッカーなど、ハードウェアチャレンジの作品を紹介する。",
+  "points": [
+    "ChatGPT Images 2.6は高速・高精度になり、GIFを作れるようになった",
+    "Decisions APIは画像やテキストを入力に、数値・yes/no・真偽などの分類結果を高速に返す",
+    "GPT-6.2 Astraはベンチマークで高い成績を示し、Solはコーディングや知識労働の日常用モデルと位置づけられた",
+    "Astraの3D理解により、アームの仕様を詳しく知らなくてもカメラ映像から動作を試して絵を描けるとThijsが説明した",
+    "コミュニティ作品として、ゴミ拾いローバー、猫用のプロジェクター、手で操作するテーブルサッカーが登場した"
+  ],
+  "moments": [
+    {"t": 63, "label": "新モデル・Decisions APIなどの更新紹介"},
+    {"t": 184, "label": "ゲストがロボットアームで絵を描く"},
+    {"t": 306, "label": "ハードウェアチャレンジの作品紹介"}
+  ],
+  "kind": "promo",
+  "topics": ["models", "robotics", "creative"],
+  "audience": "OpenAIの最近の更新を気軽に知りたい人",
+  "rating": 1,
+  "rating_reason": "料理のやり取りが中心で、各リリースの説明は短く情報が薄い",
+  "entities": ["Codex", "ChatGPT Images 2.6", "Decisions API", "GPT-6.2 Astra", "Sol", "GPT-6.1 Terra", "Thijs Simonian"],
+  "basis": "transcript"
+}

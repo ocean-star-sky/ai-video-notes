@@ -1,0 +1,26 @@
+{
+  "id": "JegVE_xMY_w",
+  "title_ja": "NVIDIA 基盤技術モンタージュ（GTC Berlin 2026版）",
+  "tldr": "GTC Berlin 2026 向けの NVIDIA のイメージ映像。字幕は音楽表記が中心で、概要欄から CUDA-X とフィジカル AI がテーマと分かる。",
+  "summary": "NVIDIA が GTC Berlin 2026 に合わせて公開した2分半のモンタージュ映像。字幕は音楽表記と短い発声だけで説明は無い。概要欄によれば、アクセラレーテッドコンピューティングと CUDA-X ライブラリがシミュレーション、ロボティクス、自律システムを結び付け、科学・工学の成果を実用化する開発者を支えるという趣旨の映像だ。",
+  "points": [
+    "字幕は音楽表記と短い発声のみで、ナレーションによる技術説明は含まれない",
+    "概要欄はフィジカル AI を支える技術として CUDA-X ライブラリとシミュレーション、ロボティクス、自律システムを挙げる"
+  ],
+  "moments": [],
+  "kind": "promo",
+  "topics": [
+    "infra",
+    "robotics"
+  ],
+  "audience": "NVIDIA の GTC 関連映像を追う人",
+  "rating": 1,
+  "rating_reason": "音楽主体のモンタージュで、具体的な説明や新情報が含まれないため",
+  "entities": [
+    "NVIDIA",
+    "CUDA-X",
+    "GTC Berlin 2026",
+    "フィジカル AI"
+  ],
+  "basis": "description"
+}

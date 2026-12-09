@@ -1,0 +1,37 @@
+{
+  "id": "qdUQJArUk30",
+  "title_ja": "NVIDIA GTC Berlin 2026 基調講演のクロージング映像",
+  "tldr": "GTC Berlin 2026基調講演の締めくくりに流れた、ロボットのキャラクターが発表内容を歌でまとめるミュージカル風の映像。",
+  "summary": "NVIDIA CEOのJensen HuangによるGTC Berlin 2026基調講演の最後に流れた映像。ロボットのキャラクターが「GTCがユーロビジョンになった」という設定で、講演の発表内容を歌でまとめる。歌詞では、電力から始まるAIファクトリー、エージェントに自由を与えつつ権限を管理する話、RTX Spark、Isaac LabとCosmosで学ぶロボット、オープンソースとHugging Faceなどに触れ、最後は欧州を盛り上げる合唱で終わる。自動字幕の誤認識が多く、個々の発表の詳細は読み取れない。",
+  "points": [
+    "基調講演の発表内容を、ロボットのキャラクターがユーロビジョン風の歌で振り返る演出",
+    "エージェントの権限管理、RTX Spark、Isaac LabとCosmosによるロボット学習などが歌詞に登場する",
+    "最後は「We are Europe」と繰り返す、欧州をテーマにした合唱で締めくくる"
+  ],
+  "moments": [
+    {
+      "t": 93,
+      "label": "エージェントの安全をテーマにした歌詞"
+    },
+    {
+      "t": 124,
+      "label": "Isaac LabとCosmosのロボット学習の歌詞"
+    }
+  ],
+  "kind": "promo",
+  "topics": [
+    "infra",
+    "robotics"
+  ],
+  "audience": "GTC Berlin 2026の雰囲気を知りたい人",
+  "rating": 1,
+  "rating_reason": "余興としての音楽映像で、発表の具体的な情報はほとんど得られない",
+  "entities": [
+    "NVIDIA GTC Berlin 2026",
+    "Jensen Huang",
+    "RTX Spark",
+    "Isaac Lab",
+    "Cosmos"
+  ],
+  "basis": "transcript"
+}

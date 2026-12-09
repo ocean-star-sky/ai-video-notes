@@ -1,0 +1,19 @@
+{
+  "id": "cflbzHRvGvg",
+  "title_ja": "Codexでアイデアを試作品に：ShopifyのMikhail Parakhin",
+  "tldr": "Shopify CTOのMikhail Parakhinが、Codexへのタスク委任や設計案の比較で仕事の進め方が変わったことを語る短い動画。",
+  "summary": "Shopify CTOのMikhail ParakhinがCodexの使い方を語る1分ほどの動画。毎朝タスクの一覧を作り、詳しい指示を書く時間は無いまま「考えて進めて」と任せ、結果を見て次の指示を出す。日次ミーティングに入る頃には完了しており、別のチームが働いているように感じるという。自分のような管理職の使い方を7,000倍したのがチーム全体の姿だと述べる。社内ではワイヤーフレームやスライドだけを会議に持ち込むことを禁じ、アイデアがあれば試作品を持参するルールにした。Codexはプロジェクト管理や調査、複数の設計案の検討にも使い、以前はできなかったことができるようになったと語る。",
+  "points": [
+    "毎朝タスク一覧を詳細な指示なしでCodexに任せ、結果を見て次の指示を出す運用をしている",
+    "会議にワイヤーフレームやスライドだけを持ち込むのを禁じ、アイデアがあれば試作品を持参するルールにした",
+    "Codexをプロジェクト管理や調査、複数の設計案の比較検討に使い、以前はできなかった作業も可能になったと語る"
+  ],
+  "moments": [],
+  "kind": "case",
+  "topics": ["coding", "business"],
+  "audience": "開発組織でCodex活用を進めたい管理職",
+  "rating": 1,
+  "rating_reason": "1分ほどの利用者紹介PRで、具体的な手順や成果の数値はない",
+  "entities": ["Shopify", "Mikhail Parakhin", "Codex", "OpenAI", "Codex Originals"],
+  "basis": "transcript"
+}

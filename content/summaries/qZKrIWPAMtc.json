@@ -1,0 +1,23 @@
+{
+  "id": "qZKrIWPAMtc",
+  "title_ja": "NVIDIA GTC Washington, D.C. 2026 ハイライト",
+  "tldr": "GTC Washington, D.C. 2026の登壇やロボットのデモから、オープンモデル、エージェント、フィジカルAIに関する発言を集めたハイライト。",
+  "summary": "ワシントンD.C.で開かれたGTCの模様を約2分にまとめた映像。超知能が米国の革新と産業、経済成長を加速させるという趣旨のもと、Vera Rubin NVL72の展示、NVIDIAがHugging Faceへの最大のオープンモデル・データセット提供者だという発言、Anthropicとの協業でセルフホスト型のマネージドエージェントを規制産業のネットワーク内でも使えるようにする話などを短く切り取る。フィジカルAIとロボティクス、3種類の工場の建設による米国の雇用創出にも触れる。",
+  "points": [
+    "NVIDIAはHugging Faceへのオープンモデル・データセットの提供数で1位だと述べる",
+    "Anthropicとの協業により、規制の厳しい産業でも自社ネットワーク内でエージェントを動かせるとする",
+    "物理法則を理解するフィジカルAIとロボティクスを新たな産業革命の基盤と位置づける",
+    "新しい産業革命には3種類の工場が必要で、米国内で建設し雇用を生むと語る"
+  ],
+  "moments": [
+    {"t": 32, "label": "オープンモデルとAnthropicとの協業の発言"},
+    {"t": 63, "label": "3種類の工場と米国の雇用"}
+  ],
+  "kind": "promo",
+  "topics": ["infra", "agents", "robotics"],
+  "audience": "GTC D.C.の概要を手早く知りたい人",
+  "rating": 1,
+  "rating_reason": "発言の断片をつないだ約2分のハイライトで、各話題の詳細は分からない",
+  "entities": ["NVIDIA GTC Washington, D.C.", "Vera Rubin NVL72", "Hugging Face", "Anthropic", "フィジカルAI"],
+  "basis": "transcript"
+}

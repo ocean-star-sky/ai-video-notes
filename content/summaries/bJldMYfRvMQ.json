@@ -1,0 +1,25 @@
+{
+  "id": "bJldMYfRvMQ",
+  "title_ja": "ChatGPT Images 2.6 の紹介",
+  "tldr": "ChatGPT の画像生成 Images 2.6 の告知映像。GIF と参照画像への対応、API 向け新モデル2種の予定が示される。",
+  "summary": "OpenAI による35秒の告知映像で、字幕は無い。概要欄によると、ChatGPT Images 2.6 は GIF の生成と参照画像の利用に対応した。あわせて、画像生成が50%高速な新モデル2種を今後 API に提供するとしている。詳細は OpenAI のブログ記事に誘導している。",
+  "points": [
+    "ChatGPT Images 2.6 は GIF と参照画像に対応した",
+    "API には画像生成が50%高速な新モデル2種が今後提供される予定だとしている"
+  ],
+  "moments": [],
+  "kind": "announcement",
+  "topics": [
+    "creative",
+    "models"
+  ],
+  "audience": "ChatGPT の画像生成を使う人や API 開発者",
+  "rating": 1,
+  "rating_reason": "35秒の告知映像で字幕が無く、情報は概要欄の数行に限られるため",
+  "entities": [
+    "ChatGPT Images 2.6",
+    "OpenAI",
+    "OpenAI API"
+  ],
+  "basis": "description"
+}

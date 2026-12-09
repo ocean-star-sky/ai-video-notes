@@ -1,0 +1,26 @@
+{
+  "id": "RF7Tv4AF4tU",
+  "title_ja": "CodexでPico Camを作る",
+  "tldr": "カメラアプリPico Camの作者Soonが、効果音の作り方や超広角への切り替えなど、Codexで細部を詰めた制作過程を話す。",
+  "summary": "OpenAIのGabriel Chuaが、iPhone向けカメラアプリPico Camの作者Soon Tiac Chingに話を聞く。Pico Camは小さなファインダーで自撮りの気恥ずかしさを減らすアプリで、撮った写真にステッカーを貼ってApple Walletに保存できる。Soonは全体をCodexで作ったと話す。ギターエフェクターの踏み音を録音してシャッター音にし、櫛の歯を一度なぞった音からCodexにクリック音を切り出させ、音程を変えてフィルター切替音にした。新しいAstraで実現した超広角レンズへの滑らかな切替、Action buttonとLive Activitiesでの撮影、別の端末で撮ったバグ動画をCodexに見せて直させた例も紹介する。",
+  "points": [
+    "自撮りが苦手な恋人のために、画面上部の小さなファインダーで撮るカメラとして作った",
+    "撮った写真はステッカーを付けてApple Walletに保存でき、AirDropで共有もできる",
+    "効果音の約半分は実物のカメラ、残りは身の回りの物の録音。櫛の音はCodexに切り出しとピッチ調整を任せた",
+    "1倍から超広角へのレンズ切替を滑らかに見せる処理は、新しいAstraでようやく実現できたという",
+    "iPhone Duoの外側画面のバグを別の端末で撮影し、MOVファイルをCodexに渡して約30分で修正させた"
+  ],
+  "moments": [
+    {"t": 25, "label": "撮影・ステッカー・Apple Wallet保存の実演"},
+    {"t": 264, "label": "ギターエフェクターの音をシャッター音に"},
+    {"t": 330, "label": "櫛の音からフィルター切替音を作る"},
+    {"t": 449, "label": "超広角レンズへの滑らかな切替"}
+  ],
+  "kind": "case",
+  "topics": ["coding", "creative"],
+  "audience": "AIでアプリの細部を作り込みたい個人開発者",
+  "rating": 2,
+  "rating_reason": "個人開発の具体的な工夫が分かるが、短い対談で実装手順の詳細は少ない",
+  "entities": ["Pico Cam", "Codex", "Soon Tiac Ching", "Gabriel Chua", "iPhone Duo", "Apple Wallet", "Live Activities"],
+  "basis": "transcript"
+}

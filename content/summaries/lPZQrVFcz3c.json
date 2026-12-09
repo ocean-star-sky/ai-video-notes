@@ -1,0 +1,21 @@
+{
+  "id": "lPZQrVFcz3c",
+  "title_ja": "Codex で翌日の仕事を先に進める：Mitchell Hashimoto",
+  "tldr": "HashiCorp 共同創業者の Mitchell Hashimoto が、終業前に Codex のエージェントへ調査や試作を任せる働き方を語る。",
+  "summary": "OpenAI が公開した45秒の映像。HashiCorp 共同創業者の Mitchell Hashimoto は、20代の頃に比べて机に向かう時間は3分の1だが、より多くを成し遂げていると感じており、それを可能にしたのが Codex だと話す。一日の終わりを30分早めてエージェントを送り出し、競合や市場の状況、ツールごとの長所と短所の調査を任せる一方、仕様が固まりきっていない機能についてもまずプロトタイプを作らせるという。狙いは翌日すぐに走り出せる状態にすることで、コンピューターとの対話は新しい段階に入っていると述べる。",
+  "points": [
+    "机に向かう時間は20代の3分の1だが、成果はむしろ増えたと感じているという",
+    "終業30分前に Codex のエージェントを起動し、競合や各ツールの長所短所を調べさせる",
+    "仕様が固まっていない機能もまずプロトタイプを作らせ、翌日すぐ着手できるようにする"
+  ],
+  "moments": [
+    {"t": 31, "label": "翌日すぐ走り出すための狙いを語る"}
+  ],
+  "kind": "case",
+  "topics": ["coding", "agents"],
+  "audience": "Codex のエージェント活用法を知りたい開発者",
+  "rating": 1,
+  "rating_reason": "45秒の短い証言で、設定や具体的な成果物の説明が無いため",
+  "entities": ["Mitchell Hashimoto", "HashiCorp", "Codex", "OpenAI"],
+  "basis": "transcript"
+}

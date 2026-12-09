@@ -1,0 +1,19 @@
+{
+  "id": "L6pzlo1QvoM",
+  "title_ja": "ZendeskのChatGPT Enterprise活用：社内データを仕事に生かす",
+  "tldr": "ZendeskのDaniel Humbleが、全社員にChatGPT Enterpriseを展開し約600のアプリが作られた状況と営業向けエージェントを紹介する。",
+  "summary": "Zendeskでエンタープライズデータ・分析担当VPを務めるDaniel Humbleが、ChatGPT Enterpriseの社内活用を語る1分弱の動画。全社員がChatGPT Enterpriseを使え、社内の様々な人が作ったアプリケーションは約600に上る。営業、マーケティング、財務、オペレーションの一般社員も、ChatGPTに直接データについて質問することに慣れてきたという。例として営業向けのエージェントを挙げ、契約しているエージェント数をほぼ使い切っている顧客や、エージェントあたりのチケット数が多い顧客を見つけて、拡大の見込みと顧客にとっての価値を営業担当に示す。このアプリの日次利用者は約1,000人だという。",
+  "points": [
+    "ChatGPT Enterpriseを全社員に提供し、社内の様々な人が作ったアプリケーションは約600に上る",
+    "営業向けエージェントは、契約エージェント数の利用率やエージェントあたりのチケット数から拡大余地のある顧客を見つける",
+    "顧客への価値の説明材料も営業担当に示し、このアプリの日次利用者は約1,000人"
+  ],
+  "moments": [],
+  "kind": "case",
+  "topics": ["business", "agents"],
+  "audience": "全社的な生成AI展開を進める情報システム部門",
+  "rating": 1,
+  "rating_reason": "1分弱の顧客事例PRで、仕組みや運用の詳細には踏み込まない",
+  "entities": ["Zendesk", "ChatGPT Enterprise", "Daniel Humble", "OpenAI"],
+  "basis": "transcript"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "oJIuz3AFfEQ",
+  "title_ja": "チームのデータをChatGPTにつなぐ",
+  "tldr": "ワークスペース管理者向けに、Data プラグインの有効化、Snowflake 接続、カスタム MCP の追加を示す Data Agent シリーズ第2回。",
+  "summary": "OpenAI の Data Agent シリーズ第2回で、ワークスペース管理者向けの設定編。管理コンソールのプラグインページで Data プラグインを有効にし、メンバーが自分でインストールするか、ワークスペース全体に自動で入れるかを選ぶ。Snowflake や Databricks などのデータウェアハウスにはテンプレート化されたプラグインがあり、Snowflake を例に、管理者から得た URL を4つの欄に入力し、公開後に「インストール可能」にする流れを示す。自作のコネクタや MCP サーバーもカスタムプラグインとして追加できる。メッセージ、メール、ファイルにもプラグインでアクセスさせると回答の質が上がるとして、IT チームとの設定を勧める。",
+  "points": [
+    "管理コンソールで Data プラグインを有効にし、各自インストールか全体への自動インストールかを選ぶ",
+    "Snowflake と Databricks 向けにはテンプレート化されたプラグインがあり、Snowflake では URL を4つの欄に入力する",
+    "自作のコネクタや MCP サーバーは、名前・サーバーアドレス・サインイン方法を指定してカスタムプラグインとして追加できる",
+    "メッセージ、メール、ファイルにもアクセスさせると Data Agent の回答が良くなると説明する"
+  ],
+  "moments": [
+    {"t": 30, "label": "Snowflake 接続の公開とカスタムプラグイン追加"},
+    {"t": 60, "label": "メッセージ・メール・ファイル連携の推奨"}
+  ],
+  "kind": "tutorial",
+  "topics": ["howto", "business", "agents"],
+  "audience": "ChatGPTのワークスペースを管理する担当者",
+  "rating": 2,
+  "rating_reason": "管理者の設定手順を具体的に示すが、約1分半で詳細はヘルプ記事に委ねている",
+  "entities": ["ChatGPT", "Data プラグイン", "Snowflake", "Databricks", "MCP", "OpenAI"],
+  "basis": "transcript"
+}

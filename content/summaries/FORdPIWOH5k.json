@@ -1,0 +1,28 @@
+{
+  "id": "FORdPIWOH5k",
+  "title_ja": "GeminiはAGIへの道なのか",
+  "tldr": "Google DeepMindのKoray KavukcuogluがAGIへの道筋としての製品、Geminiの開発体制、再帰的自己改善、安全性を語る対談。",
+  "summary": "Hannah FryがGoogle DeepMindのSVPでGoogleのChief AI ArchitectであるKoray Kavukcuogluに聞く対談。AGIには決まったテストが無く、人が信頼して判断を任せられるかで決まるとし、製品はAGIへの足がかりだと主張する。Geminiは固定のアーキテクチャではなく、世代ごとに研究の「ファネル」から成果を取り込んで組み直すと説明。再帰的自己改善（RSI）は研究パイプラインの一部を任せられる段階でまだ遠いとし、安全面では報酬をかけない自然言語の思考過程の監視を重視する。ベンチマークは飽和して入れ替わるのが進歩の姿だと語る。",
+  "points": [
+    "AGIを示すベンチマークは無く、人が信頼して判断を任せられるかが目安。製品はそこへ向かう足がかりで、製品抜きでのAGI構築はないと主張",
+    "Geminiは世代ごとに手作業で組み直す。開発チームは現行・次・次の次の版を並行して進め、現行モデルにも少なくとも1年の系譜がある",
+    "RSIは研究の全工程をモデルが自ら回す状態で、現状は一部の工程を任せられる段階。Geminiは次のGeminiの開発に欠かせない道具になっている",
+    "安全面では思考過程（chain of thought）に報酬をかけず、行動・環境への影響と合わせて監視する。思考は自然言語であるべきだと述べる",
+    "LLMは今は成功しているアーキテクチャだが5年後は別物かもしれないとし、LeCunの批判も研究の幅として受け止める"
+  ],
+  "moments": [
+    {"t": 284, "label": "製品がAGIへの道だという主張"},
+    {"t": 789, "label": "Geminiは固定のアーキテクチャではない"},
+    {"t": 1287, "label": "Yann LeCunのLLM批判への見解"},
+    {"t": 1476, "label": "再帰的自己改善（RSI）の定義と現状"},
+    {"t": 1911, "label": "監視可能な思考過程と安全対策"},
+    {"t": 2419, "label": "ベンチマークの飽和と役割"}
+  ],
+  "kind": "interview",
+  "topics": ["models", "safety", "agents"],
+  "audience": "フロンティアラボのAGI観や開発方針を知りたい人",
+  "rating": 3,
+  "rating_reason": "Google DeepMind幹部が開発体制、RSI、安全監視を具体的に語る一次情報の長尺対談",
+  "entities": ["Gemini", "Google DeepMind", "Koray Kavukcuoglu", "Hannah Fry", "recursive self-improvement", "chain of thought", "Yann LeCun"],
+  "basis": "transcript"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "9gyWzBiJyHA",
+  "title_ja": "NVIDIA DSX POD：工場で組み上げたコンテナでAI工場を短期導入",
+  "tldr": "Vera Rubin NVL72を工場で統合・試験したコンテナで届けるDSX PODの構成と、電力・冷却面の工夫を紹介する短い製品映像。",
+  "summary": "NVIDIA GTC Washington, D.C. 向けの映像で、AI工場の参照アーキテクチャ NVIDIA DSX と、それを工場製の統合システムにした DSX POD を紹介する。DSX MaxLPS は電力を負荷に合わせて動的に配分し、同じ出力で消費電力を30%減らすとする。Vera Rubin は冷却水温度最大45℃の閉ループ液冷を前提とし、乾式冷却器で水を蒸発させずに排熱できるため、4GW規模では1日2800万ガロン超の節水になると説明。DSX POD は液冷ラック7台の Vera Rubin NVL72 を Spectrum-X ケーブルで接続し、工場で配線・試験したうえで輸送可能なコンテナで納入して、現地導入を数か月から数日に縮めるという。",
+  "points": [
+    "DSX MaxLPSは負荷に応じて電力を動的に振り向ける制御ループで、同じ出力を30%少ない電力で得られるとする",
+    "Vera Rubinは冷却水温度最大45℃の閉ループ液冷に対応し、乾式冷却器を使えば4GW規模で1日2800万ガロン超の水を節約できると説明",
+    "DSX PODは液冷の計算ラック7台と10マイル超のSpectrum-Xケーブルで構成され、工場で配線・試験済みのコンテナとして届く",
+    "ラックへの給電は800V DCで、現地の設備が整えば導入期間を数か月から数日に短縮できるという"
+  ],
+  "moments": [
+    {"t": 70, "label": "AI工場の建設期間という課題とDSX POD"},
+    {"t": 101, "label": "工場試験済みコンテナでの納入と800V DC給電"}
+  ],
+  "kind": "promo",
+  "topics": ["infra"],
+  "audience": "AIデータセンターの設計・調達を担う人",
+  "rating": 1,
+  "rating_reason": "2分半の製品紹介映像で、数値は示されるが詳しい技術説明は無い",
+  "entities": ["NVIDIA DSX POD", "Vera Rubin NVL72", "DSX MaxLPS", "Spectrum-X", "GTC Washington, D.C."],
+  "basis": "transcript"
+}

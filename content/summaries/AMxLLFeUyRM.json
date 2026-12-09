@@ -1,0 +1,26 @@
+{
+  "id": "AMxLLFeUyRM",
+  "title_ja": "インフラ構築をやめてエージェント作りに集中する",
+  "tldr": "Microsoft FoundryのプロンプトエージェントにCopilot Harnessでスキルや組み込みツールを足し、一括注文に対応させる例が分かる。",
+  "summary": "Microsoft Foundryで、カップケーキを注文するエージェント「Sparkles」をMicrosoft Copilot Harnessで拡張するデモ。240個をそれぞれ違う味で頼むような複雑な注文には、単純なエージェントでは対応しにくいという問題設定から始まる。Harnessを使うと、コンテナでのホスティングなしにプロンプトエージェントへスキル、サブエージェント、Webページ取得やワークスペースのファイル操作といった組み込みツールを追加できる。デモでは単品注文のスキルに加え、CSVによる一括注文とパーティー向けの組み合わせ提案のスキルを足し、注文を確定させる。最後にローカルのYAMLファイルで同じ構成を宣言する方法を示す。",
+  "points": [
+    "Copilot Harnessは、コンテナなどのインフラを用意せずにプロンプトエージェントへスキルやツールを足せる仕組みとして紹介された",
+    "組み込みツールとして、並列作業用のサブエージェント、Webページ取得、ワークスペースでのファイル作成・編集・削除がある",
+    "手順を指示に書き込む代わりに、単品注文の流れをスキルとして切り出して追加した",
+    "CSVを貼り付けて一括注文するスキルと、パーティー向けにカップケーキの組み合わせを考えるスキルを追加した",
+    "YAMLファイルでスキル、MCPサーバー、指示を宣言し、Harnessの種類にはプレビュー中のGitHub Copilotを指定する"
+  ],
+  "moments": [
+    {"t": 34, "label": "Microsoft Copilot Harnessの紹介"},
+    {"t": 155, "label": "一括注文とパーティー計画のスキル追加"},
+    {"t": 215, "label": "CSVの注文を処理して確定"},
+    {"t": 279, "label": "YAMLファイルでの構成定義"}
+  ],
+  "kind": "tutorial",
+  "topics": ["agents", "howto"],
+  "audience": "Foundryでエージェントを手早く拡張したい開発者",
+  "rating": 2,
+  "rating_reason": "Harnessでスキルを足す流れが分かる実演だが、説明が粗く詳細な仕様は少ない",
+  "entities": ["Microsoft Foundry", "Microsoft Copilot Harness", "GitHub Copilot", "MCP", "プロンプトエージェント"],
+  "basis": "transcript"
+}

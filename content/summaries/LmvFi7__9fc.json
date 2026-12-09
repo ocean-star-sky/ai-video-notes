@@ -1,0 +1,23 @@
+{
+  "id": "LmvFi7__9fc",
+  "title_ja": "Codex Cloudのアップデート",
+  "tldr": "Codex Cloudがブラウザとデスクトップを操作して開発・テスト・不具合再現を行えるようになったことを、格闘ゲーム制作で示す紹介動画。",
+  "summary": "OpenAIがCodex Cloudの新機能を、2人対戦の格闘ゲームを作る流れで紹介する。リポジトリ無しで始められるDefault環境で依頼すると、Codexは自前のコンピューターで作業を続け、利用者がノートPCを閉じても進む。ブラウザとコンピューターの操作機能で、スマホ横向きサイズでの試遊や、利用者報告の不具合の再現・診断ができ、結果はライブまたは録画で確認できる。GitHubに加えGitLabにも対応し、環境の公開やSitesへのビルド書き出しで共有もできる。",
+  "points": [
+    "リポジトリ無しで始められるDefault環境を追加。GitHubかGitLabのリポジトリを指定した環境も作れる",
+    "Codex Cloudは自前のコンピューターとブラウザを操作し、利用者のように試遊して結果をライブか録画で見せる",
+    "報告されたビルドと再現手順を渡して、スマホで再戦が止まるといった不具合を診断する用途を例示",
+    "作ったビルドをSitesに書き出して共有できる。概要欄によれば非公開プレビューのリンクやSSHでも接続できる"
+  ],
+  "moments": [
+    {"t": 30, "label": "スマホ横向きサイズでブラウザ試遊を指示"},
+    {"t": 60, "label": "GitLab対応とSitesへの書き出し"}
+  ],
+  "kind": "announcement",
+  "topics": ["coding", "agents"],
+  "audience": "Codexをクラウドで使う開発者",
+  "rating": 2,
+  "rating_reason": "短いが新機能の中身を具体的に示しており、Codex利用者には有用",
+  "entities": ["Codex Cloud", "OpenAI", "GitLab", "GitHub", "Sites"],
+  "basis": "transcript"
+}

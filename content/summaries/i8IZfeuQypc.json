@@ -1,0 +1,23 @@
+{
+  "id": "i8IZfeuQypc",
+  "title_ja": "エージェント型の研究探索で建設業の炭素排出を減らす",
+  "tldr": "Saint-GobainがMicrosoft Discoveryで知識基盤とエージェントを組み、低炭素セメント添加剤の分子探索を速めた事例が分かる。",
+  "summary": "建材大手Saint-Gobainの研究者が、Microsoft Discoveryを使ったセメント添加剤の分子探索を紹介する。建設業は世界の炭素排出の40%を占め、セメントとコンクリートの生産がその大きな部分だという。約10万件の論文と特許から知識基盤を作り、Microsoft Foundryで構築したエージェントや社内のシミュレーションモデルとつないだ。プロンプトを入力するとエージェントがワークフローを組み、仮説作りや分子の可視化を支援する。知識基盤の構築は従来なら1年かかるところを数時間で済ませたと話す。",
+  "points": [
+    "建設業は世界の炭素排出の40%を占め、セメント生産が大きな要因だと説明する",
+    "約10万件の論文と特許でMicrosoft Discovery上に知識基盤を作り、Foundryのエージェントや社内シミュレーションと接続した",
+    "知識基盤の構築は研究者の人手なら1年かかるところ、AIを使って数時間で済んだと話す",
+    "エージェントの活用で、仮説の数は月1〜2件から6週間で5〜6件になったと述べる"
+  ],
+  "moments": [
+    {"t": 33, "label": "Microsoft Discoveryで知識基盤を構築"},
+    {"t": 97, "label": "仮説創出の件数が増えたことを説明"}
+  ],
+  "kind": "case",
+  "topics": ["science", "agents", "business"],
+  "audience": "研究開発にAIエージェントを使いたい企業の研究者",
+  "rating": 2,
+  "rating_reason": "短いが、構築規模と時間短縮・仮説数の変化など具体的な数値がある事例",
+  "entities": ["Saint-Gobain", "Microsoft Discovery", "Microsoft Foundry", "セメント添加剤", "クリンカー"],
+  "basis": "transcript"
+}

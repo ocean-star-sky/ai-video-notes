@@ -1,0 +1,28 @@
+{
+  "id": "gUQN7juxvVI",
+  "title_ja": "Codex Security: 脆弱性の発見から検証済み修正まで",
+  "tldr": "OpenAIが社内のセキュリティスプリントで築いた脆弱性対応の流れと、それを製品化したCodex Security CLIとCloudを紹介するDevDayセッション。",
+  "summary": "OpenAIのサイバー製品エンジニアIanとKyleが、社内で回した脆弱性対応ループ「defense factory」とCodex Securityを解説する。最新モデルで脆弱性発見のコストが下がる中、フロンティアモデルが先行する今を防御側の好機とし、製品エンジニアの4分の1を投入したセキュリティスプリントの経験を紹介。オープンソースのCLIで、スキャン指示とナレッジベースによる文脈付与、重複排除、ルーブリックによる優先度付けと担当者割り当て、パッチ生成と修正検証を順に実演する。最後に、GitHubリポジトリをつなぐだけで継続スキャンを回すCodex Security Cloudのデモを見せる。",
+  "points": [
+    "社内スプリントでは製品エンジニアの4分の1を投入。誤検知率0.81%で、Codexによる修正のロールバック率は1%未満だった",
+    "スキャン単位の指示に加え、アーキテクチャ文書や防御設定をまとめたナレッジベース、各コンポーネントのsecurity.mdで文脈を与える",
+    "数万件の検出のうち36%が重複で、エージェントによる重複排除と担当者の割り当てが大きなボトルネックだった",
+    "patchコマンドで修正PRを生成し、verify fixコマンドで敵対的に修正を検証する。自動パッチは段階的に適用範囲を広げた",
+    "Codex Security CloudはDaybreak Blueモデルを既定で使い、コミットごとの継続スキャンから修正PRの作成まで自動化する"
+  ],
+  "moments": [
+    {"t": 115, "label": "防御側の好機という考え方"},
+    {"t": 331, "label": "スキャン指示とナレッジベースで文脈付与"},
+    {"t": 574, "label": "重複排除のワークフロー"},
+    {"t": 818, "label": "パッチ生成と修正の検証"},
+    {"t": 976, "label": "PatchBenchでのモデル比較"},
+    {"t": 1157, "label": "Codex Security Cloudのデモ"}
+  ],
+  "kind": "talk",
+  "topics": ["safety", "coding", "agents"],
+  "audience": "AIで脆弱性対応を自動化したいセキュリティ担当者",
+  "rating": 3,
+  "rating_reason": "OpenAI社内の運用経験と数値、CLIの各工程を具体的に示し、実務に直結する",
+  "entities": ["Codex Security", "Codex Security Cloud", "OpenAI", "Daybreak Blue", "PatchBench", "DevDay 2026", "defense factory"],
+  "basis": "transcript"
+}

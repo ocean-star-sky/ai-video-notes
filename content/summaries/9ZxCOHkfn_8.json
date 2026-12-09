@@ -1,0 +1,24 @@
+{
+  "id": "9ZxCOHkfn_8",
+  "title_ja": "GPT-Image-2.6：FlareとSunburstで画像生成を高速化",
+  "tldr": "OpenAIがAPIとCodex向けにGPT-Image-2.6のFlareとSunburstを発表。速度向上、マークアップ編集、SVG・GIF出力を紹介する。",
+  "summary": "OpenAIがGPT-Image-2.6のFlareとSunburstをAPIとCodexに投入すると発表する短い動画。概要欄によればAPIでは両モデルとも従来より50%高速で、Flareは低品質設定なら最短6秒で画像を生成する。細部の一貫性が必要な編集にはSunburstを中〜高品質で使うよう勧める。新機能として、丸囲みや注釈を付けた画像を送って修正箇所を指示するマークアップ機能、拡大しても劣化しないSVG出力、スプライトシートのフレームを自動でつなぐループGIF生成を紹介する。",
+  "points": [
+    "概要欄によると、API版のFlareとSunburstは従来より50%高速に画像を生成する。",
+    "Flareは試作向けで、低品質設定なら最短6秒。細部を保った編集にはSunburstを使う。",
+    "マークアップ機能では、丸囲みや注釈入りの画像を送って変更箇所を具体的に指示できる。",
+    "SVG出力に対応し、アイコンやイラストを拡大しても劣化させずに形や色を編集できる。",
+    "動きを記述するとスプライトシートを生成し、フレームを自動抽出してループGIFにする。"
+  ],
+  "moments": [
+    {"t": 31, "label": "注釈画像で修正箇所を示すマークアップ機能"},
+    {"t": 63, "label": "スプライトシートからループGIFを生成"}
+  ],
+  "kind": "announcement",
+  "topics": ["creative", "models"],
+  "audience": "画像生成APIを使う開発者",
+  "rating": 2,
+  "rating_reason": "短い発表だが、新機能と速度の具体的な情報がまとまっている。",
+  "entities": ["GPT-Image-2.6", "Flare", "Sunburst", "OpenAI API", "Codex", "SVG"],
+  "basis": "transcript"
+}

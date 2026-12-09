@@ -1,0 +1,47 @@
+{
+  "id": "G-9Y2xNiDKQ",
+  "title_ja": "ChatGPT Spaceでチームと一緒に作業する",
+  "tldr": "ChatGPTの新しい共同作業の場Spaceと、計画や資料をまとめてチームで同時編集できるPagesの使い方を、動画制作の例で示す。",
+  "summary": "OpenAIがChatGPT Spaceを紹介する。SpaceはChatGPTでの作業をチームと進める場で、プロジェクト計画、下書き、ダッシュボード、ビジュアルを置ける新形式Pagesを備える。デモではDaniが会話内に散らばったローンチ準備の情報をChatGPTに優先事項、決定事項、未決事項としてページ化させ、同僚のVicと共有する。Vicはリアルタイムで編集でき、ページにはダッシュボード、チェックリスト、表、画像を追加できる。各自のチャットと情報源は本人だけに見え、相手からはページ上の編集だけが見える。Daniの口調で台本を書き直させて絵コンテを作り、SlackとGoogle Driveの変化に合わせてページを更新させる指示も行う。",
+  "points": [
+    "Pagesには計画、下書き、ダッシュボード、チェックリスト、表、画像などを置け、内容は自動で更新される",
+    "会話の内容からページを作らせ、共有した相手とリアルタイムで共同編集できる",
+    "各自のChatGPTとのチャットと情報源は非公開のまま、ページ上の編集だけが共有される",
+    "SlackやGoogle Driveの動きに合わせてページを最新に保つよう指示する例を示す"
+  ],
+  "moments": [
+    {
+      "t": 40,
+      "label": "散らばった会話を1つのページにまとめる"
+    },
+    {
+      "t": 65,
+      "label": "同僚とページを共有しリアルタイム編集"
+    },
+    {
+      "t": 105,
+      "label": "各自のチャットは非公開と説明"
+    },
+    {
+      "t": 158,
+      "label": "SlackとGoogle Driveでの自動更新を設定"
+    }
+  ],
+  "kind": "announcement",
+  "topics": [
+    "business",
+    "agents"
+  ],
+  "audience": "ChatGPTをチームの共同作業に使う人",
+  "rating": 2,
+  "rating_reason": "新機能の共有範囲や使い方が、具体的なデモを通して分かる",
+  "entities": [
+    "ChatGPT Space",
+    "Pages",
+    "ChatGPT",
+    "Slack",
+    "Google Drive",
+    "OpenAI"
+  ],
+  "basis": "transcript"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "aNMZjoPGPOg",
+  "title_ja": "HebbiaによるAstraの評価：調査と資料作成で性能向上",
+  "tldr": "HebbiaのKavita Anandが、自社評価でAstraが出典選択とPowerPoint生成の2点で他モデルより2桁以上の改善を示したと語る。",
+  "summary": "HebbiaのKavita Anandが、Astraの評価結果を語る1分ほどの動画。Astraはこれまで試したどのモデルと比べても、2つの領域で2桁以上の改善を示したという。1つ目は「引用元の選択」で、数千の文書がある金融のデータルームから質問に答える正しい文書を見つけられるかが重要だと説明する。2つ目はPowerPointの生成で、資料に載せる見解は数千万〜数億ドル規模の資本配分に関わるため、十分な調査と利用者のガイドラインへの順守が求められる。Astraはそうした指示に沿った精密な成果物を作れる点で他モデルより大きく前進したと評価する。",
+  "points": [
+    "Hebbiaの評価では、Astraは試した他のどのモデルよりも2つの領域で2桁以上の改善を示した",
+    "1つ目は引用元の選択で、数千文書のデータルームから正しい出典を見つける精度が上がった",
+    "2つ目はPowerPoint生成で、利用者のガイドラインに沿った精密な資料を作れる点を評価している"
+  ],
+  "moments": [],
+  "kind": "case",
+  "topics": ["business", "models"],
+  "audience": "金融調査や資料作成にLLMを使う実務者",
+  "rating": 1,
+  "rating_reason": "1分ほどの顧客コメントで、評価方法や具体的な数値は示されない",
+  "entities": ["Hebbia", "Kavita Anand", "Astra", "OpenAI", "PowerPoint"],
+  "basis": "transcript"
+}

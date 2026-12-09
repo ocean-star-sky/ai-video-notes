@@ -22,11 +22,52 @@ AI 関連の公式動画・長尺対談を、YouTube の字幕をもとに日本
 | `content/meta.json` | YouTube の実メタデータ（原題・公開日・長さ・再生数・チャプター） |
 | `content/summaries/<動画ID>.json` | 字幕ベースの日本語要約（1動画1ファイル） |
 | `content/digests.json` | テーマ別ダイジェスト（任意） |
+| `content/collected.json` | 新着動画の収集日（`tools/discover_videos.py` が記録。「収集が新しい順」とフッターの収集日に使う） |
+| `tools/channels.json` | 追跡するチャンネルと選定ルール（旧ボットから引き継ぎ） |
 | `tools/` | 取得・要約準備・検査・ビルドのスクリプトと要約手順書 |
 | `2026-…html`, `FEATURED_…html` | 旧ノートの URL を保つための転送ページ（`index.html#v=<動画ID>` へ移動）。`tools/make_redirects.py` が生成。ファイル名の日付（収集日）とページ内の YouTube URL はビルドが参照するので消さない |
 | `notes_index.json`, `*.md`, `daily_briefing.*` | 旧ボットの成果物（収集日の引き継ぎ用などで残置。画面からは参照しない） |
 
-## 動画を追加・更新する手順
+## 新着動画を取り込む（定期更新）
+
+追跡チャンネル（`tools/channels.json`）の新着を探し、字幕を取得して要約し、サイト用データを組み立てます。
+作業ファイルとキャッシュは大きいので外付けドライブに置きます（`[ -d /Volumes/AIWork ]` を先に確認）。
+
+```bash
+git pull
+C=/Volumes/AIWork/outputs/ai-video-notes/cache            # 字幕・メタデータのキャッシュ（全更新で共通）
+W=/Volumes/AIWork/outputs/ai-video-notes/update-$(date +%F) # 今回の作業用
+
+# 1. 新着を探す（content/meta.json の最新公開日より後。収集日を content/collected.json に記録）
+python3 tools/discover_videos.py --out $W/ids.txt          # 試すだけなら --dry-run
+
+# 2. メタデータと字幕を取得
+python3 tools/fetch_youtube.py --cache $C --ids $W/ids.txt
+
+# 3. 要約の入力とバッチを作り、字幕が 20 万字を超えるものはパートに分ける
+python3 tools/make_batches.py --cache $C --work $W/work
+python3 tools/split_long_inputs.py --work $W/work
+
+# 4. 要約（LLM）: $W/work/batches/batch_*.txt ごとに tools/SUMMARY_BRIEF.md の手順で
+#    content/summaries/<id>.json を書く。$W/work/parts/ にある動画は、パートごとに
+#    $W/work/notes/<id>_part<N>.md へメモを取ってから、メモをもとに要約を書く。
+
+# 5. 検査（NG 0 件になるまで直す）→ 組み立て
+python3 tools/validate_summaries.py
+python3 tools/build_site.py --cache $C
+
+# 6. （新着でテーマの状況が変わったとき）テーマ別「要点」を更新 → 下の手順 5 を参照
+
+# 7. ローカル確認（一覧・検索・新着の詳細・スマホ幅）→ 公開
+python3 -m http.server 8765
+git add content data feed.xml && git commit -m "Add videos collected on $(date +%F)" && git push
+```
+
+- 一覧の日付は YouTube の「N日前」表示からの概算なので、`discover_videos.py` は数日さかのぼって候補を拾い、既に収録済みの動画は除きます。長く間が空いた場合（「Nか月前」表示）は、取得後の正確な公開日が `--since` より前の動画が混じることがあります。
+- 選定ルール: `specialist: true` のチャンネルは通常動画すべて、それ以外はタイトルがキーワードに一致したものだけ。ショート・配信予定は除外。
+- 公開後、https://ocean-star-sky.github.io/ai-video-notes/ のフッター「動画の収集は … まで」と先頭のカードが進んだことを確認します。
+
+## 動画を追加・更新する手順（個別に ID を指定する場合）
 
 ```bash
 # 1. メタデータと字幕を取得（yt-dlp が必要。字幕はサイトに載せず、キャッシュにだけ置く）

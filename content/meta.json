@@ -65,6 +65,44 @@
 },
 "views": 802
 },
+"-B9pIyQfaSU": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Why Adrian Twarog took on Microsoft Foundry"
+],
+[
+120,
+"Set up a Microsoft Foundry account"
+],
+[
+233,
+"Build, test and deploy your first agent"
+],
+[
+421,
+"Connect an MCP server with scoped permissions"
+],
+[
+595,
+"Publish your agent and call it from code"
+],
+[
+640,
+"How Adrian makes a complex tool look simple"
+]
+],
+"duration": 949,
+"published": "2026-11-10",
+"title": "Microsoft Foundry with Adrian Twarog: Build Your First Agent",
+"track": {
+"chars": 17283,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 5916
+},
 "-HzgcbRXUK8": {
 "channel": "Lex Fridman",
 "chapters": [
@@ -175,6 +213,19 @@
 },
 "views": 1474236
 },
+"-O0tMcyH4Wo": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 133,
+"published": "2026-11-17",
+"title": "Faster fraud response for safer shopping | Revolut’s David Abitbol",
+"track": {
+"chars": 1942,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 7711
+},
 "-RXD4bTuFTo": {
 "channel": "Dwarkesh Patel",
 "chapters": [
@@ -247,6 +298,44 @@
 },
 "views": 81304
 },
+"-XL2gClQ2gg": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Is the Turing test solved? A live experiment"
+],
+[
+202,
+"Why now is the best time for AI Bio"
+],
+[
+506,
+"Alfredo Gonzalez: cancer as a data problem"
+],
+[
+1790,
+"Yusuf Roohani: virtual cells and autonomous research"
+],
+[
+3107,
+"Garyk Brixi: what a model learns from DNA"
+],
+[
+4197,
+"Divya Nori: few-shot prompting for biological design"
+]
+],
+"duration": 4902,
+"published": "2026-11-08",
+"title": "Is AI Now Good Enough To Cure Cancer? | YC Paper Club",
+"track": {
+"chars": 81746,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 67278
+},
 "-YKKuLE6zoM": {
 "channel": "Scale",
 "chapters": [
@@ -272,6 +361,155 @@
 "lang": "en-orig"
 },
 "views": 21065
+},
+"-ieJwYq4j-o": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Boom’s New Engine Core"
+],
+[
+97,
+"Why Boom Built Its Own Engine"
+],
+[
+217,
+"How AI Could Fund Supersonic Flight"
+],
+[
+387,
+"The Turbine Supply Bottleneck"
+],
+[
+525,
+"Inside the Superpower Superfactory"
+],
+[
+664,
+"Building Blades for Extreme Heat"
+],
+[
+741,
+"Software, Speed, and Small Teams"
+],
+[
+839,
+"First Fire and What’s Next"
+]
+],
+"duration": 952,
+"published": "2026-11-24",
+"title": "How To Build A Jet Engine From Scratch",
+"track": {
+"chars": 16859,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 561251
+},
+"-vpwIHxkDFw": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 140,
+"published": "2026-10-19",
+"title": "France: This is the new ChatGPT Voice, powered by GPT Live",
+"track": {
+"chars": 2406,
+"kind": "manual",
+"lang": "fr-FR"
+},
+"views": 41933
+},
+"0Hvs6-XODgU": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Ramp, The $60 Billion Financial Platform"
+],
+[
+46,
+"Eric’s First Startup"
+],
+[
+182,
+"How Paribus Began"
+],
+[
+339,
+"Finding the First 10,000 Users"
+],
+[
+497,
+"The Idea Behind Ramp"
+],
+[
+777,
+"Agents Need the Ability to Act"
+],
+[
+882,
+"Ramp’s Next Chapter"
+],
+[
+1108,
+"Why AI Adoption Is So Uneven"
+],
+[
+1224,
+"The Rise of the 100x Employee"
+],
+[
+1468,
+"Inside Ramp’s AI Stack"
+],
+[
+1627,
+"Getting the Rest of the Company to Catch Up"
+],
+[
+1799,
+"Glass: Ramp’s Company Brain"
+],
+[
+1952,
+"Teaching AI How the Company Works"
+],
+[
+2209,
+"Can Big Companies Move Like Startups?"
+],
+[
+2364,
+"What Cheap Intelligence Makes Possible"
+],
+[
+2663,
+"When Anyone Can Ship Software"
+],
+[
+2898,
+"Every Software Company Needs an AI Harness"
+],
+[
+2985,
+"How Ramp Finds Great Builders"
+],
+[
+3129,
+"The Power of Asking for Help"
+]
+],
+"duration": 3259,
+"published": "2026-11-18",
+"title": "Ramp’s Bet on the 100x Employee",
+"track": {
+"chars": 58040,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 47697
 },
 "0XLGisanEAs": {
 "channel": "OpenAI",
@@ -299,6 +537,52 @@
 },
 "views": 7626
 },
+"0eMm7k3H0vA": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Intro"
+],
+[
+51,
+"State of developer tools, agents, and databases"
+],
+[
+76,
+"Where does SQL fit in, demo"
+],
+[
+220,
+"Using skills"
+],
+[
+270,
+"From the Azure SQL DB container into Azure SQL DB free tier"
+],
+[
+315,
+"Azure SQL developer journey"
+],
+[
+470,
+"Microsoft SQL agent skills"
+],
+[
+555,
+"Plugins"
+]
+],
+"duration": 608,
+"published": "2026-10-22",
+"title": "How to Build an App with Azure SQL Using AI Coding Agents | Data Exposed",
+"track": {
+"chars": 8902,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 4712
+},
 "0qK3KqvtRrg": {
 "channel": "OpenAI",
 "chapters": [],
@@ -311,6 +595,19 @@
 "lang": "en"
 },
 "views": 19080
+},
+"0qb0FQo3M5c": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 64,
+"published": "2026-10-27",
+"title": "Why Cybersecurity Needs AI | Cisco’s Jeetu Patel",
+"track": {
+"chars": 1115,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 10853
 },
 "0vZ_UVLhSQQ": {
 "channel": "Anthropic",
@@ -451,6 +748,19 @@
 },
 "views": 10137
 },
+"1NQwfImTseU": {
+"channel": "Dwarkesh Patel",
+"chapters": [],
+"duration": 1094,
+"published": "2026-11-05",
+"title": "Which AI is the best liar?",
+"track": {
+"chars": 20196,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 186642
+},
 "1QNsdr-Qx_I": {
 "channel": "OpenAI",
 "chapters": [],
@@ -476,6 +786,49 @@
 "lang": "en"
 },
 "views": 9012
+},
+"1Wg2EFB9hvs": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"The Decisions API"
+],
+[
+19,
+"Predicate, choice, and score"
+],
+[
+40,
+"Configuring Decisions delegation"
+],
+[
+62,
+"Decisions triggers"
+]
+],
+"duration": 107,
+"published": "2026-12-04",
+"title": "Built-in delegation with Decisions",
+"track": {
+"chars": 1660,
+"kind": "manual",
+"lang": "en"
+},
+"views": 28813
+},
+"1u0hTd86_HU": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 295,
+"published": "2026-11-24",
+"title": "Experiment with SVG & 3D Design with the Codex Plugin",
+"track": {
+"chars": 4649,
+"kind": "manual",
+"lang": "en"
+},
+"views": 112546
 },
 "1zwZG4W1xYI": {
 "channel": "Meta",
@@ -506,6 +859,19 @@
 "lang": "en-orig"
 },
 "views": 53827
+},
+"20IRGgQwPkc": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 126,
+"published": "2026-10-21",
+"title": "V7 cuts costs 78% while boosting accuracy with GPT‑5.6 Luna",
+"track": {
+"chars": 2027,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 27985
 },
 "20p5-kQXF_Q": {
 "channel": "Dwarkesh Patel",
@@ -545,6 +911,93 @@
 },
 "views": 192658
 },
+"25I8ht0uqmg": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 145,
+"published": "2026-12-01",
+"title": "Reindustrializing America: Building the Factories of the Future",
+"track": {
+"chars": 1752,
+"kind": "manual",
+"lang": "en"
+},
+"views": 14564
+},
+"28Y_O2g-zMM": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"In this episode …"
+],
+[
+18,
+"Introduction"
+],
+[
+65,
+"Traditional cost estimation"
+],
+[
+70,
+"New AI cost considerations"
+],
+[
+108,
+"A Real-life scenario"
+],
+[
+197,
+"Second component: agents and frameworks"
+],
+[
+218,
+"Third component: Knowledge and tools"
+],
+[
+234,
+"Fourth component: Observability and trust"
+],
+[
+246,
+"Fifth component: Local and edge"
+],
+[
+270,
+"Two ways to pay: PayGo or Commitment"
+],
+[
+314,
+"Practical demonstration"
+],
+[
+399,
+"Avoiding surprises"
+],
+[
+451,
+"Next steps and getting started"
+],
+[
+475,
+"Insider tips"
+],
+[
+528,
+"Links and resources"
+]
+],
+"duration": 562,
+"published": "2026-09-29",
+"title": "Azure Cost Estimation: Price AI Workloads Confidently",
+"track": {
+"chars": 9100,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2998
+},
 "29SyCndnMZs": {
 "channel": "OpenAI",
 "chapters": [],
@@ -557,6 +1010,19 @@
 "lang": "en"
 },
 "views": 39147
+},
+"2DUJ2whBJRM": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 30,
+"published": "2026-11-24",
+"title": "Make sense of your day | with ChatGPT",
+"track": {
+"chars": 411,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 9779
 },
 "2MJDdzSXL74": {
 "channel": "Anthropic",
@@ -580,6 +1046,60 @@
 },
 "views": 299435
 },
+"2e0fJekCBxk": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Intro"
+],
+[
+16,
+"What’s changed in building at YC over the last 6 months?"
+],
+[
+74,
+"What is QM and what does it let people do?"
+],
+[
+107,
+"Why make QM open source?"
+],
+[
+189,
+"Show us a demo!"
+],
+[
+317,
+"How do you control how far it runs?"
+],
+[
+430,
+"Can you tokenmaxx responsibly with QM?"
+],
+[
+483,
+"What sort of tasks are YC teams using QM for?"
+],
+[
+588,
+"Band aids and main character syndrome"
+],
+[
+723,
+"What does all this mean for builders?"
+]
+],
+"duration": 810,
+"published": "2026-11-28",
+"title": "We Built An AI Coworker At YC That You Can Use For Free",
+"track": {
+"chars": 14954,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 111767
+},
 "2f9bBlGOuX4": {
 "channel": "OpenAI",
 "chapters": [],
@@ -592,6 +1112,19 @@
 "lang": "en-orig"
 },
 "views": 32545
+},
+"2h16j4K_NbA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 57,
+"published": "2026-11-03",
+"title": "Glean on privacy and OpenAI Private Intelligence",
+"track": {
+"chars": 846,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 13726
 },
 "2jBT5mlomoE": {
 "channel": "Google",
@@ -622,6 +1155,52 @@
 "lang": "en"
 },
 "views": 342550
+},
+"2lOcF3Gw39o": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to the series"
+],
+[
+38,
+"Challenges in app development"
+],
+[
+84,
+"AI-assisted development"
+],
+[
+133,
+"Tooling and setup"
+],
+[
+167,
+"Data modeling with AI"
+],
+[
+224,
+"Generating application code"
+],
+[
+275,
+"Refining queries locally"
+],
+[
+332,
+"Conclusion and next steps"
+]
+],
+"duration": 356,
+"published": "2026-10-22",
+"title": "Code with Cosmos: AI-Assisted Development with Azure Cosmos DB",
+"track": {
+"chars": 5613,
+"kind": "manual",
+"lang": "en"
+},
+"views": 2797621
 },
 "2l_2k5KrXmo": {
 "channel": "Meta",
@@ -665,6 +1244,88 @@
 "lang": "en-j3PyPqV-e1s"
 },
 "views": 10480205
+},
+"2tZT2-pS_pI": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"<Untitled Chapter 1>"
+],
+[
+60,
+"What is Magic Patterns?"
+],
+[
+131,
+"From YC Pivot to Product-Market Fit"
+],
+[
+224,
+"Staying Ahead as AI Design Tools Improve"
+],
+[
+277,
+"Demo: Designing With Magic Patterns"
+],
+[
+592,
+"MagicOS"
+],
+[
+683,
+"Designing With Context on a Canvas"
+],
+[
+890,
+"How to Get Better Results From AI Design Tools"
+],
+[
+935,
+"How Far Can AI-Generated Design Go?"
+],
+[
+1097,
+"Website Review 1: Ego"
+],
+[
+1439,
+"Website Review 2: Sentient OS"
+],
+[
+1921,
+"Website Review 3: Cerenovus"
+],
+[
+2219,
+"Website Review 4: Slashy"
+],
+[
+2613,
+"How to Develop Better Design Taste"
+],
+[
+2660,
+"Why Everyone at Magic Patterns Talks to Users"
+],
+[
+2707,
+"Balancing Speed and Design Quality"
+],
+[
+2767,
+"The Future of Design and Magic Patterns"
+]
+],
+"duration": 2863,
+"published": "2026-10-22",
+"title": "How To Stand Out In A World Of AI Designs",
+"track": {
+"chars": 51039,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 52548
 },
 "32C0_8_296k": {
 "channel": "Tesla",
@@ -812,6 +1473,71 @@
 },
 "views": 4461
 },
+"3GC2Km67WVk": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 2555,
+"published": "2026-12-08",
+"title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
+"track": {
+"chars": 40682,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 7870
+},
+"3Pdpo0Ps4kI": {
+"channel": "Tesla",
+"chapters": [],
+"duration": 146,
+"published": "2026-11-11",
+"title": "Bringing Megapack Online Faster",
+"track": {
+"chars": 2352,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 116481
+},
+"3SitKRREQ7M": {
+"channel": "Scale",
+"chapters": [
+[
+0,
+"The power of AI in defense"
+],
+[
+178,
+"Overcoming data silos"
+],
+[
+269,
+"Establishing trust in AI"
+]
+],
+"duration": 356,
+"published": "2026-10-27",
+"title": "DefenseTalks | Securing Decision Advantage with Zane Teeters, Head of Public Sector GTM",
+"track": {
+"chars": 5823,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 524
+},
+"3_fayTbZrW8": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 65,
+"published": "2026-11-20",
+"title": "Create and Share a Report in ChatGPT Space",
+"track": {
+"chars": 774,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 13124
+},
 "3_sQZRkwU2g": {
 "channel": "Microsoft",
 "chapters": [
@@ -899,6 +1625,90 @@
 },
 "views": 89131
 },
+"3glzJZ-_qB8": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to Stack Overflow"
+],
+[
+94,
+"Enterprise vs. Agent products"
+],
+[
+222,
+"Handling enterprise data"
+],
+[
+485,
+"Building for agent-native web"
+],
+[
+714,
+"Closing thoughts"
+]
+],
+"duration": 792,
+"published": "2026-10-07",
+"title": "Stack Overflow - From Idea to Product | DevDay 2026",
+"track": {
+"chars": 14544,
+"kind": "manual",
+"lang": "en"
+},
+"views": 1909
+},
+"3jDhHA9JGUE": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"The defender's window"
+],
+[
+522,
+"Defense factory framework"
+],
+[
+861,
+"Frontier models in cyber"
+],
+[
+1411,
+"Intro to practical demo"
+],
+[
+1418,
+"Codex security in practice"
+],
+[
+2091,
+"Introduction to internal ops"
+],
+[
+2098,
+"Building continuous defense"
+],
+[
+2598,
+"Closing the operational loop"
+],
+[
+2604,
+"Call to action and conclusion"
+]
+],
+"duration": 2844,
+"published": "2026-09-28",
+"title": "The Defender's Window: Cyber security keynote",
+"track": {
+"chars": 47132,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 33598
+},
 "3nGPxJ0kJ7k": {
 "channel": "Microsoft",
 "chapters": [],
@@ -921,6 +1731,19 @@
 },
 "views": 2886
 },
+"44GBqQGc-v0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 65,
+"published": "2026-11-04",
+"title": "How Figma Is Building Self-Serve Analytics with OpenAI",
+"track": {
+"chars": 1056,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 17204
+},
 "4GY-x4WAafc": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -933,6 +1756,19 @@
 "lang": "en"
 },
 "views": 11785
+},
+"4MFBNFyBmQg": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 30,
+"published": "2026-11-24",
+"title": "Make a day of it | with ChatGPT",
+"track": {
+"chars": 386,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 10614
 },
 "4O1Gl4_xk3w": {
 "channel": "NVIDIA",
@@ -960,6 +1796,15 @@
 },
 "views": 40595
 },
+"4XZzjY4X13A": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 61,
+"published": "2026-10-06",
+"title": "NVIDIA RTX Spark | Made to Create",
+"track": null,
+"views": 478799
+},
 "4gYJxduFN3c": {
 "channel": "OpenAI",
 "chapters": [],
@@ -986,6 +1831,19 @@
 },
 "views": 44302
 },
+"4idQxzAyPDo": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 96,
+"published": "2026-10-21",
+"title": "How AI Enables Better, More Connected Patient Care",
+"track": {
+"chars": 915,
+"kind": "manual",
+"lang": "en"
+},
+"views": 8720
+},
 "4lSQnrMC6nY": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -998,6 +1856,19 @@
 "lang": "en-GB"
 },
 "views": 6038823
+},
+"4mjXPWPkWo8": {
+"channel": "Microsoft",
+"chapters": [],
+"duration": 99,
+"published": "2026-10-06",
+"title": "How this data scientist is using AI to help 130,000 AT&T employees",
+"track": {
+"chars": 1301,
+"kind": "manual",
+"lang": "en"
+},
+"views": 31163
 },
 "4pG3SJQPAwk": {
 "channel": "Dwarkesh Patel",
@@ -1239,6 +2110,96 @@
 },
 "views": 681704
 },
+"5O7ZsSHhzpg": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Why Agents Need Web Grounding"
+],
+[
+96,
+"Introducing Microsoft Web IQ"
+],
+[
+132,
+"Grounded Answers with Citations"
+],
+[
+197,
+"Risks of Outdated Information"
+],
+[
+262,
+"What Is Web IQ?"
+],
+[
+330,
+"Search Modes and API Options"
+],
+[
+396,
+"Quality, Speed, and Token Efficiency"
+],
+[
+495,
+"Passage-Level Retrieval"
+],
+[
+562,
+"Reduce Agent Latency and Costs"
+],
+[
+626,
+"Responsible Enterprise Grounding"
+],
+[
+689,
+"Control Sources with Scopes"
+],
+[
+754,
+"Auto Search and Places"
+],
+[
+887,
+"Fast vs. Advanced Mode"
+],
+[
+952,
+"Competitive Intelligence Example"
+],
+[
+1051,
+"Set Up Your First Web IQ Call"
+],
+[
+1117,
+"Build a Web-Grounded Agent"
+],
+[
+1151,
+"Demo: Analyze US Energy Markets"
+],
+[
+1218,
+"Inspect Activity and Citations"
+],
+[
+1282,
+"Key Benefits and Resources"
+]
+],
+"duration": 1366,
+"published": "2026-11-10",
+"title": "Web IQ: Grounding Agents with Real World Intelligence",
+"track": {
+"chars": 18653,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3110
+},
 "5QPBVrAAdBk": {
 "channel": "OpenAI",
 "chapters": [],
@@ -1251,6 +2212,52 @@
 "lang": "en"
 },
 "views": 25388
+},
+"5YXlrzC_RYE": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Intro"
+],
+[
+10,
+"GPT Live vs. GPT Realtime"
+],
+[
+142,
+"Handling background noise"
+],
+[
+186,
+"Use cases"
+],
+[
+218,
+"Custom voices"
+],
+[
+297,
+"Improving delegation"
+],
+[
+393,
+"Collecting tool call parameters"
+],
+[
+474,
+"Managing delegation context"
+]
+],
+"duration": 553,
+"published": "2026-11-10",
+"title": "Answering your questions about GPT-Live",
+"track": {
+"chars": 9491,
+"kind": "manual",
+"lang": "en"
+},
+"views": 42959
 },
 "5bxp78i96S8": {
 "channel": "Y Combinator",
@@ -1356,6 +2363,19 @@
 },
 "views": 73629
 },
+"5dsbNngehvs": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 65,
+"published": "2026-12-08",
+"title": "Now available: ChatGPT for Real Estate",
+"track": {
+"chars": 86,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 23528
+},
 "5iu0nY9lIy8": {
 "channel": "OpenAI",
 "chapters": [],
@@ -1368,6 +2388,102 @@
 "lang": "en-orig"
 },
 "views": 31409
+},
+"5p8CdiQGqV4": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 254,
+"published": "2026-11-24",
+"title": "Conheça o novíssimo ChatGPT Modo Voz.",
+"track": {
+"chars": 3847,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 17535
+},
+"63pcV4z0DwI": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 51,
+"published": "2026-11-03",
+"title": "ChatGPT Voice is now in Finances",
+"track": {
+"chars": 509,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 85496
+},
+"69lmLakvDdE": {
+"channel": "Lex Fridman",
+"chapters": [
+[
+0,
+"Introduction"
+],
+[
+162,
+"Details of AI swarm attack"
+],
+[
+1887,
+"Nightmare scenario for future of AI"
+],
+[
+3159,
+"Leaving OpenAI"
+],
+[
+4083,
+"AI taking human jobs"
+],
+[
+4986,
+"AI creating a permanent dictatorship"
+],
+[
+5897,
+"US-China AI race"
+],
+[
+8116,
+"Point of no return by 2028"
+],
+[
+8900,
+"AI war games"
+],
+[
+9625,
+"A crisis of meaning"
+],
+[
+11219,
+"Consciousness"
+],
+[
+11456,
+"Predicting the future of humanity"
+],
+[
+12252,
+"The great filter and alien civilizations"
+],
+[
+12827,
+"The nature of good and evil"
+]
+],
+"duration": 13201,
+"published": "2026-12-01",
+"title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+"track": {
+"chars": 234319,
+"kind": "manual",
+"lang": "en"
+},
+"views": 975190
 },
 "6AgOfiZOWiY": {
 "channel": "Dwarkesh Patel",
@@ -1411,6 +2527,66 @@
 },
 "views": 730054
 },
+"6Qyp2vygWo4": {
+"channel": "The Economist",
+"chapters": [
+[
+0,
+"A new era of cyber-attacks"
+],
+[
+60,
+"Are attacks on hospitals and banks inevitable?"
+],
+[
+123,
+"The danger of unmonitored AI models"
+],
+[
+192,
+"The threat of bioterrorism"
+],
+[
+418,
+"Can America and China agree on AI?"
+]
+],
+"duration": 538,
+"published": "2026-12-03",
+"title": "Bill Gates: massive AI cyber attacks are inevitable | The Economist",
+"track": {
+"chars": 7259,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1570016
+},
+"6ep8Vvm4Bdw": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 62,
+"published": "2026-10-28",
+"title": "Why Merge CEO Shensi Ding stays hands-on with Codex",
+"track": {
+"chars": 1161,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 14177
+},
+"6f7ojkd4_Wc": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 311,
+"published": "2026-10-23",
+"title": "Hunt bugs with your dot",
+"track": {
+"chars": 4348,
+"kind": "manual",
+"lang": "en"
+},
+"views": 75567
+},
 "6l7ble9P74o": {
 "channel": "OpenAI",
 "chapters": [],
@@ -1423,6 +2599,124 @@
 "lang": "en-orig"
 },
 "views": 323630
+},
+"6wNqpZdHE_s": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 149,
+"published": "2026-09-28",
+"title": "GPT-6 Astra in practice: Turning ideas into projects",
+"track": {
+"chars": 2676,
+"kind": "manual",
+"lang": "en"
+},
+"views": 66847
+},
+"6xNqWkvILMQ": {
+"channel": "Microsoft Developer",
+"chapters": [],
+"duration": 108,
+"published": "2026-11-16",
+"title": "Azure HorizonDB + VS Code: Your AI App Development Workspace",
+"track": {
+"chars": 1585,
+"kind": "manual",
+"lang": "en-eEY6OEpapPo"
+},
+"views": 4423
+},
+"784YQBiZArk": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 92,
+"published": "2026-11-06",
+"title": "How Siemens Plans Production in Minutes With NVIDIA AI",
+"track": {
+"chars": 1200,
+"kind": "manual",
+"lang": "en"
+},
+"views": 51715
+},
+"78uR65ljtUU": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Owning AI Instead of Renting It"
+],
+[
+232,
+"A Fine-Tuned Model That’s 1,000x Cheaper to Run"
+],
+[
+494,
+"Why Fine-Tuning Makes Sense Again"
+],
+[
+690,
+"Helping Enterprises Train Their Own Models"
+],
+[
+919,
+"The Race for US Open-Weight Models"
+],
+[
+1111,
+"Building a Data Center in 60 Days"
+],
+[
+1346,
+"Hiring and Building With Agents"
+],
+[
+1574,
+"Coordinating Humans and Agents"
+],
+[
+1786,
+"Continual Learning and the Future of Personal AI"
+],
+[
+2026,
+"Why AI Ownership Matters"
+],
+[
+2246,
+"Lessons From DeepMind and OpenAI"
+],
+[
+2507,
+"Choosing the Right Research Bets"
+],
+[
+2688,
+"Open Models for Cyber Defense"
+]
+],
+"duration": 2917,
+"published": "2026-12-02",
+"title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+"track": {
+"chars": 55416,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 72525
+},
+"7Bv68f5szSU": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 204,
+"published": "2026-09-29",
+"title": "Meet the all new Codex Cloud",
+"track": {
+"chars": 2899,
+"kind": "manual",
+"lang": "en"
+},
+"views": 110239
 },
 "7CNlGweeN90": {
 "channel": "The Economist",
@@ -1466,6 +2760,44 @@
 "lang": "en-j3PyPqV-e1s"
 },
 "views": 4329
+},
+"7WAElql7uJM": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"What the OpenAI API does"
+],
+[
+33,
+"The OpenAI Developers plugin and API keys"
+],
+[
+65,
+"How API billing works"
+],
+[
+83,
+"A comic book photo booth"
+],
+[
+114,
+"Translating menus and reading receipts"
+],
+[
+152,
+"Choosing a model"
+]
+],
+"duration": 193,
+"published": "2026-12-04",
+"title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+"track": {
+"chars": 3214,
+"kind": "manual",
+"lang": "en"
+},
+"views": 20674
 },
 "7Z5Vy9JBANs": {
 "channel": "Google",
@@ -1512,6 +2844,19 @@
 "lang": "en"
 },
 "views": 38841
+},
+"7yJ3U57vyaA": {
+"channel": "Scale",
+"chapters": [],
+"duration": 163,
+"published": "2026-11-05",
+"title": "FineART: Scale × Hugging Face Robotics Dataset and Model",
+"track": {
+"chars": 2449,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 761
 },
 "8-boBsWcr5A": {
 "channel": "Dwarkesh Patel",
@@ -1563,6 +2908,95 @@
 },
 "views": 365938
 },
+"82q_tzFR-BI": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 53,
+"published": "2026-12-04",
+"title": "How GoDaddy scales security with OpenAI Daybreak",
+"track": {
+"chars": 710,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 12825
+},
+"87DwPZhcdTQ": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Meet GPT-Live"
+],
+[
+18,
+"Handling interruptions"
+],
+[
+63,
+"Delegation"
+],
+[
+123,
+"Course outline"
+]
+],
+"duration": 191,
+"published": "2026-12-04",
+"title": "Meet GPT-Live",
+"track": {
+"chars": 3155,
+"kind": "manual",
+"lang": "en"
+},
+"views": 749014
+},
+"8804JYm81cc": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to Higgsfield"
+],
+[
+68,
+"Platform and API overview"
+],
+[
+151,
+"Building autonomous agents"
+],
+[
+233,
+"Deterministic workflows"
+],
+[
+310,
+"Astra and creative production"
+],
+[
+393,
+"Real-world use cases"
+],
+[
+501,
+"Scaling and controllability"
+],
+[
+603,
+"Future of AI development"
+]
+],
+"duration": 769,
+"published": "2026-10-07",
+"title": "Higgsfield - Building Agents That Provision Their Own Compute | DevDay 2026",
+"track": {
+"chars": 10402,
+"kind": "manual",
+"lang": "en"
+},
+"views": 2572
+},
 "8FBYm3rcwVI": {
 "channel": "Meta",
 "chapters": [
@@ -1604,6 +3038,36 @@
 "lang": "en-orig"
 },
 "views": 2680
+},
+"8NPgswgbTnE": {
+"channel": "Google",
+"chapters": [
+[
+0,
+"<Untitled Chapter 1>"
+],
+[
+24,
+"How do systems withstand rocket launch forces?"
+],
+[
+78,
+"How does space radiation affect electronics?"
+],
+[
+147,
+"Will TPUs survive 5 years in orbit?"
+]
+],
+"duration": 193,
+"published": "2026-09-28",
+"title": "Testing AI chips to survive in space",
+"track": {
+"chars": 2993,
+"kind": "manual",
+"lang": "en"
+},
+"views": 102143
 },
 "8TQYkjViaBQ": {
 "channel": "NVIDIA",
@@ -1720,6 +3184,32 @@
 },
 "views": 159839
 },
+"8fp-G14hvUk": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 74,
+"published": "2026-10-26",
+"title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
+"track": {
+"chars": 1254,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 12655
+},
+"8n-SXxRIrm8": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 120,
+"published": "2026-10-20",
+"title": "Build a Better Shopping Experience with OpenAI | Shopping Agent Demo",
+"track": {
+"chars": 1626,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 76161
+},
 "94Td-y5z5rk": {
 "channel": "OpenAI",
 "chapters": [],
@@ -1733,6 +3223,19 @@
 },
 "views": 4856
 },
+"96ogPwN9ykM": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 125,
+"published": "2026-09-23",
+"title": "Get Stuff Done with ChatGPT Voice",
+"track": {
+"chars": 2037,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 155185
+},
 "981SivztzOc": {
 "channel": "OpenAI",
 "chapters": [],
@@ -1745,6 +3248,48 @@
 "lang": "en"
 },
 "views": 101138
+},
+"9GFsX1UwIQE": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to database agents"
+],
+[
+104,
+"Enabling and monitoring agents"
+],
+[
+168,
+"AI-powered issue investigation"
+],
+[
+224,
+"Using Copilot for diagnostics"
+],
+[
+337,
+"AI capabilities summary"
+],
+[
+426,
+"The future of autonomous DBAs"
+],
+[
+559,
+"Conclusion and final thoughts"
+]
+],
+"duration": 566,
+"published": "2026-12-03",
+"title": "Simplify Database Troubleshooting with Database Agents | Data Exposed",
+"track": {
+"chars": 10723,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3005
 },
 "9MIkJHcMtVA": {
 "channel": "OpenAI",
@@ -1826,6 +3371,19 @@
 },
 "views": 872
 },
+"9PICEmtfpWU": {
+"channel": "Google DeepMind",
+"chapters": [],
+"duration": 103,
+"published": "2026-10-13",
+"title": "Teaching a humanoid robot to play cornhole with Gemini 4 Argon",
+"track": {
+"chars": 1369,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 2982372
+},
 "9QHLDEefhIo": {
 "channel": "Scale",
 "chapters": [],
@@ -1839,6 +3397,45 @@
 },
 "views": 20383
 },
+"9ZxCOHkfn_8": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 87,
+"published": "2026-11-04",
+"title": "GPT-Image-2.6: Faster image generation with Flare and Sunburst",
+"track": {
+"chars": 1344,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 389527
+},
+"9gyWzBiJyHA": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 150,
+"published": "2026-12-01",
+"title": "NVIDIA DSX POD: Faster Deployment With Factory-Built Containers",
+"track": {
+"chars": 1857,
+"kind": "manual",
+"lang": "en"
+},
+"views": 33393
+},
+"9jQA7IgPhBE": {
+"channel": "Google DeepMind",
+"chapters": [],
+"duration": 149,
+"published": "2026-10-13",
+"title": "Untangling 500-page chemistry patents with Gemini 4",
+"track": {
+"chars": 2174,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 114882
+},
 "A4BUbpKdenc": {
 "channel": "OpenAI",
 "chapters": [],
@@ -1851,6 +3448,19 @@
 "lang": "en"
 },
 "views": 156991
+},
+"A4UNP-axGHU": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 107,
+"published": "2026-11-25",
+"title": "How your dot can keep work moving while you’re away",
+"track": {
+"chars": 1937,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 48142
 },
 "A7MSwdXj86k": {
 "channel": "OpenAI",
@@ -1895,6 +3505,56 @@
 },
 "views": 6350
 },
+"AMxLLFeUyRM": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Scale Complex Cupcake Orders"
+],
+[
+34,
+"Introducing the Copilot Harness"
+],
+[
+67,
+"Configure Harness Tools"
+],
+[
+98,
+"Add Reusable Agent Skills"
+],
+[
+164,
+"Enable Bulk and Party Orders"
+],
+[
+198,
+"Process Orders from CSV Data"
+],
+[
+265,
+"Configure the Agent with YAML"
+],
+[
+299,
+"Define Skills and MCP Tools"
+],
+[
+332,
+"Scale Without Managing Infrastructure"
+]
+],
+"duration": 370,
+"published": "2026-10-29",
+"title": "Stop wiring infrastructure, start building agents",
+"track": {
+"chars": 5030,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2931
+},
 "AdTTArl73vk": {
 "channel": "Scale",
 "chapters": [],
@@ -1908,6 +3568,78 @@
 },
 "views": 58523
 },
+"AhmCKHNqhB8": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 46,
+"published": "2026-11-18",
+"title": "Introducing ChatGPT for Accounting",
+"track": {
+"chars": 19,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 165057
+},
+"Amm9ySSET4c": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 65,
+"published": "2026-11-02",
+"title": "Coinbase on OpenAI Private Intelligence",
+"track": {
+"chars": 1027,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 19951
+},
+"AoKo6EujpW8": {
+"channel": "The Economist",
+"chapters": [
+[
+0,
+"Are you about to lose your job?"
+],
+[
+35,
+"Are people worrying unnecessarily?"
+],
+[
+101,
+"How did the computer disrupt jobs?"
+],
+[
+141,
+"Could we see a jobs apocalypse coming?"
+],
+[
+163,
+"Will AI cause utopia or disaster?"
+],
+[
+207,
+"The potential positives"
+],
+[
+269,
+"The possible doomsday-style outcomes"
+],
+[
+330,
+"What will the AI future look like?"
+]
+],
+"duration": 352,
+"published": "2026-10-26",
+"title": "Will AI cause utopia or disaster? | The Economist",
+"track": {
+"chars": 4823,
+"kind": "manual",
+"lang": "en"
+},
+"views": 105183
+},
 "B-jjnydci50": {
 "channel": "OpenAI",
 "chapters": [],
@@ -1920,6 +3652,201 @@
 "lang": "en"
 },
 "views": 124705
+},
+"B4yovi_znxE": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"What TokenOps means for AI agent spending"
+],
+[
+35,
+"Why output tokens cost more than input tokens"
+],
+[
+62,
+"Why AI agent costs grow faster than the work"
+],
+[
+110,
+"How caching brings AI agent costs down"
+],
+[
+125,
+"How to measure agentic efficiency"
+],
+[
+185,
+"How to know where your next token dollar belongs"
+]
+],
+"duration": 266,
+"published": "2026-10-07",
+"title": "Cut AI Agent Costs with TokenOps",
+"track": {
+"chars": 4776,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 4092
+},
+"B73FE9Pypt0": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"A million databases a week"
+],
+[
+151,
+"Hacking Windows 98 and building dashboards"
+],
+[
+271,
+"The pitch deck that said \"assemble a YC friendly team\""
+],
+[
+392,
+"Where the name came from"
+],
+[
+565,
+"Applying to YC, three weeks in"
+],
+[
+685,
+"Why Jared funded them"
+],
+[
+807,
+"The accidental launch that hit #1"
+],
+[
+937,
+"Letting the community pull the roadmap out of you"
+],
+[
+1077,
+"Why it took off in 2020"
+],
+[
+1207,
+"Staying fully remote and async"
+],
+[
+1336,
+"No geo-based compensation"
+],
+[
+1462,
+"Operating through the 2022 crash"
+],
+[
+1637,
+"AI wave 1: embeddings and vector databases"
+],
+[
+1826,
+"Did wave 1 actually drive revenue?"
+],
+[
+1882,
+"AI wave 2: vibe coding, Lovable and Bolt"
+],
+[
+1973,
+"Why the vibe coding tools all chose Supabase"
+],
+[
+2094,
+"How Flutterflow caused them to build the API"
+],
+[
+2195,
+"What explosive growth actually feels like"
+],
+[
+2328,
+"When agents started polling the logs"
+],
+[
+2468,
+"AI wave 3: agents that just build"
+],
+[
+2637,
+"New usage patterns from the new models"
+],
+[
+2822,
+"Personal agents coming online"
+],
+[
+3164,
+"Predicting chapter four"
+]
+],
+"duration": 3241,
+"published": "2026-11-30",
+"title": "How To Build The Future: Supabase",
+"track": {
+"chars": 57159,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 27161
+},
+"B8oXVMYXlfM": {
+"channel": "The Economist",
+"chapters": [
+[
+0,
+"“The Chernobyl of AI”"
+],
+[
+16,
+"China v America: would embracing regulation mean falling behind?"
+],
+[
+218,
+"How to get regulation just right"
+],
+[
+318,
+"How American states are taking regulation into their own hands"
+],
+[
+387,
+"What’s the risk of over-regulation?"
+],
+[
+454,
+"Are American politicians up to the task?"
+]
+],
+"duration": 519,
+"published": "2026-10-09",
+"title": "Will it take a disaster to force AI regulation? | The Economist",
+"track": {
+"chars": 8940,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 95522
+},
+"BOTAeAU5ExQ": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 52,
+"published": "2026-10-15",
+"title": "Weeks to Hours: SentinelOne on Cybersecurity Research with OpenAI",
+"track": {
+"chars": 840,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 23263
 },
 "BQsLSmGLh_c": {
 "channel": "Microsoft",
@@ -1980,6 +3907,157 @@
 },
 "views": 2824600
 },
+"BcGOkJkgXYY": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to agents"
+],
+[
+76,
+"The value of specialization"
+],
+[
+172,
+"Building your first agent"
+],
+[
+474,
+"Integrating skills"
+],
+[
+643,
+"Sharing and collaboration"
+],
+[
+756,
+"Organizational deployment"
+],
+[
+810,
+"Monitoring agent performance"
+],
+[
+873,
+"Advanced features and recap"
+]
+],
+"duration": 1057,
+"published": "2026-09-30",
+"title": "🚀 Cleared for Takeoff: Build Your First Agent | Build Your First Agent and Skills in Agent Builder",
+"track": {
+"chars": 15355,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1851
+},
+"BglzGRnH8Zg": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to PRAISE"
+],
+[
+62,
+"The impact of AI on education"
+],
+[
+142,
+"Changing academic challenges"
+],
+[
+232,
+"Healthy AI engagement"
+],
+[
+387,
+"The dangers of intellectual atrophy"
+],
+[
+512,
+"Defining the preceptorship"
+],
+[
+705,
+"The power of intentional labeling"
+],
+[
+828,
+"Modern software engineering"
+],
+[
+1006,
+"Context and professional value"
+],
+[
+1160,
+"Architecture versus features"
+],
+[
+1324,
+"Software as a design discipline"
+],
+[
+1572,
+"Bottlenecks in the AI era"
+],
+[
+1795,
+"Optimism for the future"
+]
+],
+"duration": 2084,
+"published": "2026-10-15",
+"title": "PRAISE: Preceptorship for AI-accelerated Software Engineering",
+"track": {
+"chars": 38173,
+"kind": "manual",
+"lang": "en"
+},
+"views": 3621
+},
+"C1zYX5jwqq4": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 119,
+"published": "2026-11-17",
+"title": "GPT-6.2 Astra and GPT-6.2 Sol—Models built for the real world",
+"track": {
+"chars": 1543,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 398595
+},
+"C2vdw5GSTQo": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 43,
+"published": "2026-10-27",
+"title": "How Sotira Gives Unsold Inventory a Second Life with Codex",
+"track": {
+"chars": 578,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 12629
+},
+"C6DENY3rgqg": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 79,
+"published": "2026-11-25",
+"title": "You had us at Deployed",
+"track": {
+"chars": 1271,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 31264
+},
 "C81lgsW5kIA": {
 "channel": "Microsoft Developer",
 "chapters": [
@@ -2029,6 +4107,19 @@
 "lang": "en-orig"
 },
 "views": 3463
+},
+"CEEP7RecnFM": {
+"channel": "Microsoft",
+"chapters": [],
+"duration": 140,
+"published": "2026-10-22",
+"title": "How TK Elevator technicians use agentic AI to prepare for every job",
+"track": {
+"chars": 2020,
+"kind": "manual",
+"lang": "en"
+},
+"views": 8649
 },
 "CFFcWs2FRBo": {
 "channel": "Microsoft Developer",
@@ -2165,6 +4256,19 @@
 "track": null,
 "views": 45052
 },
+"CTkDi1THc_g": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 44,
+"published": "2026-10-23",
+"title": "How Benefit Street Partners is building financial analysis tools with Codex",
+"track": {
+"chars": 780,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 12096
+},
 "CiTPDm7PKW0": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -2178,6 +4282,48 @@
 },
 "views": 29445
 },
+"CkkL7RejIr8": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction and ROI goals"
+],
+[
+108,
+"Avoiding common AI mistakes"
+],
+[
+206,
+"Security and success planning"
+],
+[
+319,
+"Defining success and goals"
+],
+[
+430,
+"Change management strategies"
+],
+[
+676,
+"Data quality and management"
+],
+[
+920,
+"Staying current with change"
+]
+],
+"duration": 1111,
+"published": "2026-09-30",
+"title": "🎙️Voices from the Skies: Real world lessons to help drive Copilot adoption and ROI",
+"track": {
+"chars": 16654,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1746
+},
 "Cnuj24PjWrQ": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -2190,6 +4336,19 @@
 "lang": "en-GB"
 },
 "views": 566324
+},
+"CrrpfvbNyMw": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 171,
+"published": "2026-11-11",
+"title": "ChatGPT Images: Three Ways to Get Started",
+"track": {
+"chars": 3345,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 60050
 },
 "CxXgV54KzpQ": {
 "channel": "Y Combinator",
@@ -2312,6 +4471,19 @@
 },
 "views": 341388
 },
+"DLV3XRdJAog": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 30,
+"published": "2026-11-24",
+"title": "Make your day move | with ChatGPT",
+"track": {
+"chars": 315,
+"kind": "manual",
+"lang": "en"
+},
+"views": 11849
+},
 "DLcQSp_CIIc": {
 "channel": "OpenAI",
 "chapters": [],
@@ -2333,6 +4505,52 @@
 "title": "Introducing MAI-Voice-2 | Microsoft AI Models",
 "track": null,
 "views": 10336
+},
+"DQHtmW9ZlIs": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Welcome to Cooked"
+],
+[
+33,
+"OpenAI platform updates"
+],
+[
+76,
+"Codex CLI overview"
+],
+[
+103,
+"Cooking with AI"
+],
+[
+194,
+"Ramen game development"
+],
+[
+313,
+"Community builds showcase"
+],
+[
+419,
+"Final catch of the day"
+],
+[
+482,
+"Final tasting and closing"
+]
+],
+"duration": 548,
+"published": "2026-10-19",
+"title": "Cooking with Codex: Ep. 1",
+"track": {
+"chars": 10360,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 68984
 },
 "DbBnd9PYob4": {
 "channel": "Y Combinator",
@@ -2408,6 +4626,19 @@
 },
 "views": 5873
 },
+"DdCEmlAydcw": {
+"channel": "Anthropic",
+"chapters": [],
+"duration": 75,
+"published": "2026-09-23",
+"title": "Inside Anthropic's molecular biology lab",
+"track": {
+"chars": 826,
+"kind": "manual",
+"lang": "en"
+},
+"views": 183643
+},
 "E-AO0-1Ig74": {
 "channel": "Microsoft Developer",
 "chapters": [],
@@ -2421,6 +4652,19 @@
 },
 "views": 739
 },
+"E3Hy-WRJbXE": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 132,
+"published": "2026-11-16",
+"title": "NVIDIA cuPhoton Brings Real-Time Black Hole Science to GPUs",
+"track": {
+"chars": 1554,
+"kind": "manual",
+"lang": "en"
+},
+"views": 40314
+},
 "EDWbX_-RYws": {
 "channel": "OpenAI",
 "chapters": [],
@@ -2433,6 +4677,19 @@
 "lang": "en-orig"
 },
 "views": 37160
+},
+"EDp4IoAUsXY": {
+"channel": "Google DeepMind",
+"chapters": [],
+"duration": 92,
+"published": "2026-11-18",
+"title": "Introducing the new Project Genie, powered by Genie 4",
+"track": {
+"chars": 1131,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 5688645
 },
 "EV7WhVT270Q": {
 "channel": "Lex Fridman",
@@ -2551,6 +4808,19 @@
 "lang": "en"
 },
 "views": 954084
+},
+"ExVDpMeaWp0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 56,
+"published": "2026-10-19",
+"title": "Thomson Reuters on Building Trust in Legal AI | OpenAI",
+"track": {
+"chars": 738,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 20305
 },
 "Ez-anO32D_s": {
 "channel": "OpenAI",
@@ -2714,6 +4984,178 @@
 },
 "views": 45602
 },
+"FB6oCmrIj-Y": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introducing the Decisions API"
+],
+[
+42,
+"Classifying text and routing sales leads"
+],
+[
+77,
+"Making decisions from images"
+],
+[
+125,
+"Adding expression to voice conversations"
+],
+[
+185,
+"Guiding Lavender the robot"
+],
+[
+305,
+"What will you build?"
+]
+],
+"duration": 334,
+"published": "2026-10-06",
+"title": "Introducing the Decisions API",
+"track": {
+"chars": 5233,
+"kind": "manual",
+"lang": "en"
+},
+"views": 398770
+},
+"FGCP2F_7rQk": {
+"channel": "Lex Fridman",
+"chapters": [
+[
+0,
+"Highlights"
+],
+[
+46,
+"Intro"
+],
+[
+205,
+"Computex: crowds, engineers, tech, future of AI"
+],
+[
+552,
+"Chat with Jensen: keynote prep & nerves"
+],
+[
+783,
+"Chat with Jensen: Taiwan's tech history"
+],
+[
+1187,
+"Raohe night market"
+],
+[
+1777,
+"Chat with Jensen: memories from childhood"
+],
+[
+2024,
+"NVIDIA party"
+],
+[
+2429,
+"Lunch: braised pig's feet"
+],
+[
+2589,
+"Chat with Jensen: GPUs, AI, and competition"
+],
+[
+3307,
+"Ningxia night market"
+],
+[
+4214,
+"Taiwanese breakfast"
+],
+[
+5394,
+"Outro"
+]
+],
+"duration": 5418,
+"published": "2026-10-13",
+"title": "Taiwan: Street Food & AI Revolution w/ Jensen Huang | Lex Fridman",
+"track": {
+"chars": 73666,
+"kind": "manual",
+"lang": "en"
+},
+"views": 2352236
+},
+"FL6mI_Br-mc": {
+"channel": "Google DeepMind",
+"chapters": [],
+"duration": 60,
+"published": "2026-09-23",
+"title": "Create your own voices with Gemini 3.8 text-to-speech",
+"track": {
+"chars": 871,
+"kind": "manual",
+"lang": "en-j3PyPqV-e1s"
+},
+"views": 6081739
+},
+"FNTz0CdqL6g": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 180,
+"published": "2026-11-10",
+"title": "Kuken Industries searches 70 years of drawings in minutes",
+"track": {
+"chars": 1331,
+"kind": "auto",
+"lang": "ja-orig"
+},
+"views": 40781
+},
+"FORdPIWOH5k": {
+"channel": "Google DeepMind",
+"chapters": [
+[
+0,
+"Introduction"
+],
+[
+86,
+"Evolution of Google DeepMind"
+],
+[
+281,
+"Products as a path to AGI"
+],
+[
+781,
+"Architectures and models"
+],
+[
+1480,
+"Recursive self improvement"
+],
+[
+1850,
+"Safety and agent teams"
+],
+[
+2435,
+"Benchmarks"
+]
+],
+"duration": 2817,
+"published": "2026-11-19",
+"title": "Is Gemini our path to AGI?",
+"track": {
+"chars": 47513,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 2684543
+},
 "FZ9RQVQsDts": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -2726,6 +5168,19 @@
 "lang": "en-j3PyPqV-e1s"
 },
 "views": 4965
+},
+"Faoam45LT-Q": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 30,
+"published": "2026-11-24",
+"title": "Make room in your day | with ChatGPT",
+"track": {
+"chars": 263,
+"kind": "manual",
+"lang": "en"
+},
+"views": 20711
 },
 "FdkpWrlR5zg": {
 "channel": "Dwarkesh Patel",
@@ -2769,6 +5224,19 @@
 },
 "views": 1893019
 },
+"G-9Y2xNiDKQ": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 204,
+"published": "2026-10-13",
+"title": "Work with your team in ChatGPT Space",
+"track": {
+"chars": 2945,
+"kind": "manual",
+"lang": "en"
+},
+"views": 82098
+},
 "G4QO490GlG8": {
 "channel": "Meta",
 "chapters": [],
@@ -2781,6 +5249,19 @@
 "lang": "en"
 },
 "views": 637460
+},
+"GBOZIRK1ujw": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 158,
+"published": "2026-10-16",
+"title": "Put your dot on call",
+"track": {
+"chars": 2677,
+"kind": "manual",
+"lang": "en"
+},
+"views": 161385
 },
 "GJ5jTgcbRHA": {
 "channel": "Anthropic",
@@ -2878,6 +5359,19 @@
 },
 "views": 2217
 },
+"G_DxnqhIfgk": {
+"channel": "Microsoft Developer",
+"chapters": [],
+"duration": 33,
+"published": "2026-09-23",
+"title": "Skill up on Copilot Studio Oct 8th!",
+"track": {
+"chars": 542,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3593
+},
 "GsqW5MPFajw": {
 "channel": "NVIDIA",
 "chapters": [
@@ -2920,6 +5414,19 @@
 },
 "views": 40243
 },
+"GyO8Ao7yKJc": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 41,
+"published": "2026-10-15",
+"title": "GPT-Live-1.1 has new voices and better accents.",
+"track": {
+"chars": 54,
+"kind": "auto",
+"lang": "ja-orig"
+},
+"views": 194650
+},
 "GzCsKuDgr6Q": {
 "channel": "OpenAI",
 "chapters": [],
@@ -2945,6 +5452,44 @@
 "lang": "en-orig"
 },
 "views": 14379
+},
+"HIUzrxQxTtw": {
+"channel": "Google DeepMind",
+"chapters": [
+[
+0,
+"Introduction"
+],
+[
+34,
+"What is a watermark?"
+],
+[
+275,
+"SynthID"
+],
+[
+916,
+"Images and video"
+],
+[
+1168,
+"SynthID Bio"
+],
+[
+1680,
+"Future of resilience"
+]
+],
+"duration": 2290,
+"published": "2026-10-01",
+"title": "From deepfakes to DNA: the science of watermarking AI",
+"track": {
+"chars": 39217,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 207550
 },
 "HUkBz-cdB-k": {
 "channel": "Lex Fridman",
@@ -3082,6 +5627,19 @@
 },
 "views": 3023
 },
+"HpzVZHC_WXw": {
+"channel": "Microsoft Developer",
+"chapters": [],
+"duration": 1506,
+"published": "2026-09-30",
+"title": "🎛️ Air Traffic Control for Agents | Govern your agents with Agent 365",
+"track": {
+"chars": 27335,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1159
+},
 "HuGAiGfKqW0": {
 "channel": "Google",
 "chapters": [],
@@ -3107,6 +5665,40 @@
 "lang": "en-j3PyPqV-e1s"
 },
 "views": 3700
+},
+"HyOg_PdrvGg": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Understanding dots"
+],
+[
+77,
+"Setting up your dot"
+],
+[
+131,
+"Shopping assistance"
+],
+[
+173,
+"Managing daily tasks"
+],
+[
+243,
+"Voice interaction and wrap-up"
+]
+],
+"duration": 316,
+"published": "2026-12-04",
+"title": "Getting started with dots",
+"track": {
+"chars": 6533,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 369187
 },
 "I-ej54mJHJk": {
 "channel": "Microsoft",
@@ -3296,6 +5888,102 @@
 },
 "views": 442632
 },
+"IQOki5wRGHI": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"When Azure almost went down worldwide"
+],
+[
+75,
+"How a small Xbox fix broke storage worldwide"
+],
+[
+198,
+"How does Azure deploy changes safely now?"
+],
+[
+255,
+"How does Azure test for failure on purpose?"
+],
+[
+355,
+"How does Azure define a healthy service?"
+],
+[
+530,
+"What actually breaks inside an Azure data center?"
+],
+[
+690,
+"How AI speeds up Azure incident response"
+],
+[
+775,
+"Why AI breaks Azure's old resilience assumptions"
+],
+[
+880,
+"How Azure keeps AI agents in check"
+],
+[
+983,
+"Can you trust what the AI just did?"
+],
+[
+1232,
+"Why humans stay accountable for AI actions"
+],
+[
+1417,
+"Where to learn Azure's resilience frameworks"
+],
+[
+1494,
+"How much should you pay for resilience?"
+],
+[
+1560,
+"Why the previous era of documentation is ending"
+]
+],
+"duration": 1669,
+"published": "2026-09-23",
+"title": "Resilience at Cloud Scale: Azure CTO on Outages, Hardware, and AI",
+"track": {
+"chars": 29298,
+"kind": "manual",
+"lang": "en"
+},
+"views": 3322
+},
+"IZXv6a78NDw": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 142,
+"published": "2026-10-12",
+"title": "Code review is no longer the bottleneck",
+"track": {
+"chars": 2260,
+"kind": "manual",
+"lang": "en"
+},
+"views": 95642
+},
+"IqhDPbRrsh4": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 205,
+"published": "2026-10-21",
+"title": "Super AI Agents for Science, Manufacturing and Engineering  | GTC Berlin 2026 Edition",
+"track": {
+"chars": 2937,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 27727
+},
 "Is2NHa7awWY": {
 "channel": "OpenAI",
 "chapters": [],
@@ -3308,6 +5996,49 @@
 "lang": "en"
 },
 "views": 73217
+},
+"IsL4dVezs18": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 70,
+"published": "2026-10-07",
+"title": "Introducing GPT-6 in ChatGPT with Intelligent UI",
+"track": {
+"chars": 62,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 718273
+},
+"J-sMqnzHwI0": {
+"channel": "The Economist",
+"chapters": [
+[
+0,
+"Why there will be no AI jobs apocalypse"
+],
+[
+63,
+"How AI is reshaping software engineering"
+],
+[
+122,
+"Is there a limit to AI progress?"
+],
+[
+294,
+"Are universities failing young workers?"
+]
+],
+"duration": 426,
+"published": "2026-10-14",
+"title": "AI won’t steal your job: Andrew Ng interview | The Economist",
+"track": {
+"chars": 6840,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 323161
 },
 "J5phvo3bqGU": {
 "channel": "The Economist",
@@ -3342,6 +6073,108 @@
 "lang": "en-orig"
 },
 "views": 238713
+},
+"J9GDIAewjPY": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"What physical AI needs at the edge"
+],
+[
+40,
+"How cloud and on-site devices connect to Azure"
+],
+[
+85,
+"How physical AI data flows into Microsoft Fabric"
+],
+[
+115,
+"What virtual coworkers do for frontline teams"
+],
+[
+140,
+"How an OT virtual coworker keeps working offline"
+],
+[
+185,
+"Where to see physical AI in action"
+]
+],
+"duration": 216,
+"published": "2026-11-03",
+"title": "How to Run AI Agents at the Industrial Edge",
+"track": {
+"chars": 3502,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3660
+},
+"JD4aUQM85K8": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to AI memory"
+],
+[
+87,
+"The problem of statelessness"
+],
+[
+129,
+"Four pillars of AI memory"
+],
+[
+203,
+"Multi-agent architecture"
+],
+[
+260,
+"Agent coordination logic"
+],
+[
+324,
+"Persistence and updates"
+],
+[
+371,
+"Conclusion and next steps"
+]
+],
+"duration": 415,
+"published": "2026-10-22",
+"title": "Code with Cosmos: Building Stateful and Multi-Agent Systems",
+"track": {
+"chars": 6489,
+"kind": "manual",
+"lang": "en"
+},
+"views": 597002
+},
+"JDsFHmq9hlA": {
+"channel": "Anthropic",
+"chapters": [],
+"duration": 72,
+"published": "2026-11-19",
+"title": "What we make of this moment, will make this moment.",
+"track": null,
+"views": 30081242
+},
+"JEgTn37Sk50": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 83,
+"published": "2026-11-20",
+"title": "Ask Questions About Your Data in ChatGPT",
+"track": {
+"chars": 1570,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 9745
 },
 "JJTdXTf12oQ": {
 "channel": "Google",
@@ -3381,6 +6214,140 @@
 "title": "Reliable AI, reimagined | Scale AI",
 "track": null,
 "views": 2343
+},
+"JPt21ArQ8Ec": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"The state of robotics today"
+],
+[
+139,
+"Yilun Du: building intelligent robot agents"
+],
+[
+882,
+"Q&A"
+],
+[
+1117,
+"Hanming Ye and Vincent Song: what worked and what didn't with LLMs"
+],
+[
+1557,
+"What's next for agentic robotics"
+],
+[
+1930,
+"Q&A"
+],
+[
+2046,
+"Josh Gruenstein: frontier models for dexterous manipulation"
+],
+[
+2760,
+"Q&A"
+],
+[
+2961,
+"Nolan Fey: teaching a humanoid to play soccer"
+],
+[
+3577,
+"Q&A"
+]
+],
+"duration": 3831,
+"published": "2026-12-07",
+"title": "Robotics Hype vs. Reality | YC Paper Club",
+"track": {
+"chars": 66109,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 77800
+},
+"JXEMFLQwi4A": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"Introduction and challenges"
+],
+[
+108,
+"Grid operator perspectives"
+],
+[
+355,
+"Infrastructure challenges"
+],
+[
+569,
+"Global energy perspectives"
+],
+[
+721,
+"Security and hybrid threats"
+],
+[
+965,
+"Crisis management and tech"
+],
+[
+1215,
+"AI and digital twin roles"
+],
+[
+1544,
+"Advanced grid security"
+],
+[
+1816,
+"Future vision for the grid"
+],
+[
+2242,
+"Closing thoughts"
+]
+],
+"duration": 2484,
+"published": "2026-10-29",
+"title": "Power Demand, Increasing Grid Reliability and Resiliency",
+"track": {
+"chars": 40218,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 8103
+},
+"Jc46W--7qZ8": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 1672,
+"published": "2026-12-07",
+"title": "Securing AI Agents With Open Models and Real-Time Controls",
+"track": {
+"chars": 26147,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 9011
+},
+"JegVE_xMY_w": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 152,
+"published": "2026-10-21",
+"title": "NVIDIA Foundational Technology Montage | GTC Berlin 2026 Edition",
+"track": {
+"chars": 59,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 44654
 },
 "Jj-kBHzUohs": {
 "channel": "Dwarkesh Patel",
@@ -3423,6 +6390,40 @@
 "lang": "en"
 },
 "views": 163144
+},
+"JlOGuapN_5k": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Cooking grilled cheese"
+],
+[
+71,
+"New model updates"
+],
+[
+130,
+"Lightning model review"
+],
+[
+184,
+"Robotics with special guest"
+],
+[
+303,
+"Community hardware challenge"
+]
+],
+"duration": 430,
+"published": "2026-12-01",
+"title": "Cooking with Codex: Ep. 2",
+"track": {
+"chars": 7907,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 27902
 },
 "Jpsq_-1kJTo": {
 "channel": "NVIDIA",
@@ -3494,6 +6495,78 @@
 },
 "views": 7353
 },
+"Ju-JyxDgV7g": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 69,
+"published": "2026-10-10",
+"title": "How Oracle Uses Codex to Help Business Users Get Answers",
+"track": {
+"chars": 863,
+"kind": "manual",
+"lang": "en"
+},
+"views": 31192
+},
+"Jv5B5CEaPJI": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Intro + The Rise Of Robot Use Agents"
+],
+[
+247,
+"The Bitter Lesson for Robotics"
+],
+[
+460,
+"From Coding Agents to Robot Policies"
+],
+[
+641,
+"In-Context Learning vs Model Training"
+],
+[
+862,
+"Building a Harness for Robot Control"
+],
+[
+1070,
+"Turning Robot Actions Into Reusable Skills"
+],
+[
+1255,
+"How AI Models Learn the Physical World"
+],
+[
+1565,
+"How Close Are We To General Purpose Robots?"
+]
+],
+"duration": 1789,
+"published": "2026-09-26",
+"title": "Robot-Use Agents: Why General-Purpose Models May Win in Robotics",
+"track": {
+"chars": 34122,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 86727
+},
+"Jwp2aZDSVss": {
+"channel": "Microsoft",
+"chapters": [],
+"duration": 80,
+"published": "2026-11-17",
+"title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+"track": {
+"chars": 16,
+"kind": "manual",
+"lang": "en"
+},
+"views": 894058
+},
 "K6ypSCMWvGU": {
 "channel": "Microsoft Developer",
 "chapters": [
@@ -3564,6 +6637,44 @@
 },
 "views": 4135
 },
+"K8rdrWQRd20": {
+"channel": "Google DeepMind",
+"chapters": [
+[
+0,
+"Introduction"
+],
+[
+71,
+"Using AI to understand the brain"
+],
+[
+614,
+"Exploring reward learning"
+],
+[
+1670,
+"Automating model discovery"
+],
+[
+2090,
+"Comparing species and future directions"
+],
+[
+2531,
+"Hannah’s thoughts"
+]
+],
+"duration": 2591,
+"published": "2026-11-24",
+"title": "How AI is finding the hidden rules of the human brain",
+"track": {
+"chars": 45817,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 156878
+},
 "KBPOTklFTiU": {
 "channel": "Dwarkesh Patel",
 "chapters": [
@@ -3632,6 +6743,169 @@
 },
 "views": 1071411
 },
+"KGhCcTWy-Ew": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Intro and background"
+],
+[
+69,
+"Historically, everything was very reactive when someone said the database was slow"
+],
+[
+128,
+"Scenarios where it's really important and everything's fine and then it's not"
+],
+[
+199,
+"Today the agent detects and recommends"
+],
+[
+227,
+"Reference to Database Hub episode in resources"
+],
+[
+258,
+"Demo of Database Agents"
+],
+[
+330,
+"Turning it on and accepting/configuring"
+],
+[
+430,
+"Opening into SSMS with context"
+],
+[
+465,
+"GitHub Copilot in SSMS"
+],
+[
+490,
+"All the information to play with"
+],
+[
+510,
+"What is happening next?"
+],
+[
+583,
+"Coming soon - special skills"
+],
+[
+660,
+"Journey of reactive to proactive to autonomous"
+],
+[
+705,
+"Building the brain of the agent with memory"
+]
+],
+"duration": 762,
+"published": "2026-10-29",
+"title": "How to Use Database Agents in Microsoft Fabric | Data Exposed",
+"track": {
+"chars": 14000,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 4591
+},
+"KH5fQCLhXrg": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"In this episode"
+],
+[
+18,
+"Introduction"
+],
+[
+78,
+"Why agents sometimes get it wrong"
+],
+[
+185,
+"The Learn MCP Server remedy"
+],
+[
+243,
+"Three tools: Doc search, Docs fetch, Code Sample search"
+],
+[
+312,
+"Keeping the knowledge up-to-date and trustworthy"
+],
+[
+393,
+"How to use Learn MCP Server"
+],
+[
+464,
+"Eric demos Learn MCP Server"
+],
+[
+656,
+"Getting started"
+]
+],
+"duration": 744,
+"published": "2026-09-30",
+"title": "Keep Your AI Accurate with Microsoft Learn MCP Server",
+"track": {
+"chars": 11281,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 5389
+},
+"KJ_7KPKlO_Q": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 81,
+"published": "2026-10-15",
+"title": "Build more personal sites with Codex",
+"track": {
+"chars": 1454,
+"kind": "manual",
+"lang": "en"
+},
+"views": 108394
+},
+"KNXW7mRK0WE": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Streaming audio"
+],
+[
+40,
+"WebSocket and WebRTC"
+],
+[
+109,
+"WebRTC connection walkthrough"
+],
+[
+248,
+"Sideband connection"
+]
+],
+"duration": 289,
+"published": "2026-12-04",
+"title": "Build your first voice application with GPT-Live",
+"track": {
+"chars": 4856,
+"kind": "manual",
+"lang": "en"
+},
+"views": 26769
+},
 "KT89PEe9d7U": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -3645,6 +6919,118 @@
 },
 "views": 13825
 },
+"KaJxrRVUeDE": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to delegation"
+],
+[
+32,
+"Built-in and client delegation"
+],
+[
+75,
+"Application responsibilities"
+],
+[
+93,
+"Configuring Responses delegation"
+],
+[
+133,
+"Delegation and tool calls"
+]
+],
+"duration": 189,
+"published": "2026-12-04",
+"title": "Built-in delegation with Responses",
+"track": {
+"chars": 3142,
+"kind": "manual",
+"lang": "en"
+},
+"views": 4675
+},
+"KeeNRRiHYw0": {
+"channel": "Scale",
+"chapters": [],
+"duration": 2126,
+"published": "2026-12-07",
+"title": "Defense One Webinar: Creating Decision Dominance & Faster Mission Impact with Agentic SI Planning",
+"track": {
+"chars": 35894,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 224
+},
+"KrlfehIapEA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 96,
+"published": "2026-11-20",
+"title": "Meet the Data Agent in ChatGPT",
+"track": {
+"chars": 1741,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 76540
+},
+"L6pzlo1QvoM": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 56,
+"published": "2026-10-29",
+"title": "ChatGPT Enterprise at Zendesk: Putting Company Data to Work",
+"track": {
+"chars": 965,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 16390
+},
+"LRSJXRsKmLQ": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 87,
+"published": "2026-10-30",
+"title": "NVIDIA GTC Berlin 2026 Event Highlights: AI in Action Across Europe",
+"track": {
+"chars": 1159,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 9790
+},
+"LVEfFyijQ2c": {
+"channel": "Google DeepMind",
+"chapters": [],
+"duration": 155,
+"published": "2026-10-13",
+"title": "Applying Gemini 4 for large-scale codebase maintenance in Chromium",
+"track": {
+"chars": 2631,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 3386687
+},
+"LiNhqbetrbU": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 151,
+"published": "2026-10-07",
+"title": "Build Plugins for ChatGPT",
+"track": {
+"chars": 2684,
+"kind": "manual",
+"lang": "en"
+},
+"views": 118637
+},
 "Ljm3nHQQiSk": {
 "channel": "OpenAI",
 "chapters": [],
@@ -3657,6 +7043,19 @@
 "lang": "en-orig"
 },
 "views": 5761
+},
+"LmvFi7__9fc": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 95,
+"published": "2026-12-01",
+"title": "Codex Cloud Updates",
+"track": {
+"chars": 1506,
+"kind": "manual",
+"lang": "en"
+},
+"views": 54661
 },
 "LpGpwhORWr0": {
 "channel": "Anthropic",
@@ -3728,6 +7127,19 @@
 "lang": "en"
 },
 "views": 12059
+},
+"M2Oa42hF67E": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 242,
+"published": "2026-10-28",
+"title": "From legal bottleneck to business partner | Legora’s Emma Kadri Bergström",
+"track": {
+"chars": 3461,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 10659
 },
 "M9Q_Ajwcryo": {
 "channel": "Microsoft Developer",
@@ -3805,6 +7217,19 @@
 "title": "Data agent in ChatGPT Work",
 "track": null,
 "views": 257539
+},
+"MUHjyljBPHI": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 143,
+"published": "2026-10-09",
+"title": "How Sophos cuts threat response time by 96% with OpenAI Daybreak",
+"track": {
+"chars": 2405,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 22220
 },
 "MkJKoDEmxEQ": {
 "channel": "Google DeepMind",
@@ -3917,6 +7342,65 @@
 },
 "views": 539283
 },
+"Mm3EsJL73tM": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 77,
+"published": "2026-10-08",
+"title": "How Oracle Uses ChatGPT Work to Transform Recruitment",
+"track": {
+"chars": 1060,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 18513
+},
+"MpsO8Ds8uyo": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"AI-driven security pipeline"
+],
+[
+75,
+"Vulnerability detection"
+],
+[
+171,
+"Dashboard and patching"
+],
+[
+213,
+"Scaling security research"
+],
+[
+312,
+"The challenge of bug counting"
+],
+[
+457,
+"Working with maintainers"
+],
+[
+563,
+"Iterative patch improvement"
+],
+[
+668,
+"Future of AI in security"
+]
+],
+"duration": 717,
+"published": "2026-11-23",
+"title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
+"track": {
+"chars": 11878,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 44019
+},
 "N-MJ1W8Vj9E": {
 "channel": "OpenAI",
 "chapters": [],
@@ -3929,6 +7413,45 @@
 "lang": "en-orig"
 },
 "views": 31347
+},
+"N5YLi8Ar3Wg": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 106,
+"published": "2026-11-10",
+"title": "Meet the Startup: Aegiq, A Full-Stack Photonic Quantum Computing Company",
+"track": {
+"chars": 1467,
+"kind": "manual",
+"lang": "en"
+},
+"views": 65082
+},
+"N5YwZjN4_oI": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 2174,
+"published": "2026-11-19",
+"title": "Europe’s AI Future With Judith Dada | Pub Conversations",
+"track": {
+"chars": 39719,
+"kind": "manual",
+"lang": "en"
+},
+"views": 28074
+},
+"N5kTmoCKbe0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 141,
+"published": "2026-10-07",
+"title": "R&D Part 2",
+"track": {
+"chars": 2087,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 17272
 },
 "N5yJJA0NCU0": {
 "channel": "Anthropic",
@@ -3979,6 +7502,32 @@
 "lang": "en"
 },
 "views": 42731
+},
+"N6K_pxaAh0w": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 45,
+"published": "2026-10-13",
+"title": "Block on Finding and Fixing Security Risks with OpenAI",
+"track": {
+"chars": 801,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 25718
+},
+"NCxD-qsQcN0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 82,
+"published": "2026-11-03",
+"title": "Design hardware with Astra",
+"track": {
+"chars": 1381,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 719940
 },
 "NGvTm-KENj0": {
 "channel": "Scale",
@@ -4042,6 +7591,78 @@
 },
 "views": 1749426
 },
+"NNw_VdIL18o": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction and overview"
+],
+[
+96,
+"Observe agent behavior"
+],
+[
+169,
+"Evaluate agent performance"
+],
+[
+262,
+"Optimize the AI stack"
+],
+[
+378,
+"Conclusion and summary"
+]
+],
+"duration": 423,
+"published": "2026-10-22",
+"title": "Code with Cosmos: Operating AI Agents in Production",
+"track": {
+"chars": 6674,
+"kind": "manual",
+"lang": "en"
+},
+"views": 517618
+},
+"NS220dAaRMo": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Access request overview"
+],
+[
+35,
+"Business verification process"
+],
+[
+105,
+"Enabling model access"
+],
+[
+173,
+"Validating user access"
+],
+[
+210,
+"Provisioning API keys"
+],
+[
+315,
+"Implementation summary"
+]
+],
+"duration": 347,
+"published": "2026-11-11",
+"title": "How to request and enable Daybreak Blue",
+"track": {
+"chars": 5525,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 12226
+},
 "NSqlZ1L81nQ": {
 "channel": "OpenAI",
 "chapters": [],
@@ -4054,6 +7675,74 @@
 "lang": "en-orig"
 },
 "views": 38963
+},
+"NVzgt2AEvDg": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Making CI Faster With Gaming CPUs"
+],
+[
+226,
+"Winning Over Investors and Developers"
+],
+[
+406,
+"Scaling CI for the AI Coding Era"
+]
+],
+"duration": 553,
+"published": "2026-11-02",
+"title": "The $1B Company Fixing AI’s Software Bottleneck",
+"track": {
+"chars": 9495,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 42609
+},
+"NXDwvNO4_HI": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to Codex"
+],
+[
+36,
+"Creative 3D generation"
+],
+[
+90,
+"Building 3D environments"
+],
+[
+137,
+"Game development workflow"
+],
+[
+220,
+"Iterative design tools"
+],
+[
+263,
+"Interactive gaming narrative"
+],
+[
+337,
+"Creative advice and closure"
+]
+],
+"duration": 435,
+"published": "2026-12-02",
+"title": "Unleash your creativity with Codex",
+"track": {
+"chars": 7832,
+"kind": "manual",
+"lang": "en"
+},
+"views": 96129
 },
 "NYFGCESmikA": {
 "channel": "Lex Fridman",
@@ -4161,6 +7850,84 @@
 },
 "views": 2450934
 },
+"NYGf--dBeHA": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Rolls-Royce Walks Away"
+],
+[
+159,
+"The Breakup Goes Public"
+],
+[
+459,
+"Deciding to Build the Engine In-House"
+],
+[
+541,
+"The Brian Chesky Advice That Changed Everything"
+],
+[
+625,
+"Why Building the Engine Was the Right Call"
+],
+[
+666,
+"Unlocking Boomless Supersonic Flight"
+],
+[
+815,
+"The Problem of Funding a Supersonic Airliner"
+],
+[
+877,
+"The AI Power Shortage Creates an Opportunity"
+],
+[
+983,
+"Turning a Jet Engine Into a Gas Turbine"
+],
+[
+1106,
+"Why Hard Tech Is So Difficult to Fund"
+],
+[
+1280,
+"From Paycheck to Paycheck to a New Business"
+],
+[
+1346,
+"Why America Stopped Building Power"
+],
+[
+1556,
+"The Aerospace Industry Stopped Innovating"
+],
+[
+1641,
+"Designing the Engine and Airplane Together"
+],
+[
+1975,
+"Rethinking the Passenger Experience"
+],
+[
+2343,
+"Rebuilding America’s Industrial Base"
+]
+],
+"duration": 2834,
+"published": "2026-11-06",
+"title": "How Boom’s Biggest Crisis Became Its Biggest Opportunity",
+"track": {
+"chars": 53198,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 18870
+},
 "NcjBCtqRgtE": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -4169,6 +7936,19 @@
 "title": "Redefining Financial Services With Next-Generation Compute and Agentic AI",
 "track": null,
 "views": 2819
+},
+"Np09kWcQXzU": {
+"channel": "Google DeepMind",
+"chapters": [],
+"duration": 90,
+"published": "2026-12-08",
+"title": "Nano Banana 3: Built for creative work",
+"track": {
+"chars": 622,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 153800
 },
 "Np0afRWtdp8": {
 "channel": "NVIDIA",
@@ -4196,6 +7976,106 @@
 },
 "views": 197077
 },
+"NrcM8Rq73Q4": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"What IoT gave businesses in the physical world"
+],
+[
+40,
+"Why dashboards alone don't make machines smarter"
+],
+[
+65,
+"How IoT, industrial AI, and physical AI work together"
+],
+[
+95,
+"When to use Azure IoT Hub and Azure IoT Operations"
+],
+[
+140,
+"How Azure Device Registry bridges IT and OT"
+],
+[
+185,
+"How physical AI learns with every execution"
+]
+],
+"duration": 248,
+"published": "2026-10-29",
+"title": "Make Machines Smarter with Physical AI",
+"track": {
+"chars": 3762,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3179
+},
+"O2NZbIlHUB4": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"What If Bluetooth Could Reach Orbit?"
+],
+[
+208,
+"From Life360 and Amazon to Hubble"
+],
+[
+313,
+"The Idea for Bluetooth to Space"
+],
+[
+373,
+"How the Technology Actually Works"
+],
+[
+503,
+"Proving Bluetooth Could Reach 500 Kilometers"
+],
+[
+594,
+"Getting Into YC"
+],
+[
+757,
+"Building Satellites From Scratch"
+],
+[
+850,
+"Launching Hubble’s First Satellites"
+],
+[
+954,
+"The First Bluetooth Connection From Space"
+],
+[
+1001,
+"What a Global Bluetooth Network Could Unlock"
+],
+[
+1211,
+"From $10M in Revenue to a $1.6B Company"
+],
+[
+1258,
+"Connecting 10 Billion Devices"
+]
+],
+"duration": 1340,
+"published": "2026-12-04",
+"title": "Inside The Startup Connecting Bluetooth To Space",
+"track": {
+"chars": 24782,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 41844
+},
 "O9-650iHAls": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -4221,6 +8101,66 @@
 "lang": "en-orig"
 },
 "views": 12461
+},
+"OMJP67YRNXc": {
+"channel": "Google DeepMind",
+"chapters": [
+[
+0,
+"The challenge of drug discovery"
+],
+[
+35,
+"Introducing CellGemma: How it works"
+],
+[
+59,
+"Virtual screening for GPNMB in thyroid cancer"
+],
+[
+129,
+"Wet-lab validation with GPNMB CAR T cells"
+],
+[
+177,
+"Open-sourcing CellGemma for the scientific community"
+]
+],
+"duration": 229,
+"published": "2026-12-01",
+"title": "CellGemma: Simulating how cells respond to drugs",
+"track": {
+"chars": 4359,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 187497
+},
+"OMxEUdIgsQc": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 154,
+"published": "2026-10-16",
+"title": "How teams can automate recurring tasks with ChatGPT",
+"track": {
+"chars": 2188,
+"kind": "manual",
+"lang": "en"
+},
+"views": 31219
+},
+"OSHSopaYjTw": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 74,
+"published": "2026-11-20",
+"title": "Create and Share a Dashboard in ChatGPT",
+"track": {
+"chars": 1315,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 20545
 },
 "OSaP6bJoU44": {
 "channel": "OpenAI",
@@ -4280,6 +8220,19 @@
 "lang": "en-GB"
 },
 "views": 247464
+},
+"Oi9DHk57KeQ": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 64,
+"published": "2026-10-30",
+"title": "How Gen uses ChatGPT Work to turn data Into decisions | OpenAI",
+"track": {
+"chars": 863,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 17235
 },
 "Orr7qadkZD8": {
 "channel": "Microsoft Developer",
@@ -4482,6 +8435,19 @@
 },
 "views": 20306
 },
+"PGrboy9AscU": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 112,
+"published": "2026-12-01",
+"title": "How OpenShell and CrowdStrike Check AI Agent Actions in Real Time",
+"track": {
+"chars": 1574,
+"kind": "manual",
+"lang": "en"
+},
+"views": 6765
+},
 "PLyCki2K0Lg": {
 "channel": "Anthropic",
 "chapters": [
@@ -4573,6 +8539,32 @@
 },
 "views": 231446
 },
+"PUBc2G0Tj5E": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 194,
+"published": "2026-10-05",
+"title": "Meet the New Codex CLI",
+"track": {
+"chars": 2865,
+"kind": "manual",
+"lang": "en"
+},
+"views": 250955
+},
+"PXKvR8ta22Q": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 46,
+"published": "2026-11-23",
+"title": "How Franklin Templeton uses AI for investment research | OpenAI",
+"track": {
+"chars": 697,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 14670
+},
 "PbfXbDbCthA": {
 "channel": "OpenAI",
 "chapters": [],
@@ -4585,6 +8577,48 @@
 "lang": "en-orig"
 },
 "views": 26054
+},
+"PkAmyub12K8": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Browser security and Pwn2Own"
+],
+[
+181,
+"Agentic security pipeline"
+],
+[
+304,
+"The bug discovery loop"
+],
+[
+510,
+"Prioritization and severity"
+],
+[
+770,
+"Variant and commit scanning"
+],
+[
+931,
+"Scaling autofixes"
+],
+[
+1040,
+"Vulnerability workbench"
+]
+],
+"duration": 1219,
+"published": "2026-11-13",
+"title": "How Mozilla uses GPT-6 Cyber to find and fix Firefox vulnerabilities",
+"track": {
+"chars": 21040,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 19639
 },
 "Pp3EgOodc40": {
 "channel": "Microsoft Developer",
@@ -4670,6 +8704,92 @@
 },
 "views": 563067
 },
+"Q78dJ0vkWe8": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"You guys basically invented vibe coding"
+],
+[
+163,
+"Watching users copy-paste from ChatGPT"
+],
+[
+327,
+"The origins of Replit"
+],
+[
+480,
+"People underestimate their ability to predict the future"
+],
+[
+627,
+"Grieving the craft"
+],
+[
+772,
+"A culture of obsessing over users"
+],
+[
+913,
+"Why enterprises pick Replit"
+],
+[
+1048,
+"The agent was just another user"
+],
+[
+1217,
+"It barely worked, and users loved it"
+],
+[
+1393,
+"10 million projects now for $250,000"
+],
+[
+1545,
+"Sandboxing for humans"
+],
+[
+1694,
+"The self-driving company"
+],
+[
+1834,
+"The way AI flows into companies"
+],
+[
+2008,
+"What Steve Jobs knew before the iPad"
+],
+[
+2159,
+"Killing the sacred cow"
+],
+[
+2305,
+"The rest of the world is two years behind"
+],
+[
+2475,
+"The compute brought on AI"
+],
+[
+2626,
+"The person who assumes dramatic change"
+]
+],
+"duration": 2655,
+"published": "2026-11-07",
+"title": "How To Build The Future: Paul Graham & Amjad Masad",
+"track": {
+"chars": 46110,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 103737
+},
 "Q8Fkpi18QXU": {
 "channel": "Dwarkesh Patel",
 "chapters": [
@@ -4719,6 +8839,19 @@
 "lang": "en"
 },
 "views": 526156
+},
+"QBOMbphmJQI": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 2040,
+"published": "2026-12-08",
+"title": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
+"track": {
+"chars": 27758,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 8323
 },
 "QDLlQ5IL2Bk": {
 "channel": "OpenAI",
@@ -4813,6 +8946,118 @@
 },
 "views": 4326
 },
+"QQHy0Ekesgc": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"In this episode"
+],
+[
+26,
+"Welcome to Tokenomics"
+],
+[
+60,
+"Why AI Agents Cost More Than You Think"
+],
+[
+240,
+"The Hidden Cost of Chasing Fewer Tokens"
+],
+[
+420,
+"Measuring ROI for AI Agents"
+],
+[
+600,
+"Choosing the Right Model with Model Router"
+],
+[
+720,
+"Live Demo: Model Router in Action"
+],
+[
+930,
+"Improving Agents Over Time with Agent Optimizer"
+],
+[
+1080,
+"Live Demo: Optimizing Prompts and Agent Performance"
+],
+[
+1280,
+"Building a Continuous Optimization Flywheel"
+],
+[
+1340,
+"Your AI Budget Review Checklist"
+],
+[
+1396,
+"Key Takeaways and Resources"
+]
+],
+"duration": 1458,
+"published": "2026-10-20",
+"title": "Why AI agents Cost So Much",
+"track": {
+"chars": 20790,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3717
+},
+"QRm7VNMnurA": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to sites"
+],
+[
+133,
+"Building sites from prompts"
+],
+[
+263,
+"Plugins and scheduled tasks"
+],
+[
+356,
+"Personalization and sharing"
+],
+[
+484,
+"Collaborative site management"
+],
+[
+625,
+"Dynamic user experiences"
+],
+[
+734,
+"Custom annotations for editing"
+],
+[
+863,
+"Agentic web with WebMCP"
+],
+[
+1153,
+"Conclusion and future outlook"
+]
+],
+"duration": 1248,
+"published": "2026-11-11",
+"title": "Sites and the Next Generation of Web Apps | DevDay 2026",
+"track": {
+"chars": 17419,
+"kind": "manual",
+"lang": "en"
+},
+"views": 35998
+},
 "Q_MEaNdMpZw": {
 "channel": "OpenAI",
 "chapters": [],
@@ -4851,6 +9096,97 @@
 "lang": "en"
 },
 "views": 77229
+},
+"Qm9SPikUi5U": {
+"channel": "Scale",
+"chapters": [],
+"duration": 51,
+"published": "2026-11-16",
+"title": "The Humans Stay | Healthcare | Scale",
+"track": {
+"chars": 453,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 160407
+},
+"QqeKRvAkIc8": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"The future of healthcare"
+],
+[
+102,
+"The era of agentic systems"
+],
+[
+218,
+"Efficiency and ROI in AI"
+],
+[
+344,
+"Knowledge and security foundations"
+],
+[
+461,
+"Open model ecosystems"
+],
+[
+561,
+"AI transformation in practice"
+],
+[
+782,
+"Scaling global care"
+],
+[
+940,
+"Hospital and medical robotics"
+],
+[
+1121,
+"Extreme co-design for robotics"
+],
+[
+1346,
+"Nvidia Holoscan ecosystem"
+],
+[
+1486,
+"Adaptive radiation therapy"
+],
+[
+1655,
+"Accelerating hospital automation"
+],
+[
+1786,
+"AI in the scientific method"
+],
+[
+2020,
+"Autonomous research laboratories"
+],
+[
+2236,
+"BioNeMo agent toolkit"
+],
+[
+2400,
+"RFD4-Proteina and innovation"
+]
+],
+"duration": 2804,
+"published": "2026-10-28",
+"title": "How AI Is Advancing Human Health",
+"track": {
+"chars": 41691,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 45891
 },
 "R-KJgjIrh24": {
 "channel": "Anthropic",
@@ -4895,6 +9231,64 @@
 },
 "views": 695045
 },
+"RF7Tv4AF4tU": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Meet Soon, the creator of Pico Cam"
+],
+[
+25,
+"Take a photo, add stickers and save it in Apple Wallet"
+],
+[
+80,
+"Why Soon chose Codex"
+],
+[
+127,
+"Why the viewfinder is so small"
+],
+[
+199,
+"A camera shaped like a beer can"
+],
+[
+260,
+"Recording a guitar pedal for the shutter sound"
+],
+[
+330,
+"Making filter clicks from a comb"
+],
+[
+394,
+"Deciding when to release the app"
+],
+[
+449,
+"Switching to an ultrawide lens"
+],
+[
+535,
+"Using the Action button and Live Activities"
+],
+[
+601,
+"Showing Codex a bug with a second phone"
+]
+],
+"duration": 673,
+"published": "2026-12-03",
+"title": "Building Pico Cam with Codex",
+"track": {
+"chars": 8720,
+"kind": "manual",
+"lang": "en"
+},
+"views": 35551
+},
 "RNY0p5wL4AA": {
 "channel": "NVIDIA",
 "chapters": [
@@ -4929,6 +9323,40 @@
 "lang": "en"
 },
 "views": 739139
+},
+"RQfg-zo4R-g": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to Codeex"
+],
+[
+33,
+"Checkout error remediation"
+],
+[
+186,
+"Kubernetes cluster repair"
+],
+[
+315,
+"Automating incident workflows"
+],
+[
+368,
+"Security and monitoring synergy"
+]
+],
+"duration": 478,
+"published": "2026-10-08",
+"title": "Production Monitoring with Codex: Grafana, Kubernetes, & Security",
+"track": {
+"chars": 7334,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 35383
 },
 "RS9c40UDuIs": {
 "channel": "NVIDIA",
@@ -5014,6 +9442,19 @@
 },
 "views": 1323268
 },
+"R_sl8zEp9ng": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 119,
+"published": "2026-11-17",
+"title": "How one engineer built a code review service with Codex | Revolut’s Dmitry Pitik",
+"track": {
+"chars": 1671,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 14150
+},
 "Rk4VyQxDq5s": {
 "channel": "OpenAI",
 "chapters": [],
@@ -5039,6 +9480,32 @@
 "lang": "en"
 },
 "views": 33053
+},
+"S01Brt-Svdw": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 126,
+"published": "2026-11-30",
+"title": "4 years of ChatGPT",
+"track": {
+"chars": 1855,
+"kind": "manual",
+"lang": "en"
+},
+"views": 46621
+},
+"S2rX2NHzwOs": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 187,
+"published": "2026-10-21",
+"title": "RFD4-Proteina: How IPD Researchers and NVIDIA Design New Proteins with AI",
+"track": {
+"chars": 2617,
+"kind": "manual",
+"lang": "en"
+},
+"views": 555950
 },
 "S6TIVzqTmu8": {
 "channel": "OpenAI",
@@ -5087,6 +9554,114 @@
 },
 "views": 8546
 },
+"SXCfs7mitPo": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to AI workflows"
+],
+[
+143,
+"Agentic teamwork with ChatGPT"
+],
+[
+232,
+"Monitoring launches with AI"
+],
+[
+400,
+"Automating competitive research"
+],
+[
+635,
+"Scaling leadership expertise"
+],
+[
+734,
+"Collaborating in Spaces"
+],
+[
+873,
+"Deploying persistent Dots"
+],
+[
+1050,
+"Reimagining your workday"
+]
+],
+"duration": 1180,
+"published": "2026-10-07",
+"title": "How OpenAI Puts ChatGPT to Work | DevDay 2026",
+"track": {
+"chars": 16595,
+"kind": "manual",
+"lang": "en"
+},
+"views": 15212
+},
+"Sae2yyNEQNM": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Protect Agents with Guardrails"
+],
+[
+36,
+"Understand Agent Security Risks"
+],
+[
+70,
+"Configure Content Safety"
+],
+[
+104,
+"Protect Personal Information"
+],
+[
+169,
+"Create a Custom Guardrail"
+],
+[
+203,
+"Assign Guardrails to an Agent"
+],
+[
+238,
+"Test Prompt Injection Protection"
+],
+[
+272,
+"Keep the Agent on Task"
+],
+[
+307,
+"Block Business Rule Bypasses"
+],
+[
+340,
+"Prevent Voucher and Data Exposure"
+],
+[
+374,
+"Test Safety Violations"
+],
+[
+408,
+"Guardrails Recap"
+]
+],
+"duration": 436,
+"published": "2026-10-26",
+"title": "My agent said something it shouldn't have",
+"track": {
+"chars": 5495,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3295
+},
 "Sm7OTow3mcY": {
 "channel": "Google",
 "chapters": [],
@@ -5100,6 +9675,86 @@
 },
 "views": 61412
 },
+"Sxn7LP2ijrg": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Evaluating GPT-Live"
+],
+[
+32,
+"Conversation quality"
+],
+[
+51,
+"Task completion"
+],
+[
+82,
+"Evaluation scenarios"
+],
+[
+134,
+"Crawl"
+],
+[
+160,
+"Walk"
+],
+[
+190,
+"Run"
+],
+[
+227,
+"Iteration and regression testing"
+]
+],
+"duration": 280,
+"published": "2026-12-04",
+"title": "Evaluating GPT-Live",
+"track": {
+"chars": 4813,
+"kind": "manual",
+"lang": "en"
+},
+"views": 5875
+},
+"TRHV_Ze4x5M": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Why manufacturers can't run every AI agent in the cloud"
+],
+[
+70,
+"Should AI agents run in the cloud or at the edge?"
+],
+[
+109,
+"How a blueprint makes AI agents repeatable"
+],
+[
+145,
+"How one AI agent runs across hundreds of sites"
+],
+[
+184,
+"Two lessons for scaling agentic AI in manufacturing"
+]
+],
+"duration": 232,
+"published": "2026-10-27",
+"title": "Scale One AI Agent Across Sites (Part 2)",
+"track": {
+"chars": 3546,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2908
+},
 "TY2EilHUR1c": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -5112,6 +9767,64 @@
 "lang": "en"
 },
 "views": 3649
+},
+"TbKkN1cesTo": {
+"channel": "Dwarkesh Patel",
+"chapters": [
+[
+0,
+"Will we have superintelligence by 2029?"
+],
+[
+271,
+"Why Ege thinks it’s too early to pause"
+],
+[
+826,
+"The adversarial stance on China is dangerous"
+],
+[
+1170,
+"There is no plan, because people are in denial"
+],
+[
+1777,
+"Misalignment itself will slow down RSI"
+],
+[
+2452,
+"Will superintelligence be like descendants or invaders?"
+],
+[
+2927,
+"Will AIs care about humans by default?"
+],
+[
+3159,
+"Will AIs become less nice as they get more powerful?"
+],
+[
+3668,
+"People are in denial about how good AI already is"
+],
+[
+4141,
+"Predictions for 2027"
+],
+[
+5018,
+"Is AI research actually verifiable?"
+]
+],
+"duration": 5762,
+"published": "2026-11-27",
+"title": "An honest conversation about what's happening in AI",
+"track": {
+"chars": 93391,
+"kind": "manual",
+"lang": "en"
+},
+"views": 886651
 },
 "TfyPshgMbug": {
 "channel": "Dwarkesh Patel",
@@ -5168,6 +9881,64 @@
 },
 "views": 4932318
 },
+"U1IVZy9FhVQ": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Exploring 3D with agents"
+],
+[
+248,
+"Scaling autonomous agents"
+],
+[
+445,
+"Agent collaboration"
+],
+[
+562,
+"Outcomes of long-running tasks"
+],
+[
+732,
+"Key agent features"
+],
+[
+966,
+"Remote environments"
+],
+[
+1075,
+"Leveraging integrations"
+],
+[
+1168,
+"Steering complex projects"
+],
+[
+1266,
+"Managing difficult problems"
+],
+[
+1346,
+"Task scheduling"
+],
+[
+1440,
+"Cost and implementation"
+]
+],
+"duration": 1629,
+"published": "2026-11-11",
+"title": "What Will You Build With Coding Agents That Don’t Quit? | DevDay 2026",
+"track": {
+"chars": 24935,
+"kind": "manual",
+"lang": "en"
+},
+"views": 4517
+},
 "U6wb-zgYylk": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -5189,6 +9960,19 @@
 "title": "Introducing Cowork: Claude Code for the rest of your work",
 "track": null,
 "views": 969696
+},
+"UOfmD1fY-i8": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 221,
+"published": "2026-10-28",
+"title": "Building the future of legal work with AI | Legora CEO Max Junestrand",
+"track": {
+"chars": 3363,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 11781
 },
 "UPcy4gkhoGc": {
 "channel": "OpenAI",
@@ -5309,6 +10093,19 @@
 },
 "views": 81234
 },
+"UxOQ2qyY6Qo": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 161,
+"published": "2026-10-02",
+"title": "Accelerating No-Code Enterprise AI: Inside Simplismart’s NVIDIA Inception Journey",
+"track": {
+"chars": 2634,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 13498
+},
 "V04bm-3d6EQ": {
 "channel": "Google DeepMind",
 "chapters": [
@@ -5368,6 +10165,19 @@
 },
 "views": 37904
 },
+"V39_L7uh66M": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 113,
+"published": "2026-10-23",
+"title": "How AT&T is building AI-powered legal workflows with OpenAI",
+"track": {
+"chars": 1870,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 16325
+},
 "VF1JES8Sv5U": {
 "channel": "The Economist",
 "chapters": [
@@ -5414,6 +10224,76 @@
 "lang": "en-orig"
 },
 "views": 25199
+},
+"VZPAjGP3EH0": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction"
+],
+[
+56,
+"Demo to Production"
+],
+[
+170,
+"AI Journey"
+],
+[
+191,
+"Production Gap"
+],
+[
+217,
+"Framework Overview"
+],
+[
+269,
+"AI CoE"
+],
+[
+819,
+"Governance"
+],
+[
+1396,
+"AI Landing Zones"
+],
+[
+1920,
+"AU Security and Trust"
+],
+[
+2319,
+"AgentOps"
+],
+[
+2742,
+"Solution Optimization"
+],
+[
+3213,
+"Pulling it all together"
+],
+[
+3277,
+"Agent Architectures"
+],
+[
+3600,
+"Remember these three things"
+]
+],
+"duration": 3749,
+"published": "2026-11-11",
+"title": "Your Path to Production for Agents",
+"track": {
+"chars": 51271,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 4109
 },
 "VbqaL_eHhKY": {
 "channel": "Y Combinator",
@@ -5548,6 +10428,45 @@
 },
 "views": 524
 },
+"VsZpy3aFLeY": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 208,
+"published": "2026-10-21",
+"title": "Official Keynote Opening Video | NVIDIA GTC Berlin 2026",
+"track": {
+"chars": 843,
+"kind": "manual",
+"lang": "en"
+},
+"views": 28501
+},
+"VvJai6HGfyE": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 160,
+"published": "2026-10-21",
+"title": "From Prompt to Walking Robot With NVIDIA RTX Spark",
+"track": {
+"chars": 1538,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 319088
+},
+"VyowNv9wodk": {
+"channel": "Microsoft Developer",
+"chapters": [],
+"duration": 41,
+"published": "2026-09-30",
+"title": "Skill up on Copilot Studio Oct 8th!",
+"track": {
+"chars": 754,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2144
+},
 "W-HhMUe9hOg": {
 "channel": "OpenAI",
 "chapters": [],
@@ -5560,6 +10479,19 @@
 "lang": "en"
 },
 "views": 52488
+},
+"W3fUEVcaXwg": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 118,
+"published": "2026-10-23",
+"title": "How Nokia and NVIDIA Are Accelerating the Future of AI-Native Networks",
+"track": {
+"chars": 1311,
+"kind": "manual",
+"lang": "en"
+},
+"views": 28080
 },
 "WCRNR1Ve9s0": {
 "channel": "NVIDIA",
@@ -5574,6 +10506,45 @@
 },
 "views": 72767
 },
+"WFxgq6HWT0k": {
+"channel": "Meta",
+"chapters": [],
+"duration": 118,
+"published": "2026-10-23",
+"title": "The Future Is for Everyone: Sensing Art with AI Glasses",
+"track": {
+"chars": 1362,
+"kind": "manual",
+"lang": "en"
+},
+"views": 2517
+},
+"WGvsk0LIveU": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 147,
+"published": "2026-11-20",
+"title": "3 Tips to Save Money With ChatGPT",
+"track": {
+"chars": 3038,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 62819
+},
+"WSF86HC9WQU": {
+"channel": "Scale",
+"chapters": [],
+"duration": 38,
+"published": "2026-10-15",
+"title": "Scale Post-Training + NVIDIA Nemotron",
+"track": {
+"chars": 405,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1394
+},
 "WY_PHjGilVs": {
 "channel": "OpenAI",
 "chapters": [],
@@ -5586,6 +10557,19 @@
 "lang": "en-orig"
 },
 "views": 42472
+},
+"WZJYnB_Xme8": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 142,
+"published": "2026-12-07",
+"title": "How NTT DATA Builds Sovereign AI With NVIDIA",
+"track": {
+"chars": 1988,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 7330
 },
 "W_s_X_kj3vg": {
 "channel": "Microsoft Developer",
@@ -5742,6 +10726,147 @@
 },
 "views": 3866
 },
+"X7oI4Umt3DU": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Science fiction vs. science fact"
+],
+[
+272,
+"Engineering problem, or P(doom)"
+],
+[
+364,
+"What actually happened at Hugging Face"
+],
+[
+473,
+"Where \"10% in 10 years\" comes from"
+],
+[
+681,
+"The real risk: open weights in the wrong hands"
+],
+[
+1045,
+"Clark Barrett: when AI met automated reasoning"
+],
+[
+1235,
+"CSLib: proving code correct in Lean"
+],
+[
+1472,
+"From English spec to verified code in one click"
+],
+[
+1675,
+"Mykel Kochenderfer: how do we know a system is safe"
+],
+[
+1931,
+"Adaptive stress testing, from aircraft to LLMs"
+],
+[
+2217,
+"Verifying neural networks"
+],
+[
+2430,
+"Runtime monitoring and BetterBench"
+],
+[
+2633,
+"Panel: reacting to the past three weeks"
+],
+[
+2755,
+"An NTSB for AI"
+],
+[
+3138,
+"Is cybersecurity solvable in five years"
+],
+[
+3300,
+"If you were CISO of Bank of America"
+],
+[
+3786,
+"The Swiss cheese model"
+],
+[
+3943,
+"Audience Q&A"
+]
+],
+"duration": 5827,
+"published": "2026-10-17",
+"title": "AI Safety Fact vs. Fiction | YC Paper Club",
+"track": {
+"chars": 87505,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 42449
+},
+"XIuZWuY_MB0": {
+"channel": "Google DeepMind",
+"chapters": [
+[
+0,
+"Intro"
+],
+[
+35,
+"The rise of agentic AI and economic diffusion"
+],
+[
+244,
+"Productivity, growth, and Solow's paradox"
+],
+[
+352,
+"Impact on entry-level jobs and labor markets"
+],
+[
+663,
+"Economic scenarios for AGI disruption"
+],
+[
+1122,
+"Distribution, inequality, and policy"
+],
+[
+2332,
+"Radical abundance, scarcity, and a new premium"
+]
+],
+"duration": 3053,
+"published": "2026-12-03",
+"title": "AI, jobs and the future of the economy",
+"track": {
+"chars": 48869,
+"kind": "manual",
+"lang": "en-j3PyPqV-e1s"
+},
+"views": 378806
+},
+"XWYMvOFMacA": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 181,
+"published": "2026-10-27",
+"title": "AI in the UK: Drug Discovery, Robotics and AI Factories | NVIDIA",
+"track": {
+"chars": 1908,
+"kind": "manual",
+"lang": "en"
+},
+"views": 14615
+},
 "X_ZVSPcZhtw": {
 "channel": "Dwarkesh Patel",
 "chapters": [
@@ -5792,6 +10917,19 @@
 },
 "views": 186442
 },
+"XdaQWHbsG6g": {
+"channel": "Microsoft Developer",
+"chapters": [],
+"duration": 1335,
+"published": "2026-09-30",
+"title": "Welcome Aboard: Meet Your New Work Copilot | Microsoft 365 Copilot like you've never seen!",
+"track": {
+"chars": 20737,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1179
+},
 "XdtQbMXHDjQ": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -5818,6 +10956,94 @@
 },
 "views": 1184998
 },
+"XkKdbPhIvbY": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"The evolution of Codex"
+],
+[
+198,
+"Introducing new tools"
+],
+[
+230,
+"Codex Cloud and environments"
+],
+[
+463,
+"Networking and configuration"
+],
+[
+664,
+"Collaborative development"
+],
+[
+725,
+"Code review improvements"
+],
+[
+791,
+"Project planning with Space"
+],
+[
+870,
+"Proactivity with dots"
+],
+[
+969,
+"Dots vs. ChatGPT"
+],
+[
+1053,
+"Multi-interface accessibility"
+],
+[
+1196,
+"Conclusion and call to action"
+]
+],
+"duration": 1321,
+"published": "2026-10-07",
+"title": "Codex Has Left The Laptop | DevDay 2026",
+"track": {
+"chars": 19250,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 7153
+},
+"XpP1A9elAGU": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Meet the three builders"
+],
+[
+13,
+"Why these ideas?"
+],
+[
+35,
+"Watch the three projects in action"
+],
+[
+64,
+"Getting started without a perfect prompt"
+]
+],
+"duration": 100,
+"published": "2026-12-04",
+"title": "Build Something Real with ChatGPT Sites",
+"track": {
+"chars": 1737,
+"kind": "manual",
+"lang": "en"
+},
+"views": 26372
+},
 "XpXImenrSPI": {
 "channel": "Anthropic",
 "chapters": [],
@@ -5830,6 +11056,19 @@
 "lang": "en-orig"
 },
 "views": 39741
+},
+"Xt6HDJornW0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 98,
+"published": "2026-12-02",
+"title": "Meet your dot in ChatGPT | Michael",
+"track": {
+"chars": 1411,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 21180
 },
 "XuoqKYxDHVc": {
 "channel": "The Economist",
@@ -5893,6 +11132,91 @@
 },
 "views": 8528281
 },
+"XvJmQjf80-4": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to SQL 2025"
+],
+[
+122,
+"AI integration and RAG"
+],
+[
+506,
+"Engine performance features"
+],
+[
+727,
+"Developer tools and features"
+],
+[
+1041,
+"Sovereign cloud with Azure"
+],
+[
+1370,
+"Summary and resources"
+]
+],
+"duration": 1476,
+"published": "2026-10-20",
+"title": "SQL Server 2025: AI-Ready Wherever You Run It",
+"track": {
+"chars": 28113,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2120
+},
+"Y0TCFh57s2A": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"How plugins work with Sites"
+],
+[
+39,
+"Build a dashboard with connected tools"
+],
+[
+87,
+"Schedule dashboard updates"
+],
+[
+121,
+"A visitor’s Slack connection"
+],
+[
+159,
+"Gmail drafts from a template"
+]
+],
+"duration": 196,
+"published": "2026-12-04",
+"title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+"track": {
+"chars": 3249,
+"kind": "manual",
+"lang": "en"
+},
+"views": 7044
+},
+"Y39uub4n0LA": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 102,
+"published": "2026-10-21",
+"title": "How Lila Sciences’ AI and Automated Labs Help Scientists Discover New Medicines Faster",
+"track": {
+"chars": 1165,
+"kind": "manual",
+"lang": "en"
+},
+"views": 15379
+},
 "Y9Wz2PV404E": {
 "channel": "Anthropic",
 "chapters": [],
@@ -5905,6 +11229,85 @@
 "lang": "en-orig"
 },
 "views": 848260
+},
+"YBcc-ozb5y4": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 173,
+"published": "2026-12-01",
+"title": "Official Opening Video | NVIDIA GTC Washington, D.C. 2026",
+"track": {
+"chars": 1590,
+"kind": "manual",
+"lang": "en"
+},
+"views": 116956
+},
+"YCxvQFoITdo": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"<Untitled Chapter 1>"
+],
+[
+22,
+"SQL has vectors! But there's more"
+],
+[
+56,
+"Making REST calls from Microsoft SQL"
+],
+[
+75,
+"Make REST calls to models and return / process results with SQL"
+],
+[
+128,
+"Demo"
+],
+[
+155,
+"Building the prompt"
+],
+[
+188,
+"Using ledger to have an immutable log"
+],
+[
+220,
+"Tips and tricks for building this"
+],
+[
+248,
+"The content safety and moderation with the gateway"
+],
+[
+285,
+"Using Foundry SDK with SQL"
+],
+[
+320,
+"Using the gateway to prevent prompt injection"
+],
+[
+360,
+"Expose Foundry application from Microsoft Teams"
+],
+[
+410,
+"More secure, less data movement"
+]
+],
+"duration": 454,
+"published": "2026-09-24",
+"title": "Agentic RAG and chat completion in the Microsoft SQL engine | Data Exposed",
+"track": {
+"chars": 9407,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 4961
 },
 "YFjfBk8HI5o": {
 "channel": "Lex Fridman",
@@ -6039,6 +11442,19 @@
 "track": null,
 "views": 129174
 },
+"YmxpxJZvm4M": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 2076,
+"published": "2026-11-12",
+"title": "Cyber at the Frontier: Introducing Daybreak Red Team & Daybreak Defense Factory",
+"track": {
+"chars": 36791,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 61187
+},
 "Ywgx2AqcdM8": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -6052,6 +11468,15 @@
 },
 "views": 7261
 },
+"Z9k5oI3Paoc": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 49,
+"published": "2026-11-10",
+"title": "Introducing Businesses in ChatGPT in beta",
+"track": null,
+"views": 296651
+},
 "ZAVVfZ_mwnw": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -6064,6 +11489,170 @@
 "lang": "en"
 },
 "views": 16839
+},
+"ZAzWPE9CItg": {
+"channel": "Lex Fridman",
+"chapters": [
+[
+0,
+"Introduction"
+],
+[
+116,
+"Crisis moment in mathematics"
+],
+[
+613,
+"Will AI \"solve\" mathematics?"
+],
+[
+1584,
+"Can AI create new math?"
+],
+[
+3956,
+"Riemann hypothesis"
+],
+[
+5389,
+"Navier-Stokes"
+],
+[
+6945,
+"How nature computes"
+],
+[
+7479,
+"Unique Games Conjecture and complexity theory"
+],
+[
+8371,
+"How mathematicians think"
+],
+[
+9188,
+"Is math invented or discovered?"
+],
+[
+9556,
+"Can AI solve P vs NP?"
+],
+[
+10171,
+"Why LLMs work so well"
+],
+[
+11037,
+"Problems AI can't solve yet"
+],
+[
+11307,
+"Grigori Perelman"
+],
+[
+11865,
+"Advice for young people"
+]
+],
+"duration": 12867,
+"published": "2026-10-26",
+"title": "AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory | Lex Fridman Podcast #503",
+"track": {
+"chars": 213446,
+"kind": "manual",
+"lang": "en"
+},
+"views": 1953781
+},
+"ZIpm-0RczCk": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 162,
+"published": "2026-11-17",
+"title": "How Revolut’s lean teams take on bigger challenges with OpenAI",
+"track": {
+"chars": 2396,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 18419
+},
+"ZTxzWJeGFAA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 76,
+"published": "2026-11-10",
+"title": "How CodeRabbit uses OpenAI to review AI-generated code",
+"track": {
+"chars": 1322,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 13915
+},
+"ZcDFZzsp3_Y": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 154,
+"published": "2026-10-07",
+"title": "Build custom site annotations with ChatGPT",
+"track": {
+"chars": 2589,
+"kind": "manual",
+"lang": "en"
+},
+"views": 52789
+},
+"_2VmshgnBWQ": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 132,
+"published": "2026-12-01",
+"title": "Super Agents Put Enterprise Expertise to Work With NVIDIA Agent Toolkit",
+"track": {
+"chars": 1866,
+"kind": "manual",
+"lang": "en"
+},
+"views": 9180
+},
+"_4aXTGiiCp0": {
+"channel": "The Economist",
+"chapters": [
+[
+0,
+"Why Jensen Huang resigned from Nvidia"
+],
+[
+62,
+"How has Nvidia’s stock price reacted?"
+],
+[
+99,
+"Could turmoil at Nvidia pop the “AI bubble”?"
+],
+[
+163,
+"How will Nvidia function without its CEO?"
+],
+[
+264,
+"The geopolitical impact: Jensen Huang, Donald Trump and China"
+],
+[
+330,
+"AI’s key-person risk: are tech bosses indispensable?"
+]
+],
+"duration": 542,
+"published": "2026-11-12",
+"title": "Jensen Huang resigns as Nvidia CEO: what it means for the “AI bubble” | The Economist",
+"track": {
+"chars": 9705,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 288094
 },
 "_6jZlnRsXXQ": {
 "channel": "Google DeepMind",
@@ -6208,6 +11797,40 @@
 },
 "views": 3703
 },
+"_ilyEipQSSA": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Client delegation"
+],
+[
+37,
+"Sideband connection"
+],
+[
+55,
+"Handling delegation requests"
+],
+[
+80,
+"Sending updates to GPT-Live"
+],
+[
+119,
+"Reviewing backend results"
+]
+],
+"duration": 136,
+"published": "2026-12-04",
+"title": "Client delegation",
+"track": {
+"chars": 2220,
+"kind": "manual",
+"lang": "en"
+},
+"views": 15451
+},
 "_jjSS0qGFbI": {
 "channel": "Anthropic",
 "chapters": [
@@ -6246,6 +11869,36 @@
 },
 "views": 381718
 },
+"_nmlHbSB8kM": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"The right metric for cost"
+],
+[
+287,
+"Right-sizing your model"
+],
+[
+547,
+"Levers for cost efficiency"
+],
+[
+1014,
+"Optimizing prompt caching"
+]
+],
+"duration": 1384,
+"published": "2026-10-07",
+"title": "Stop Overpaying for Intelligence | DevDay 2026",
+"track": {
+"chars": 22234,
+"kind": "manual",
+"lang": "en"
+},
+"views": 7368
+},
 "_pE2eqmCHr0": {
 "channel": "Microsoft Developer",
 "chapters": [
@@ -6275,6 +11928,19 @@
 "lang": "en-orig"
 },
 "views": 2101
+},
+"_tsiWjmWEZ8": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 75,
+"published": "2026-10-16",
+"title": "NVIDIA RTX Spark | A New Beginning for Windows PCs",
+"track": {
+"chars": 323,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3014821
 },
 "_xKFJG3FTXo": {
 "channel": "Microsoft Developer",
@@ -6347,6 +12013,82 @@
 },
 "views": 11883
 },
+"a4wrmRXyxlE": {
+"channel": "The Economist",
+"chapters": [
+[
+0,
+"Can China and America collaborate on AI?"
+],
+[
+78,
+"How Beijing and Washington see the AI extinction risk"
+],
+[
+228,
+"The gap between technologists and policymakers"
+],
+[
+291,
+"Can talks succeed while both sides want to win the race?"
+],
+[
+429,
+"Will it take an AI disaster for the US and China to talk?"
+]
+],
+"duration": 506,
+"published": "2026-10-01",
+"title": "Kevin Rudd on the real risk of China and America’s AI race | The Economist",
+"track": {
+"chars": 8145,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 238539
+},
+"a75xDflRooI": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"The defender's window"
+],
+[
+80,
+"Leveraging Daybreak"
+],
+[
+195,
+"Building team trust"
+],
+[
+326,
+"Accelerating security"
+],
+[
+436,
+"Foundational security"
+],
+[
+518,
+"Lessons from adoption"
+],
+[
+627,
+"Future scaling"
+]
+],
+"duration": 793,
+"published": "2026-09-29",
+"title": "The Defender's Window at enterprise scale with Standard Chartered",
+"track": {
+"chars": 13631,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 20091
+},
 "a7e_3ThX4nY": {
 "channel": "Microsoft",
 "chapters": [],
@@ -6355,6 +12097,78 @@
 "title": "Introducing MAI-Transcribe-1.5 | Microsoft AI Models",
 "track": null,
 "views": 3282
+},
+"aAbtjH0-oQQ": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"Chris Wright and Linux’s enterprise journey"
+],
+[
+148,
+"Defense in depth for AI agents"
+],
+[
+244,
+"OpenShell and open collaboration"
+],
+[
+398,
+"AI security as an engineering problem"
+],
+[
+583,
+"How governance helps teams move faster"
+],
+[
+645,
+"Why transparency matters for security"
+],
+[
+683,
+"Using AI to find vulnerabilities"
+],
+[
+786,
+"Giving agents clear limits"
+]
+],
+"duration": 907,
+"published": "2026-11-24",
+"title": "Why Transparency Matters for AI Security",
+"track": {
+"chars": 14768,
+"kind": "manual",
+"lang": "en"
+},
+"views": 18221
+},
+"aDTPTwnrRyA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 1380,
+"published": "2026-10-07",
+"title": "From Single Player to Multiplayer with Codex | DevDay 2026",
+"track": {
+"chars": 24428,
+"kind": "manual",
+"lang": "en"
+},
+"views": 8425
+},
+"aNMZjoPGPOg": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 63,
+"published": "2026-10-26",
+"title": "Hebbia on Astra: Better research, better presentations | OpenAI",
+"track": {
+"chars": 871,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 14410
 },
 "aSY_vFFmkW0": {
 "channel": "Google DeepMind",
@@ -6440,6 +12254,61 @@
 },
 "views": 384372
 },
+"aW-ehZLLXQY": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 179,
+"published": "2026-12-01",
+"title": "NVIDIA Foundational Technology Montage | GTC Washington, D.C. 2026 Edition",
+"track": null,
+"views": 31036
+},
+"aWIz5oQiEfg": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to AI in SharePoint"
+],
+[
+144,
+"Understanding SharePoint skills"
+],
+[
+190,
+"Everyday work scenario demo"
+],
+[
+315,
+"Team scale workflow demo"
+],
+[
+427,
+"Business process transformation"
+],
+[
+859,
+"Creating and tuning custom skills"
+],
+[
+1038,
+"Governance and scoping"
+],
+[
+1134,
+"Automated reporting and summary"
+]
+],
+"duration": 1380,
+"published": "2026-09-30",
+"title": "🛬 The Home Airport for Copilot and Agents | Why your Agents and Copilot love SharePoint",
+"track": {
+"chars": 24217,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1120
+},
 "amnhF6BwzZQ": {
 "channel": "Google",
 "chapters": [
@@ -6481,6 +12350,78 @@
 "lang": "en"
 },
 "views": 55421
+},
+"b7l_Dhe1h8M": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"The evolution of AI agents"
+],
+[
+104,
+"Designing a managed service"
+],
+[
+274,
+"Core engineering challenges"
+],
+[
+430,
+"Visibility and control"
+],
+[
+572,
+"Scaling reliable operations"
+],
+[
+688,
+"Demo: Flight rebooking"
+],
+[
+826,
+"Code walkthrough and results"
+],
+[
+1038,
+"Real-world use cases"
+],
+[
+1120,
+"Expanding development scope"
+]
+],
+"duration": 1184,
+"published": "2026-11-11",
+"title": "Harness-as-a-Service: Building with the Agents API | DevDay 2026",
+"track": {
+"chars": 19705,
+"kind": "manual",
+"lang": "en"
+},
+"views": 21861
+},
+"bGiFYYrmnAg": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 60,
+"published": "2026-11-24",
+"title": "School Day | Make A Day Do Anything with ChatGPT",
+"track": {
+"chars": 1098,
+"kind": "manual",
+"lang": "en"
+},
+"views": 15032
+},
+"bJldMYfRvMQ": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 35,
+"published": "2026-11-05",
+"title": "Introducing ChatGPT Images 2.6",
+"track": null,
+"views": 164164
 },
 "bNrbxCvFrKA": {
 "channel": "Google DeepMind",
@@ -6537,6 +12478,56 @@
 "lang": "en"
 },
 "views": 892960
+},
+"bQ3-pXCpCTg": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to Qodo"
+],
+[
+93,
+"Swarm and flow engineering"
+],
+[
+144,
+"Intelligence versus wisdom"
+],
+[
+201,
+"Identifying code issues"
+],
+[
+315,
+"Building agentic swarms"
+],
+[
+442,
+"Measuring review outcomes"
+],
+[
+554,
+"Managing conflicts and bugs"
+],
+[
+713,
+"Leveraging tribal knowledge"
+],
+[
+835,
+"Future of task management"
+]
+],
+"duration": 1115,
+"published": "2026-10-07",
+"title": "Qodo - The Last Human Code Review | DevDay 2026",
+"track": {
+"chars": 16287,
+"kind": "manual",
+"lang": "en"
+},
+"views": 2907
 },
 "bQnY_0_ZD60": {
 "channel": "Tesla",
@@ -6598,6 +12589,128 @@
 "lang": "en-orig"
 },
 "views": 175188
+},
+"bwqC8oDKNA8": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to AI travel app"
+],
+[
+66,
+"The need for integrated data"
+],
+[
+175,
+"Azure Cosmos DB architecture"
+],
+[
+234,
+"Demonstrating hybrid search"
+],
+[
+313,
+"Bridging search and action"
+],
+[
+352,
+"Future AI memory roadmap"
+]
+],
+"duration": 388,
+"published": "2026-10-22",
+"title": "Code with Cosmos: Building AI Applications with Azure Cosmos DB",
+"track": {
+"chars": 6137,
+"kind": "manual",
+"lang": "en"
+},
+"views": 1010464
+},
+"c-TtEKSMoBM": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Connect Agents to Enterprise Context"
+],
+[
+69,
+"Explore Web IQ"
+],
+[
+105,
+"Ground Responses with Foundry IQ"
+],
+[
+171,
+"Connect Data with Fabric IQ"
+]
+],
+"duration": 188,
+"published": "2026-10-08",
+"title": "When my agent is slow or wrong, where do I even look?",
+"track": {
+"chars": 3511,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3276
+},
+"c9Xh7BMkBQE": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Connect Agents to Enterprise Context"
+],
+[
+69,
+"Explore Web IQ"
+],
+[
+105,
+"Ground Responses with Foundry IQ"
+],
+[
+171,
+"Connect Data with Fabric IQ"
+],
+[
+237,
+"Query Semantic Models and Ontologies"
+],
+[
+273,
+"Take Actions with Work IQ"
+],
+[
+338,
+"Give the Agent Its Own Identity"
+],
+[
+371,
+"Automate Supply Escalations"
+],
+[
+438,
+"Manage Agents with Agent 365"
+],
+[
+502,
+"Add Teams Messaging Support"
+]
+],
+"duration": 535,
+"published": "2026-10-06",
+"title": "Your Agent Is Only as Smart as Its Context",
+"track": {
+"chars": 7925,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 6195
 },
 "cRZNwgvcWUg": {
 "channel": "Y Combinator",
@@ -6686,6 +12799,19 @@
 },
 "views": 56435
 },
+"c_D02NbFzhk": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 163,
+"published": "2026-12-01",
+"title": "Secure AI Agents in Your Private Network | Self Hosted Claude Managed Agents + OpenShell",
+"track": {
+"chars": 2287,
+"kind": "manual",
+"lang": "en"
+},
+"views": 5605
+},
 "cazd1z4Eseo": {
 "channel": "Microsoft",
 "chapters": [
@@ -6753,6 +12879,19 @@
 },
 "views": 30815
 },
+"cflbzHRvGvg": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 66,
+"published": "2026-10-27",
+"title": "From Ideas to Prototypes with Codex | Shopify’s Mikhail Parakhin",
+"track": {
+"chars": 1047,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 11211
+},
 "cr61seCie_c": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -6765,6 +12904,19 @@
 "lang": "en"
 },
 "views": 15053
+},
+"crEHJon4iD4": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 60,
+"published": "2026-10-26",
+"title": "How Sullivan & Cromwell builds legal tools with Codex | OpenAI",
+"track": {
+"chars": 932,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 12456
 },
 "d645NfL0W_g": {
 "channel": "HumanRobot",
@@ -6813,6 +12965,65 @@
 "lang": "en-orig"
 },
 "views": 28278
+},
+"dmbT2IHpOKU": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 163,
+"published": "2026-10-26",
+"title": "AI in France: From NVIDIA’s First Chip to AI Factories | NVIDIA",
+"track": {
+"chars": 1664,
+"kind": "manual",
+"lang": "en"
+},
+"views": 16637
+},
+"dncQfIPKOZA": {
+"channel": "Scale",
+"chapters": [
+[
+0,
+"Government AI strategy"
+],
+[
+108,
+"Foundations for innovation"
+],
+[
+228,
+"Fostering AI culture"
+],
+[
+314,
+"Sovereign AI definitions"
+],
+[
+466,
+"Pillars of implementation"
+],
+[
+603,
+"Skill building and adoption"
+],
+[
+710,
+"Ecosystem and partnerships"
+],
+[
+834,
+"Future AI vision"
+]
+],
+"duration": 1026,
+"published": "2026-10-01",
+"title": "How Qatar Is Designing Its National AI Infrastructure",
+"track": {
+"chars": 16962,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1393
 },
 "dtNlpZI86Dk": {
 "channel": "OpenAI",
@@ -6883,6 +13094,74 @@
 },
 "views": 208243
 },
+"eK-7atguOB8": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to database agents"
+],
+[
+99,
+"The operating loop model"
+],
+[
+240,
+"Configuring the database agent"
+],
+[
+430,
+"Troubleshooting with the agent"
+],
+[
+669,
+"Estate-wide diagnostics"
+],
+[
+840,
+"Roadmap and future vision"
+],
+[
+905,
+"Compound intelligence benefits"
+]
+],
+"duration": 994,
+"published": "2026-10-20",
+"title": "Database Agents: A New Way to Manage Databases in Fabric",
+"track": {
+"chars": 16930,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2034
+},
+"eNuyyBJwOEw": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Why root cause analysis takes days in manufacturing"
+],
+[
+68,
+"How agentic AI speeds up root cause analysis"
+],
+[
+131,
+"How an AI agent ranks likely causes for engineers"
+]
+],
+"duration": 186,
+"published": "2026-10-22",
+"title": "Find Root Causes Faster with AI (Part 1)",
+"track": {
+"chars": 2828,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2123
+},
 "eV1Z2xQZGvA": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -6930,6 +13209,166 @@
 },
 "views": 3705
 },
+"enPbh_A5F7E": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"The power of community"
+],
+[
+33,
+"Codex Ambassador program"
+],
+[
+104,
+"Memorable community events"
+],
+[
+220,
+"Becoming an ambassador"
+]
+],
+"duration": 338,
+"published": "2026-10-09",
+"title": "Building the Codex community",
+"track": {
+"chars": 4742,
+"kind": "manual",
+"lang": "en"
+},
+"views": 20959
+},
+"eojywvxqoLc": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"How the design process has changed"
+],
+[
+205,
+"Inside Shopify's product design studio"
+],
+[
+358,
+"Molly, the Brooklyn studio"
+],
+[
+538,
+"The Collins bookshelf"
+],
+[
+711,
+"Toby's mandate: the future needs to be designed"
+],
+[
+804,
+"How the studio works inside Shopify"
+],
+[
+932,
+"Sidekick suggestions and the new admin"
+],
+[
+1107,
+"Designers who build"
+],
+[
+1318,
+"Rebuilding grass as a shader"
+],
+[
+1428,
+"The topographic map insight"
+],
+[
+1576,
+"Dialkit: exposing the variables"
+],
+[
+1725,
+"Advice for founders and designers"
+],
+[
+1864,
+"Website review 1: Endstack"
+],
+[
+1992,
+"One primary goal per page"
+],
+[
+2102,
+"Website review 2: SkillSync"
+],
+[
+2203,
+"The problem with tabs"
+],
+[
+2305,
+"AI illustrations that add nothing"
+],
+[
+2449,
+"Website review 3: Instaplay"
+],
+[
+2584,
+"Show the games, not the thumbnails"
+],
+[
+2734,
+"Website review 4: Mintlify"
+],
+[
+2845,
+"Social proof, and when less is more"
+],
+[
+2975,
+"Homepage sections as chapters"
+],
+[
+3102,
+"Website review 5: Knowlify"
+],
+[
+3242,
+"Let people explore the work"
+],
+[
+3366,
+"Scroll jacking"
+],
+[
+3514,
+"Website review 6: Instinct Space"
+],
+[
+3642,
+"Launch, cruise, land"
+],
+[
+3762,
+"The technology page"
+],
+[
+3856,
+"Blossom Carousel"
+]
+],
+"duration": 3944,
+"published": "2026-10-26",
+"title": "The New Full-Stack Designer",
+"track": {
+"chars": 77736,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 171190
+},
 "euED8JRunBA": {
 "channel": "OpenAI",
 "chapters": [],
@@ -6955,6 +13394,32 @@
 "lang": "en-GB"
 },
 "views": 88772
+},
+"fHEIw5CcN5U": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Travel planning with Dot"
+],
+[
+247,
+"Optimizing feedback workflows"
+],
+[
+465,
+"Addressing market inquiries"
+]
+],
+"duration": 550,
+"published": "2026-10-01",
+"title": "The dots demo, take two | OpenAI DevDay 2026",
+"track": {
+"chars": 7098,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 609993
 },
 "fOxC44g8vig": {
 "channel": "Anthropic",
@@ -7015,6 +13480,19 @@
 },
 "views": 17565
 },
+"ftkic7Tdpcg": {
+"channel": "Google DeepMind",
+"chapters": [],
+"duration": 128,
+"published": "2026-10-13",
+"title": "Using Gemini 4 Argon to protect against Cyber attackers",
+"track": {
+"chars": 2043,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 1054085
+},
 "gF2RMvXput8": {
 "channel": "Microsoft Developer",
 "chapters": [
@@ -7074,6 +13552,69 @@
 },
 "views": 36137
 },
+"gNIYsfPpNNA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 73,
+"published": "2026-12-02",
+"title": "How Clay helps sales teams win with Codex and ChatGPT",
+"track": {
+"chars": 1192,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 12370
+},
+"gUQN7juxvVI": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"AI security landscape"
+],
+[
+133,
+"The defense factory concept"
+],
+[
+263,
+"CLI building blocks"
+],
+[
+323,
+"Contextualizing security scans"
+],
+[
+547,
+"Enriching scan findings"
+],
+[
+762,
+"Patch generation and verification"
+],
+[
+901,
+"Integrating into SDLC"
+],
+[
+1023,
+"Scaling and future outlook"
+],
+[
+1127,
+"Codex security cloud demo"
+]
+],
+"duration": 1270,
+"published": "2026-11-11",
+"title": "Codex Security: From Vulnerability to Verified Fix | DevDay 2026",
+"track": {
+"chars": 17709,
+"kind": "manual",
+"lang": "en"
+},
+"views": 1293
+},
 "gatpk6BhN5w": {
 "channel": "Meta",
 "chapters": [],
@@ -7113,6 +13654,158 @@
 },
 "views": 22852742
 },
+"hAASMPKkaXA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 138,
+"published": "2026-11-17",
+"title": "Making seven years of design documentation AI-readable in a day | Revolut’s Dmytro Pavlov",
+"track": {
+"chars": 1564,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 18579
+},
+"hAIsY_z8Z28": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 66,
+"published": "2026-12-03",
+"title": "How Intuit uses OpenAI to investigate security gaps with NightFalcon",
+"track": {
+"chars": 1316,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 11290
+},
+"hJOwOkLHRN0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 65,
+"published": "2026-11-06",
+"title": "LifeVal: Measuring AI progress on the tasks that matter in everyday life.",
+"track": {
+"chars": 1314,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 48524
+},
+"hUhr0JiVZZs": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 407,
+"published": "2026-11-11",
+"title": "How to run your first Codex Security scan",
+"track": {
+"chars": 6180,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 46396
+},
+"hW6feo19LXo": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Managing AI Agent Components"
+],
+[
+65,
+"What Is Foundry Toolbox?"
+],
+[
+99,
+"Create a Centralized Toolbox"
+],
+[
+132,
+"Add MCP and Web Tools"
+],
+[
+166,
+"Configure Guardrails and Skills"
+],
+[
+200,
+"Publish the Toolbox"
+],
+[
+231,
+"Connect the Toolbox to Code"
+],
+[
+265,
+"Centralized Governance and Management"
+]
+],
+"duration": 306,
+"published": "2026-09-29",
+"title": "Tools your agent can actually trust",
+"track": {
+"chars": 4221,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2736
+},
+"ha-gDrDm8Es": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"Introduction and welcome"
+],
+[
+80,
+"AI for intelligent cities"
+],
+[
+271,
+"Digital twins for planning"
+],
+[
+356,
+"Simulation in urban planning"
+],
+[
+408,
+"Vision AI and city operations"
+],
+[
+532,
+"AI agents for citizens"
+],
+[
+637,
+"Control and scaling strategies"
+],
+[
+754,
+"The AI infrastructure cake"
+],
+[
+914,
+"Building AI ecosystems"
+],
+[
+1064,
+"Closing thoughts and wrap-up"
+]
+],
+"duration": 1113,
+"published": "2026-11-14",
+"title": "From AI Factories to Intelligent Cities",
+"track": {
+"chars": 15686,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 23245
+},
 "hbnhMKckxTE": {
 "channel": "Microsoft",
 "chapters": [],
@@ -7125,6 +13818,19 @@
 "lang": "en"
 },
 "views": 73324
+},
+"hgX1hgyWD4g": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 54,
+"published": "2026-10-23",
+"title": "How Realpage. builds AI training with ChatGPT Work",
+"track": {
+"chars": 686,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 17320
 },
 "hjXi7b01s2c": {
 "channel": "OpenAI",
@@ -7178,6 +13884,32 @@
 },
 "views": 43162
 },
+"hwKct_1ilEQ": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 170,
+"published": "2026-11-25",
+"title": "Getting started with Finances in ChatGPT",
+"track": {
+"chars": 3527,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 48253
+},
+"i8IZfeuQypc": {
+"channel": "Microsoft",
+"chapters": [],
+"duration": 116,
+"published": "2026-10-20",
+"title": "How agentic discovery can help the construction industry reduce its carbon footprint",
+"track": {
+"chars": 1566,
+"kind": "manual",
+"lang": "en"
+},
+"views": 1869
+},
 "i9U_b-8KKno": {
 "channel": "Anthropic",
 "chapters": [
@@ -7207,6 +13939,19 @@
 "lang": "en-orig"
 },
 "views": 7776
+},
+"iC6H8KOQTFU": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 142,
+"published": "2026-11-13",
+"title": "Meet the Startup: Prima Mente, an AI Biology Company",
+"track": {
+"chars": 2435,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 24454
 },
 "iF5IWjOWcA4": {
 "channel": "Anthropic",
@@ -7308,6 +14053,60 @@
 },
 "views": 18852
 },
+"iTiKeH3FDoQ": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Intro"
+],
+[
+32,
+"Choose the Right AI Model"
+],
+[
+70,
+"Filter Models by Capabilities"
+],
+[
+135,
+"Compare Deployment Options"
+],
+[
+200,
+"Fine-Tuning and Model Availability"
+],
+[
+270,
+"Understand Model Benchmarks"
+],
+[
+337,
+"Configure Model Deployment"
+],
+[
+401,
+"Evaluate Latency, Tokens, and Quality"
+],
+[
+467,
+"Compare Model Costs"
+],
+[
+534,
+"Manage Quotas and Optimize Models"
+]
+],
+"duration": 573,
+"published": "2026-09-23",
+"title": "Stop guessing which model your agent needs",
+"track": {
+"chars": 7373,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3110
+},
 "iWsKSxyfRIA": {
 "channel": "NVIDIA",
 "chapters": [
@@ -7342,6 +14141,108 @@
 },
 "views": 3075
 },
+"iXWSYlAX5Lg": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Tyler Shultz’s Theranos Story"
+],
+[
+113,
+"Meeting Elizabeth Holmes"
+],
+[
+264,
+"The First Red Flags"
+],
+[
+483,
+"Theranos Launch Day"
+],
+[
+680,
+"Inside the Theranos Lab"
+],
+[
+993,
+"How Theranos Built a Culture of Fear"
+],
+[
+1444,
+"What the Technology Couldn’t Do"
+],
+[
+1663,
+"The Syphilis Test That Changed Everything"
+],
+[
+1916,
+"Raising Concerns With Elizabeth"
+],
+[
+2092,
+"Resigning From Theranos"
+],
+[
+3113,
+"How Elizabeth Holmes Sold the Story"
+],
+[
+4709,
+"Erika Cheung Speaks Up"
+],
+[
+4877,
+"Trying to Convince George Shultz"
+],
+[
+5803,
+"The Wall Street Journal Comes Calling"
+],
+[
+6274,
+"Becoming a Source"
+],
+[
+6401,
+"Theranos Goes Into Attack Mode"
+],
+[
+6730,
+"The Ambush at His Grandfather’s House"
+],
+[
+8165,
+"500,000 in Legal Fees and Private Investigators"
+],
+[
+8566,
+"Hitting the Lowest Point"
+],
+[
+9041,
+"The Wall Street Journal Story Finally Breaks"
+],
+[
+9421,
+"Going on the Record"
+],
+[
+9920,
+"Life After Theranos"
+]
+],
+"duration": 10576,
+"published": "2026-11-11",
+"title": "The Whistleblower Who Took on Theranos",
+"track": {
+"chars": 187878,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 96129
+},
 "iZE2r-Vx5b8": {
 "channel": "OpenAI",
 "chapters": [],
@@ -7368,6 +14269,32 @@
 },
 "views": 6430
 },
+"ikNf7eW8CHk": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 46,
+"published": "2026-11-19",
+"title": "Meet Brian and Beast, the dots at work at Holiday Extras",
+"track": {
+"chars": 889,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 14462
+},
+"ilG7LPrngkI": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 46,
+"published": "2026-10-27",
+"title": "AI for Detection and Response | Cloudflare’s Mark Anderson",
+"track": {
+"chars": 670,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 8687
+},
 "imPtIEAEHSU": {
 "channel": "OpenAI",
 "chapters": [],
@@ -7376,6 +14303,58 @@
 "title": "Sketch with ChatGPT Images 2.5",
 "track": null,
 "views": 81257
+},
+"inrYeej3Big": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 86,
+"published": "2026-10-26",
+"title": "Higgsfield takes AI video from 1 minute to over 10",
+"track": {
+"chars": 1156,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 62838
+},
+"iuVLXY4x9ic": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Cascaded voice systems"
+],
+[
+81,
+"Realtime voice models"
+],
+[
+140,
+"GPT-Live"
+]
+],
+"duration": 245,
+"published": "2026-12-04",
+"title": "Evolution of voice agents",
+"track": {
+"chars": 4139,
+"kind": "manual",
+"lang": "en"
+},
+"views": 155985
+},
+"iy0dhn8XQgA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 60,
+"published": "2026-12-02",
+"title": "Meet your dot in ChatGPT | Keith",
+"track": {
+"chars": 909,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 32025
 },
 "iyCUbhpRzvY": {
 "channel": "Scale",
@@ -7465,6 +14444,44 @@
 "lang": "en-orig"
 },
 "views": 969
+},
+"jDxKzlGLCas": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to GPT Live"
+],
+[
+95,
+"Model personality and turns"
+],
+[
+379,
+"Steerability and prompting"
+],
+[
+473,
+"Delegation and architecture"
+],
+[
+839,
+"Client vs. response modes"
+],
+[
+1038,
+"Turnless benefits and closure"
+]
+],
+"duration": 1358,
+"published": "2026-11-11",
+"title": "Building with GPT-Live and Image Generation | DevDay 2026",
+"track": {
+"chars": 19229,
+"kind": "manual",
+"lang": "en"
+},
+"views": 12149
 },
 "jHEEaQJxJyo": {
 "channel": "Google",
@@ -7579,6 +14596,137 @@
 },
 "views": 156231
 },
+"kVrbqGu1NQM": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"The Pivot That Became Ollama"
+],
+[
+187,
+"Betting on Open Source AI"
+],
+[
+367,
+"10 Million Developers, 16 People"
+],
+[
+590,
+"From Hardware Engineer to Founder"
+],
+[
+818,
+"Why Silicon Valley Matters"
+],
+[
+1036,
+"Taiwan’s Hardware Advantage"
+],
+[
+1224,
+"The Opportunity in Local AI"
+]
+],
+"duration": 1431,
+"published": "2026-12-08",
+"title": "How Ollama Stays Lean While Serving 10 Million Developers",
+"track": {
+"chars": 21463,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 8213
+},
+"kaOI6ibSMwo": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to fuzzy matching"
+],
+[
+90,
+"Use cases for fuzzy matching"
+],
+[
+255,
+"Phonetic matching in SQL"
+],
+[
+301,
+"Algorithms for string comparison"
+],
+[
+534,
+"When to use specific algorithms"
+],
+[
+627,
+"Technical demo and implementations"
+],
+[
+948,
+"Complex search scenarios"
+],
+[
+1040,
+"Summary and best practices"
+]
+],
+"duration": 1124,
+"published": "2026-11-12",
+"title": "Build smarter search without AI: Fuzzy matching for applications | Data Exposed",
+"track": {
+"chars": 15726,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3979
+},
+"kfGYU_-SuaE": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 103,
+"published": "2026-11-25",
+"title": "School Day | Make a day do anything with ChatGPT  (Official)",
+"track": {
+"chars": 1430,
+"kind": "manual",
+"lang": "en"
+},
+"views": 37294
+},
+"ktdbUIZKeSE": {
+"channel": "Google",
+"chapters": [
+[
+0,
+"<Untitled Chapter 1>"
+],
+[
+10,
+"How do we cool AI chips in space?"
+],
+[
+65,
+"How do heat pipes and fluid loops move heat to radiators?"
+],
+[
+86,
+"How do thermal vacuum chambers simulate space on Earth?"
+]
+],
+"duration": 132,
+"published": "2026-09-30",
+"title": "Making sure AI chips don’t overheat in space",
+"track": {
+"chars": 2326,
+"kind": "manual",
+"lang": "en"
+},
+"views": 129632
+},
 "kuGjypoJKwk": {
 "channel": "OpenAI",
 "chapters": [],
@@ -7591,6 +14739,77 @@
 "lang": "en-orig"
 },
 "views": 510852
+},
+"l16Gw7oVLNQ": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 81,
+"published": "2026-10-22",
+"title": "Uber rolls out ChatGPT Work to 30,000+ employees",
+"track": {
+"chars": 1548,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 28316
+},
+"l37ZnSjKRxo": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Build an AI Game Concierge"
+],
+[
+69,
+"Define the Agent’s Trust Boundary"
+],
+[
+102,
+"Plan with GitHub Copilot CLI"
+],
+[
+137,
+"Create Microsoft Foundry Resources"
+],
+[
+168,
+"Select and Deploy a Model"
+],
+[
+234,
+"Build the Hosted Agent"
+],
+[
+299,
+"Evaluate and Improve Responses"
+],
+[
+333,
+"Deploy the Agent to Foundry"
+],
+[
+367,
+"Build a Secure Functions Proxy"
+],
+[
+400,
+"Add the Website Chat Widget"
+],
+[
+434,
+"Review the Complete Solution"
+]
+],
+"duration": 477,
+"published": "2026-10-14",
+"title": "Ship an AI agent without leaving your terminal",
+"track": {
+"chars": 6412,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 5576
 },
 "l5Wpm4o6k1A": {
 "channel": "Google DeepMind",
@@ -7727,6 +14946,19 @@
 },
 "views": 11034
 },
+"lPZQrVFcz3c": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 45,
+"published": "2026-10-27",
+"title": "Getting a Head Start with Codex | Mitchell Hashimoto",
+"track": {
+"chars": 698,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 21384
+},
 "lPgm4LByPRw": {
 "channel": "OpenAI",
 "chapters": [],
@@ -7748,6 +14980,44 @@
 "title": "Autonomous Tesla Delivery | Full Drive",
 "track": null,
 "views": 325369
+},
+"la8wDFOcAbM": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"A game and a shared shopping list"
+],
+[
+40,
+"Collecting design requests"
+],
+[
+57,
+"Database and file storage"
+],
+[
+85,
+"Sign in with ChatGPT"
+],
+[
+114,
+"Sharing on a personal plan"
+],
+[
+171,
+"Workspace viewers and editors"
+]
+],
+"duration": 207,
+"published": "2026-12-04",
+"title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+"track": {
+"chars": 3623,
+"kind": "manual",
+"lang": "en"
+},
+"views": 9446
 },
 "lvMMZLYoDr4": {
 "channel": "Anthropic",
@@ -7799,6 +15069,132 @@
 },
 "views": 49675
 },
+"lwfewYL7X0o": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"YC Debate Topic: Should We Slow Down AI?"
+],
+[
+162,
+"Jacob's case: Superintelligence by 2028"
+],
+[
+422,
+"Models already behaving in ways we don't understand"
+],
+[
+558,
+"Robin's case: the danger of abstraction"
+],
+[
+682,
+"Why new technologies take decades to diffuse"
+],
+[
+792,
+"Liability instead of regulation"
+],
+[
+890,
+"Why regulating AI is different from regulating drugs"
+],
+[
+960,
+"Jacob's rebuttal: general intelligence is one number"
+],
+[
+1056,
+"Why normal liability won't cover extinction risk"
+],
+[
+1192,
+"Robin's rebuttal: regulating this means regulating all compute"
+],
+[
+1304,
+"AI as our descendants"
+],
+[
+1418,
+"Diminishing returns"
+],
+[
+1480,
+"Direct exchange: is it just the rate of change?"
+],
+[
+1608,
+"How long until most cognitive work is automated?"
+],
+[
+1761,
+"The jobs we have no data for"
+],
+[
+1965,
+"How do you align the regulators?"
+],
+[
+2103,
+"Reward hacking, and what Hugging Face actually showed"
+],
+[
+2171,
+"Why not an equilibrium of AIs watching AIs"
+],
+[
+2390,
+"Q&A: what regulation would you actually want?"
+],
+[
+2496,
+"Q&A: what about China?"
+],
+[
+2578,
+"Q&A: an FAA for AI labs?"
+],
+[
+2625,
+"Q&A: the military is already deploying this"
+],
+[
+2866,
+"Q&A: does regulation just move the reward hacking up a layer?"
+],
+[
+3087,
+"Q&A: what unemployment rate can an economy withstand?"
+],
+[
+3385,
+"Q&A: what's the downside of a pause?"
+],
+[
+3489,
+"Q&A: what would change your mind?"
+],
+[
+3721,
+"Closing statements"
+],
+[
+3864,
+"The final audience vote"
+]
+],
+"duration": 3932,
+"published": "2026-11-19",
+"title": "Jacob Coxon vs. Robin Hanson: Should We Slow Down AI?",
+"track": {
+"chars": 71932,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 65477
+},
 "lxVMdEpe0RQ": {
 "channel": "OpenAI",
 "chapters": [],
@@ -7807,6 +15203,32 @@
 "title": "ChatGPT for Word is now available",
 "track": null,
 "views": 159723
+},
+"m6MlxaFMmPI": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 72,
+"published": "2026-10-23",
+"title": "How Shield uses OpenAI’s Astra to support IT teams",
+"track": {
+"chars": 1276,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 18552
+},
+"m8VkCbkFAKA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 70,
+"published": "2026-09-29",
+"title": "Meet the builders of our time - the Codex Originals.",
+"track": {
+"chars": 528,
+"kind": "manual",
+"lang": "en"
+},
+"views": 29933
 },
 "mDG_Hx3BSUE": {
 "channel": "Dwarkesh Patel",
@@ -7866,6 +15288,151 @@
 },
 "views": 339324
 },
+"mEulEkuxCnM": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 155,
+"published": "2026-10-19",
+"title": "UK: This is the new ChatGPT Voice, powered by GPT Live",
+"track": {
+"chars": 2090,
+"kind": "manual",
+"lang": "en"
+},
+"views": 141629
+},
+"mFv4VRoFj-k": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"Introduction"
+],
+[
+68,
+"Meet Pradeep Gupta and Stephen Jones"
+],
+[
+88,
+"What does \"vertically integrated, horizontally open\" mean?"
+],
+[
+205,
+"One platform, many industries"
+],
+[
+270,
+"AI across healthcare, retail, and finance"
+],
+[
+395,
+"What stays common across industries"
+],
+[
+535,
+"CUDA: the link from apps to GPUs"
+],
+[
+629,
+"CUDA's early days and the first debugger"
+],
+[
+804,
+"The spreadsheet behind CUDA profiling"
+],
+[
+864,
+"CUDA vs. CUDA-X libraries"
+],
+[
+968,
+"Identifying the right CUDA-X library for your use case"
+],
+[
+1062,
+"How is CUDA open if it runs on NVIDIA GPUs?"
+],
+[
+1293,
+"CUDA-X in finance, biopharma, and smart cities"
+],
+[
+1370,
+"How CUDA libraries build on each other"
+],
+[
+1518,
+"CUDA and GPU hardware co-design"
+],
+[
+1685,
+"Reuse the core; specialize when needed"
+],
+[
+1755,
+"Agents need tools and skills"
+],
+[
+1861,
+"CUDA-X libraries as agent skills"
+],
+[
+1979,
+"How AI agents change the way developer work"
+],
+[
+2235,
+"Wrap-up"
+]
+],
+"duration": 2353,
+"published": "2026-09-29",
+"title": "Vertically Integrated, Horizontally Open | AI Factory Insider Ep 5",
+"track": {
+"chars": 37222,
+"kind": "manual",
+"lang": "en"
+},
+"views": 10769
+},
+"mHNKuH-9OxU": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Why inference matters more than training"
+],
+[
+504,
+"Three kinds of inference innovation"
+],
+[
+734,
+"Dan Fu: the lifecycle of an inference request"
+],
+[
+2538,
+"Jeff Morgan: not all open model tokens are the same"
+],
+[
+3871,
+"Joe Fioti: compiling models with search, not heuristics"
+],
+[
+5430,
+"Liangsheng Yin: SGLang and memory for the agent era"
+]
+],
+"duration": 6648,
+"published": "2026-10-24",
+"title": "Why Inference Matters 12x More Than Training | YC Paper Club",
+"track": {
+"chars": 109647,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 73498
+},
 "mJ-7v30gfiU": {
 "channel": "Microsoft Developer",
 "chapters": [
@@ -7920,6 +15487,19 @@
 "lang": "en"
 },
 "views": 49808
+},
+"mX7wHNnsghs": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 35,
+"published": "2026-11-20",
+"title": "How to claim your business in ChatGPT with Shopify",
+"track": {
+"chars": 40,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 26090
 },
 "mlXbfJf80k8": {
 "channel": "Microsoft",
@@ -8129,6 +15709,64 @@
 },
 "views": 438845
 },
+"nAubbmlhPfI": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to AI agents"
+],
+[
+121,
+"Codex and the agent harness"
+],
+[
+234,
+"Internal harness mechanics"
+],
+[
+359,
+"Compaction and persistence"
+],
+[
+460,
+"Evolution to persistent models"
+],
+[
+639,
+"Building teams of agents"
+],
+[
+791,
+"Effort scaling and coordination"
+],
+[
+865,
+"Project management structures"
+],
+[
+1003,
+"Maintaining agent coherence"
+],
+[
+1122,
+"Closing and future outlook"
+],
+[
+1191,
+"Scaling to massive agent teams"
+]
+],
+"duration": 1441,
+"published": "2026-11-11",
+"title": "What Comes After Loops?: Deep Dive Into Agentic Architecture | DevDay 2026",
+"track": {
+"chars": 24195,
+"kind": "manual",
+"lang": "en"
+},
+"views": 76715
+},
 "nBftSI5mmHA": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -8141,6 +15779,19 @@
 "lang": "en-j3PyPqV-e1s"
 },
 "views": 20632
+},
+"nM21x3FFlPE": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 101,
+"published": "2026-10-11",
+"title": "Your Spark, Your Story: Allyson Vasquez | NVIDIA RTX Spark",
+"track": {
+"chars": 1674,
+"kind": "manual",
+"lang": "en"
+},
+"views": 21361
 },
 "nM86DBOqgPM": {
 "channel": "Y Combinator",
@@ -8188,6 +15839,19 @@
 "lang": "en-orig"
 },
 "views": 3722
+},
+"ndtnt5kWT5A": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 158,
+"published": "2026-10-30",
+"title": "NVIDIA Halos SAFE: Autonomous Vehicle Safety Evaluation From Road Testing to Simulation",
+"track": {
+"chars": 1936,
+"kind": "manual",
+"lang": "en"
+},
+"views": 14149
 },
 "nvbq39yVYRk": {
 "channel": "Anthropic",
@@ -8341,6 +16005,40 @@
 },
 "views": 105212
 },
+"o1JK79jszqo": {
+"channel": "Google",
+"chapters": [
+[
+0,
+"<Untitled Chapter 1>"
+],
+[
+14,
+"How do we put machine learning in space?"
+],
+[
+30,
+"How much power can solar panels generate in orbit?"
+],
+[
+55,
+"How do TPU satellites communicate?"
+],
+[
+100,
+"What is the future of space-based compute?"
+]
+],
+"duration": 127,
+"published": "2026-09-24",
+"title": "Google’s latest moonshot to put machine learning in space",
+"track": {
+"chars": 2206,
+"kind": "manual",
+"lang": "en"
+},
+"views": 2682778
+},
 "o38xYi2mtgc": {
 "channel": "OpenAI",
 "chapters": [],
@@ -8353,6 +16051,45 @@
 "lang": "en"
 },
 "views": 9330
+},
+"o4D1J1YWjhg": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 77,
+"published": "2026-10-30",
+"title": "There are many futures. Which do you want to build?",
+"track": {
+"chars": 81,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 127381
+},
+"oAZtaKR4Ws4": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 84,
+"published": "2026-12-02",
+"title": "Inside Quadrillion’s “research lab in a box”",
+"track": {
+"chars": 1524,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 11931
+},
+"oJIuz3AFfEQ": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 83,
+"published": "2026-11-20",
+"title": "Connect Your Team’s Data to ChatGPT",
+"track": {
+"chars": 1604,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 8570
 },
 "oXu6JGxW_YM": {
 "channel": "OpenAI",
@@ -8379,6 +16116,68 @@
 "lang": "en"
 },
 "views": 104423
+},
+"ofxAtQhV-xA": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Cisco’s Bet on AI"
+],
+[
+218,
+"Running Cisco Like a Startup"
+],
+[
+405,
+"The Infrastructure AI Agents Need"
+],
+[
+600,
+"Getting 32,000 Engineers to Embrace AI"
+],
+[
+847,
+"Bringing AI to Hardware and Silicon"
+],
+[
+1035,
+"Inside the AI Data Center Buildout"
+],
+[
+1287,
+"Are We Overbuilding AI Infrastructure?"
+],
+[
+1510,
+"Building Trust in AI Agents"
+],
+[
+1698,
+"From India to Waiting Tables at Sizzler"
+],
+[
+1932,
+"Choosing Learning Over Ego"
+],
+[
+2131,
+"Ambition, Teamwork, and Compounding"
+],
+[
+2371,
+"Don’t Squander Your Opportunity"
+]
+],
+"duration": 2603,
+"published": "2026-10-08",
+"title": "How Jeetu Patel Runs Cisco Like the World’s Largest Startup",
+"track": {
+"chars": 45808,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 34217
 },
 "ojQu4RwvvIA": {
 "channel": "Microsoft Developer",
@@ -8430,6 +16229,83 @@
 },
 "views": 11656
 },
+"okwrNSHnosk": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to Work IQ"
+],
+[
+171,
+"Building the Zava plugin"
+],
+[
+472,
+"Testing in Cowork and Chat"
+],
+[
+716,
+"Iterating based on feedback"
+],
+[
+862,
+"Automated evaluation suite"
+],
+[
+1095,
+"Publishing the agent"
+],
+[
+1164,
+"Usage insights and wrap-up"
+]
+],
+"duration": 1247,
+"published": "2026-09-30",
+"title": "🌎 Expanding Your Airspace | Extend your Copilot with Plugins, Work IQ Dev Tools and more!",
+"track": {
+"chars": 17917,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3534
+},
+"ouNWfNvqlDg": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 61,
+"published": "2026-10-26",
+"title": "How Audi is Reimagining Production With Digital Twins and Physical AI",
+"track": {
+"chars": 674,
+"kind": "manual",
+"lang": "en"
+},
+"views": 24650
+},
+"p-44TsNnK6A": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 35,
+"published": "2026-12-02",
+"title": "Dots are now available to Plus users worldwide.",
+"track": null,
+"views": 107998
+},
+"p5KxBTUncoE": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 166,
+"published": "2026-10-09",
+"title": "Set up your dot in the ChatGPT mobile app",
+"track": {
+"chars": 2946,
+"kind": "manual",
+"lang": "en"
+},
+"views": 151909
+},
 "p7TjXroM4ak": {
 "channel": "OpenAI",
 "chapters": [],
@@ -8442,6 +16318,107 @@
 "lang": "en-orig"
 },
 "views": 24805
+},
+"p8lvQQebvpg": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 106,
+"published": "2026-11-24",
+"title": "How to Search for Exoplanets",
+"track": {
+"chars": 2116,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 26562
+},
+"pIW_8VyvCuQ": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to plugins"
+],
+[
+86,
+"Discovery and analytics"
+],
+[
+237,
+"Growth and ecosystem"
+],
+[
+353,
+"Plugin extensions"
+],
+[
+528,
+"Demonstrating extensions"
+],
+[
+774,
+"Developer implementation"
+],
+[
+971,
+"Integration and authentication"
+],
+[
+1046,
+"Building and deployment"
+],
+[
+1218,
+"Under the hood of extensions"
+],
+[
+1404,
+"MCP events and automation"
+],
+[
+1472,
+"Streamlined submissions"
+],
+[
+1563,
+"Final takeaways and wrap-up"
+]
+],
+"duration": 1664,
+"published": "2026-11-11",
+"title": "Build What’s Next on the ChatGPT Platform with Plugins | DevDay 2026",
+"track": {
+"chars": 28052,
+"kind": "manual",
+"lang": "en"
+},
+"views": 10548
+},
+"pVc6KkjeCfU": {
+"channel": "Google DeepMind",
+"chapters": [],
+"duration": 154,
+"published": "2026-11-18",
+"title": "Behind the scenes with Genie 4",
+"track": {
+"chars": 1622,
+"kind": "manual",
+"lang": "en-GB"
+},
+"views": 27748
+},
+"pXRZyOxbDL4": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 53,
+"published": "2026-11-05",
+"title": "How Mozilla strengthens Firefox security with GPT-6 Cyber",
+"track": {
+"chars": 862,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 29797
 },
 "pZNzfQLgGsA": {
 "channel": "Google DeepMind",
@@ -8507,6 +16484,19 @@
 },
 "views": 13816
 },
+"pmOJIq7Ah00": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 51,
+"published": "2026-11-17",
+"title": "Introducing ChatGPT for Sales",
+"track": {
+"chars": 36,
+"kind": "auto",
+"lang": "hi-orig"
+},
+"views": 182243
+},
 "pmiN5Nj1-K8": {
 "channel": "NVIDIA",
 "chapters": [
@@ -8570,6 +16560,19 @@
 },
 "views": 24790
 },
+"psqFjxfPap0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 77,
+"published": "2026-12-02",
+"title": "Meet your dot in ChatGPT | Will",
+"track": {
+"chars": 1269,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 76596
+},
 "q-dnq2Fsq2Y": {
 "channel": "Google",
 "chapters": [],
@@ -8596,6 +16599,58 @@
 },
 "views": 6378
 },
+"qDF7ARVxbWU": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 199,
+"published": "2026-10-21",
+"title": "AI Factories That Use Less Power and Water, Built in Days | NVIDIA DSX",
+"track": {
+"chars": 2404,
+"kind": "manual",
+"lang": "en"
+},
+"views": 75096
+},
+"qPBaUNYN1JI": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 90,
+"published": "2026-12-02",
+"title": "Meet your dot in ChatGPT | James",
+"track": {
+"chars": 1733,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 165700
+},
+"qZKrIWPAMtc": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 106,
+"published": "2026-12-07",
+"title": "NVIDIA GTC Washington, D.C. 2026 | Event Highlights",
+"track": {
+"chars": 1617,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 5213
+},
+"qdUQJArUk30": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 219,
+"published": "2026-10-21",
+"title": "Official Keynote Closing Video | NVIDIA GTC Berlin 2026",
+"track": {
+"chars": 2266,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 50525
+},
 "qg_54P-oPgI": {
 "channel": "OpenAI",
 "chapters": [],
@@ -8608,6 +16663,56 @@
 "lang": "en"
 },
 "views": 49144
+},
+"qlwThjmpyxw": {
+"channel": "Scale",
+"chapters": [
+[
+0,
+"Introduction and roles"
+],
+[
+70,
+"Shifting perceptions of AI"
+],
+[
+186,
+"Developing custom AI tools"
+],
+[
+313,
+"AI tutor and curriculum"
+],
+[
+472,
+"Cultural and language focus"
+],
+[
+574,
+"Teacher upskilling strategy"
+],
+[
+753,
+"Governance and policies"
+],
+[
+899,
+"Future risks and advice"
+],
+[
+1073,
+"Conclusion and partnerships"
+]
+],
+"duration": 1203,
+"published": "2026-10-19",
+"title": "Teaching and learning in the Age of AI",
+"track": {
+"chars": 17115,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1126
 },
 "qoinGjj60Fo": {
 "channel": "Google DeepMind",
@@ -8683,6 +16788,48 @@
 },
 "views": 597237
 },
+"qvcqTa01WhU": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"The future of AI work"
+],
+[
+242,
+"Domain expertise and context"
+],
+[
+402,
+"Three modes of AI operation"
+],
+[
+538,
+"Demonstrating AI agent tools"
+],
+[
+966,
+"Scaling with AI agents"
+],
+[
+1095,
+"Workflow strategy and governance"
+],
+[
+1320,
+"Continuous learning path"
+]
+],
+"duration": 1385,
+"published": "2026-09-30",
+"title": "KEYNOTE: From Copilot to Flight Captain",
+"track": {
+"chars": 23792,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2336
+},
 "r64krUavXJU": {
 "channel": "OpenAI",
 "chapters": [],
@@ -8704,6 +16851,74 @@
 "title": "Let Claude handle work in your browser",
 "track": null,
 "views": 797017
+},
+"rBN0PDfJWIc": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 139,
+"published": "2026-10-14",
+"title": "How NVIDIA AI Is Transforming Chip Design and Manufacturing",
+"track": {
+"chars": 1806,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 40182
+},
+"rE-sazAVQVU": {
+"channel": "The Economist",
+"chapters": [
+[
+0,
+"The rise of RSI"
+],
+[
+61,
+"Defining recursive improvement"
+],
+[
+162,
+"Risks and safety concerns"
+],
+[
+222,
+"Evaluating the threshold"
+],
+[
+348,
+"Intelligence explosion"
+],
+[
+408,
+"Corporate transparency"
+],
+[
+487,
+"The future of cyber risk"
+]
+],
+"duration": 601,
+"published": "2026-11-19",
+"title": "Why AI engineers are scared of self-building artificial intelligence | The Economist",
+"track": {
+"chars": 11414,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 262255
+},
+"rF1EsryCAwc": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 239,
+"published": "2026-10-25",
+"title": "Jensen Huang’s Keynote Highlights at NVIDIA GTC Berlin 2026",
+"track": {
+"chars": 2884,
+"kind": "manual",
+"lang": "en"
+},
+"views": 82576
 },
 "rKV5JcALQoQ": {
 "channel": "Anthropic",
@@ -8828,6 +17043,19 @@
 },
 "views": 52681
 },
+"rS0mS78XcGY": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 86,
+"published": "2026-12-07",
+"title": "How FurtherAI builds AI agents for insurance with GPT-6",
+"track": {
+"chars": 1405,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 15625
+},
 "rY0wnfFHYbs": {
 "channel": "Y Combinator",
 "chapters": [
@@ -8950,6 +17178,80 @@
 },
 "views": 126360
 },
+"raSYE1Axnok": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Fix Inconsistent Agent Responses"
+],
+[
+36,
+"Introducing Agent Optimization"
+],
+[
+67,
+"Create a New Optimization"
+],
+[
+101,
+"Configure the Optimization Approach"
+],
+[
+134,
+"Select Candidate and Evaluator Models"
+],
+[
+167,
+"Use Production Traces as Data"
+],
+[
+200,
+"Review Estimated Optimization Costs"
+],
+[
+234,
+"Run the Agent Optimizer"
+],
+[
+269,
+"Compare Baseline and Candidates"
+],
+[
+302,
+"Analyze Quality and Latency"
+],
+[
+335,
+"Review Evaluation Scores"
+],
+[
+368,
+"Inspect Passed and Failed Tests"
+],
+[
+400,
+"Find Sensitive Information Disclosures"
+],
+[
+434,
+"Improve Your Agent from Results"
+],
+[
+467,
+"Agent Optimizer Recap and Next Steps"
+]
+],
+"duration": 490,
+"published": "2026-10-22",
+"title": "When prompting is not enough for your agent",
+"track": {
+"chars": 6657,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2682
+},
 "rh4BtN2NxmE": {
 "channel": "OpenAI",
 "chapters": [],
@@ -8962,6 +17264,32 @@
 "lang": "en-orig"
 },
 "views": 5154
+},
+"rjs6HzIq_xc": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"What your dot can do with Sites"
+],
+[
+33,
+"A call to request dark mode"
+],
+[
+69,
+"Custom instructions for previews"
+]
+],
+"duration": 102,
+"published": "2026-12-04",
+"title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
+"track": {
+"chars": 1755,
+"kind": "manual",
+"lang": "en"
+},
+"views": 7257
 },
 "rkJJZQF_qcg": {
 "channel": "Microsoft Developer",
@@ -9001,6 +17329,32 @@
 },
 "views": 3799
 },
+"rlro5E4qhkw": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 89,
+"published": "2026-12-08",
+"title": "Your Spark, Your Story: Gerardo Delgado Cabrera | NVIDIA RTX Spark",
+"track": {
+"chars": 1504,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 7684
+},
+"roUZ7_Rsf5c": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 123,
+"published": "2026-10-23",
+"title": "Accelerating Robot Development With AI Agents and NVIDIA Isaac",
+"track": {
+"chars": 1230,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 49196
+},
 "rpQPBCDv5Pc": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -9013,6 +17367,19 @@
 "lang": "en"
 },
 "views": 3772
+},
+"rySnll4sgu4": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 6914,
+"published": "2026-10-24",
+"title": "NVIDIA GTC Berlin 2026 | Live Keynote Pregame",
+"track": {
+"chars": 121010,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 4967365
 },
 "s3ZzQKsClr0": {
 "channel": "Microsoft Developer",
@@ -9053,6 +17420,150 @@
 },
 "views": 134509
 },
+"sAYti12cStU": {
+"channel": "Microsoft",
+"chapters": [],
+"duration": 131,
+"published": "2026-10-21",
+"title": "How NHS ambulance teams are using Microsoft Copilot to rethink patient pathways",
+"track": {
+"chars": 2246,
+"kind": "manual",
+"lang": "en"
+},
+"views": 10538
+},
+"sFfPkUJd_Jk": {
+"channel": "Google DeepMind",
+"chapters": [],
+"duration": 147,
+"published": "2026-10-27",
+"title": "Genie 4: A new generation of world simulation",
+"track": {
+"chars": 1242,
+"kind": "manual",
+"lang": "en-j3PyPqV-e1s"
+},
+"views": 664800
+},
+"sKltfHvsDQM": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 45,
+"published": "2026-09-29",
+"title": "Build faster with Ultrafast",
+"track": {
+"chars": 608,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 71804
+},
+"sLKnkZTLI1M": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to GitHub Copilot"
+],
+[
+127,
+"Configuring repository behavior"
+],
+[
+234,
+"Building the travel assistant"
+],
+[
+569,
+"Implementing travel extraction"
+],
+[
+783,
+"Developing the canvas app"
+],
+[
+951,
+"Advanced research and agents"
+]
+],
+"duration": 1361,
+"published": "2026-09-30",
+"title": "🎙️Voices from the Skies: Build Your Own Personal Assistant with GitHub Copilot App",
+"track": {
+"chars": 14939,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1329
+},
+"sLnJlqecilw": {
+"channel": "Scale",
+"chapters": [],
+"duration": 66,
+"published": "2026-12-08",
+"title": "The Humans Stay | PubSec | Scale",
+"track": {
+"chars": 797,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 570
+},
+"sRXhjodSZTc": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Intro to MVP Unplugged"
+],
+[
+20,
+"Meet Microsoft MVP Mahmoud A. Atallah"
+],
+[
+73,
+"Azure Delivery Factory: From Meeting Transcripts to Project Plans"
+],
+[
+256,
+"GitHub Copilot Custom Agents, Skills, and MCP Servers"
+],
+[
+527,
+"Turning Customer Calls into Structured Requirements"
+],
+[
+800,
+"Demo: Discovery Transcript to Delivery Artifacts"
+],
+[
+1056,
+"Demo: Technical Proposal PDF to Project Plan"
+],
+[
+1219,
+"JSON, Python, and PowerShell Automation for Faster Agents"
+],
+[
+1437,
+"Reviewing Project Plans, Tasks, Risks, and Owners"
+],
+[
+1667,
+"Multi-Agent Orchestration and Mahmoud’s MVP Journey"
+]
+],
+"duration": 1832,
+"published": "2026-10-06",
+"title": "Turn Meeting Transcripts into Project Plans with GitHub Copilot Agents | MVP Unplugged",
+"track": {
+"chars": 27938,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3459
+},
 "sUdEcG824YQ": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -9065,6 +17576,74 @@
 "lang": "en-orig"
 },
 "views": 8361
+},
+"soNLXvgUqNY": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 30,
+"published": "2026-11-16",
+"title": "La Cousinade",
+"track": null,
+"views": 27631
+},
+"sof3vW4mHTs": {
+"channel": "Anthropic",
+"chapters": [
+[
+0,
+"The origins of Anthropic"
+],
+[
+104,
+"Building the vision"
+],
+[
+266,
+"Establishing the company"
+],
+[
+366,
+"Early operations and research"
+],
+[
+443,
+"Developing the first models"
+],
+[
+549,
+"Scaling and competitive growth"
+],
+[
+686,
+"Addressing security risks"
+],
+[
+786,
+"The long-term mission"
+]
+],
+"duration": 881,
+"published": "2026-11-19",
+"title": "The making of Anthropic",
+"track": {
+"chars": 14724,
+"kind": "manual",
+"lang": "en"
+},
+"views": 685394
+},
+"sooiYbnctEw": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 84,
+"published": "2026-11-02",
+"title": "Your Spark, Your Story: Yannik Marek | NVIDIA RTX Spark",
+"track": {
+"chars": 917,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 15576
 },
 "syML5KT-HzI": {
 "channel": "OpenAI",
@@ -9218,6 +17797,66 @@
 },
 "views": 95227
 },
+"tKoDPOrLMX0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 82,
+"published": "2026-11-17",
+"title": "Building 3D video sets with GPT-6.2 Astra",
+"track": {
+"chars": 1349,
+"kind": "manual",
+"lang": "en"
+},
+"views": 354251
+},
+"tTuk4pGnT0A": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 32,
+"published": "2026-10-26",
+"title": "GPT-6.1 Terra is now in orbit",
+"track": null,
+"views": 538319
+},
+"tivikEpFTIY": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"What you can build with ChatGPT Sites"
+],
+[
+24,
+"Describe the running app"
+],
+[
+49,
+"Ask ChatGPT for clarifying questions"
+],
+[
+69,
+"Compare three layouts"
+],
+[
+104,
+"Try the Site and annotate changes"
+],
+[
+134,
+"Ideas for shared Sites"
+]
+],
+"duration": 219,
+"published": "2026-12-04",
+"title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+"track": {
+"chars": 3919,
+"kind": "manual",
+"lang": "en"
+},
+"views": 59352
+},
 "tjGVnjsvi-k": {
 "channel": "NVIDIA",
 "chapters": [
@@ -9260,6 +17899,68 @@
 },
 "views": 13408
 },
+"u-8KpXcPYCw": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Why academics struggle as founders"
+],
+[
+53,
+"Vanity metrics vs. what people want"
+],
+[
+105,
+"Interesting vs. important"
+],
+[
+147,
+"Novelty vs. plagiarism"
+],
+[
+234,
+"There is no finish line"
+],
+[
+272,
+"Get on a plane and talk to people"
+],
+[
+353,
+"Hyperbole is okay"
+],
+[
+388,
+"The 70% rule"
+],
+[
+431,
+"You can't delegate the hard stuff"
+],
+[
+472,
+"Become a capitalist"
+],
+[
+496,
+"Nobody cares how smart you are"
+],
+[
+544,
+"Get out of your office"
+]
+],
+"duration": 591,
+"published": "2026-11-04",
+"title": "10 Habits PhDs Must Unlearn To Build a Startup | Startup School",
+"track": {
+"chars": 10991,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 73730
+},
 "u15N3l4RT80": {
 "channel": "Dwarkesh Patel",
 "chapters": [],
@@ -9285,6 +17986,123 @@
 "lang": "en-orig"
 },
 "views": 72901
+},
+"uGZO6I-CJtM": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 114,
+"published": "2026-11-16",
+"title": "Real-Time Discovery Starts With NVIDIA DAQIRI",
+"track": {
+"chars": 1544,
+"kind": "manual",
+"lang": "en"
+},
+"views": 16400
+},
+"uJG53ligJt4": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"AI and the new frontier"
+],
+[
+177,
+"CUDA's legacy and evolution"
+],
+[
+464,
+"Scientific breakthroughs with DGX"
+],
+[
+672,
+"Scaling with DGX Spark clusters"
+],
+[
+754,
+"CUDA-X and cosmic discoveries"
+],
+[
+1186,
+"Gordon Bell finalists and simulations"
+],
+[
+1341,
+"Quantum computing advancements"
+],
+[
+1707,
+"Agentic AI for scientific discovery"
+],
+[
+2221,
+"Vera CPU and HPC architecture"
+],
+[
+2387,
+"The future with Rubin HPC"
+],
+[
+2672,
+"Networking and future outlook"
+]
+],
+"duration": 2898,
+"published": "2026-11-18",
+"title": "NVIDIA SC26 Special Address",
+"track": {
+"chars": 40740,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 7760705
+},
+"uND6iY2qp_c": {
+"channel": "Google DeepMind",
+"chapters": [
+[
+0,
+"Introduction to AlphaGenome"
+],
+[
+241,
+"Genotype, Phenotype & DNA"
+],
+[
+510,
+"Transformers to AlphaGenome"
+],
+[
+731,
+"Mapping the Genome"
+],
+[
+1065,
+"Rare disease cases"
+],
+[
+1270,
+"AlphaGenome 2"
+],
+[
+1806,
+"Future vision"
+],
+[
+2325,
+"Hannah's thoughts"
+]
+],
+"duration": 2387,
+"published": "2026-11-11",
+"title": "AlphaGenome 2: Teaching AI to read the entire human genome",
+"track": {
+"chars": 41647,
+"kind": "manual",
+"lang": "en-j3PyPqV-e1s"
+},
+"views": 4269647
 },
 "uQd809adb58": {
 "channel": "HumanRobot",
@@ -9321,6 +18139,19 @@
 },
 "views": 11977
 },
+"uXspbC2srEQ": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 148,
+"published": "2026-09-29",
+"title": "Introducing dots, always-on agents built to handle everything.",
+"track": {
+"chars": 1947,
+"kind": "manual",
+"lang": "en"
+},
+"views": 816923
+},
 "udnhu43tTfk": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -9334,6 +18165,19 @@
 },
 "views": 9496
 },
+"ujmyzWSj8IU": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 145,
+"published": "2026-10-28",
+"title": "API credits, now in ChatGPT Pro and Business plans",
+"track": {
+"chars": 2316,
+"kind": "manual",
+"lang": "en"
+},
+"views": 64562
+},
 "urXc4xxixVU": {
 "channel": "OpenAI",
 "chapters": [],
@@ -9346,6 +18190,292 @@
 "lang": "en"
 },
 "views": 12926
+},
+"v-NGxyPjcrE": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"The evolution of tokens"
+],
+[
+178,
+"Nvidia in the European market"
+],
+[
+444,
+"The AI industrial revolution"
+],
+[
+770,
+"Nvidia hardware and architecture"
+],
+[
+1181,
+"The Vera Rubin platform"
+],
+[
+1624,
+"Nvidia DSX full-stack factory"
+],
+[
+2070,
+"Architecture, markets, and agility"
+],
+[
+2412,
+"AI agents and security"
+],
+[
+2751,
+"Customizing AI models"
+],
+[
+3128,
+"Knowledge foundation and tools"
+],
+[
+3578,
+"Practical applications of agents"
+],
+[
+3916,
+"Physical AI and robotics"
+],
+[
+4397,
+"RTX Spark personal AI"
+],
+[
+4813,
+"Closing and demo conclusion"
+]
+],
+"duration": 5519,
+"published": "2026-10-23",
+"title": "NVIDIA GTC Berlin 2026 Keynote With CEO Jensen Huang",
+"track": {
+"chars": 35470,
+"kind": "manual",
+"lang": "ja"
+},
+"views": 19474675
+},
+"v12aSIZIXUs": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"A different approach to launching"
+],
+[
+176,
+"Demos, not launches"
+],
+[
+275,
+"The Hey Clicky launch video"
+],
+[
+418,
+"Why views don't matter"
+],
+[
+514,
+"The \"did my eyes stop\" test"
+],
+[
+598,
+"Scripting videos that sound unscripted"
+],
+[
+734,
+"The screen-aware dictation video"
+],
+[
+841,
+"The worst video we've ever done"
+],
+[
+1045,
+"The Zip School videos that got 23 likes"
+],
+[
+1230,
+"The 21 million view video"
+],
+[
+1335,
+"Studying Reels for templates"
+],
+[
+1493,
+"Everything we built this week"
+],
+[
+1691,
+"You have to be cringe first"
+],
+[
+1862,
+"Which channels actually convert"
+],
+[
+2001,
+"Making videos for Twitter vs. Instagram"
+],
+[
+2120,
+"The no-hands video"
+],
+[
+2227,
+"Beats, not cuts"
+],
+[
+2341,
+"Why the first hire was a filmmaker"
+],
+[
+2449,
+"The gear, and why audio matters most"
+],
+[
+2551,
+"The most important part of the stack is a person"
+],
+[
+2741,
+"The 30-day challenge for the audience"
+]
+],
+"duration": 2828,
+"published": "2026-10-23",
+"title": "This Is How You Should Actually Make Launch Videos",
+"track": {
+"chars": 58647,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 76104
+},
+"v2I4vqz87fk": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 90,
+"published": "2026-11-16",
+"title": "20 Years of CUDA: Honoring the Architects of Progress",
+"track": null,
+"views": 30660
+},
+"v58Mvvm3H5Q": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction to copilot studio"
+],
+[
+98,
+"What is copilot studio"
+],
+[
+172,
+"Understanding harnesses"
+],
+[
+355,
+"Harness differences"
+],
+[
+506,
+"Agentic loops explained"
+],
+[
+570,
+"Live demo: comparing agents"
+],
+[
+923,
+"Building blocks of agents"
+],
+[
+1127,
+"MCP servers integration"
+],
+[
+1221,
+"Mastering agent skills"
+],
+[
+1410,
+"Memory and sandbox"
+],
+[
+1522,
+"Advanced demo and workflows"
+],
+[
+1765,
+"Deployment and best practices"
+]
+],
+"duration": 1870,
+"published": "2026-09-30",
+"title": "🎖️ Captain's Training: Master Copilot Studio | Use the New Harness, MCPs and More",
+"track": {
+"chars": 33842,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2257
+},
+"vJvFta7e76E": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"Introducing RTX Spark"
+],
+[
+35,
+"History of innovation"
+],
+[
+127,
+"Architecture and performance"
+],
+[
+182,
+"Partner and developer impact"
+],
+[
+218,
+"The future of creativity"
+]
+],
+"duration": 339,
+"published": "2026-10-14",
+"title": "The Road to NVIDIA RTX Spark",
+"track": {
+"chars": 5397,
+"kind": "manual",
+"lang": "en"
+},
+"views": 354719
+},
+"vVVdxMwPBuA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 65,
+"published": "2026-11-16",
+"title": "How Check Point speeds up vulnerability research with Daybreak | OpenAI for Cybersecurity",
+"track": {
+"chars": 1182,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 14421
 },
 "vXWs3Xq-ke0": {
 "channel": "NVIDIA",
@@ -9588,6 +18718,53 @@
 },
 "views": 7156
 },
+"vdBDMj2UhDg": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Setup and configuration"
+],
+[
+73,
+"Manual security reviews"
+],
+[
+136,
+"Fixing and verifying issues"
+],
+[
+193,
+"Automating security scans"
+],
+[
+319,
+"Validation and conclusion"
+]
+],
+"duration": 390,
+"published": "2026-11-11",
+"title": "How to enable PR security reviews with Codex Security",
+"track": {
+"chars": 6013,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 3983
+},
+"vdEGZYIvFiI": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 58,
+"published": "2026-11-10",
+"title": "Greg Brockman on how OpenAI uses frontier models for cyber defense",
+"track": {
+"chars": 1134,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 15248
+},
 "vhHzC2eMZ1U": {
 "channel": "Microsoft Developer",
 "chapters": [
@@ -9736,6 +18913,98 @@
 },
 "views": 1529986
 },
+"vl7HiMdGfjo": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Intro"
+],
+[
+78,
+"Growth and 4x Revenue"
+],
+[
+155,
+"Three Eras of Supabase"
+],
+[
+274,
+"“Builders” vs. Traditional Devs"
+],
+[
+522,
+"Personalized Apps"
+],
+[
+732,
+"Personal Databases & Data Ownership"
+],
+[
+956,
+"Scaling to Billions"
+],
+[
+1078,
+"AI Adoption At Supabase"
+],
+[
+1198,
+"Lessons Learned Along The Way"
+],
+[
+1649,
+"Building For Personal Agents, Dogfooding"
+],
+[
+1801,
+"Agent-First Design and Evals"
+],
+[
+2322,
+"The Future Of Coding"
+],
+[
+2556,
+"Opening Up More Entrepreneurship + Outro"
+]
+],
+"duration": 2925,
+"published": "2026-10-30",
+"title": "What Happens When Everyone Can Build Software",
+"track": {
+"chars": 50626,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 133336
+},
+"vmAIpEHrCok": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 214,
+"published": "2026-09-30",
+"title": "NVIDIA DOCA Skills vs No Skills: Building RDMA on NVIDIA BlueField-3 with Fewer Commands & Less Code",
+"track": {
+"chars": 3378,
+"kind": "manual",
+"lang": "en"
+},
+"views": 10834
+},
+"vu3YlUMkvyg": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 146,
+"published": "2026-11-12",
+"title": "What Codex Unlocks for Holiday Extras",
+"track": {
+"chars": 2990,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 7619
+},
 "w1dcfvUCZYw": {
 "channel": "OpenAI",
 "chapters": [],
@@ -9787,6 +19056,56 @@
 "lang": "en-j3PyPqV-e1s"
 },
 "views": 15482
+},
+"wZYnJfL4c2Y": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Evolution of agent workflows"
+],
+[
+88,
+"Introducing OpenClaw"
+],
+[
+205,
+"Agent collaboration demo"
+],
+[
+449,
+"Building as a team"
+],
+[
+631,
+"Transparency in AI sessions"
+],
+[
+833,
+"Dashboards and jellyware"
+],
+[
+1173,
+"Loops and goals"
+],
+[
+1446,
+"OpenClaw enterprise launch"
+],
+[
+1808,
+"Security and future outlook"
+]
+],
+"duration": 2090,
+"published": "2026-10-07",
+"title": "ClawLabs: Building Open Source Together | DevDay 2026",
+"track": {
+"chars": 25066,
+"kind": "manual",
+"lang": "en"
+},
+"views": 24582
 },
 "wd5ZZV8if54": {
 "channel": "Google DeepMind",
@@ -9875,6 +19194,45 @@
 },
 "views": 104510
 },
+"wuFZicS5nRs": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 92,
+"published": "2026-12-01",
+"title": "NVIDIA cuPlasma: Accelerating Fusion Energy Simulation",
+"track": {
+"chars": 1183,
+"kind": "manual",
+"lang": "en"
+},
+"views": 18840
+},
+"xAgq8ByWK0M": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 211,
+"published": "2026-09-24",
+"title": "10 Years of NVIDIA DGX: From One System to AI Factories",
+"track": {
+"chars": 2769,
+"kind": "manual",
+"lang": "en"
+},
+"views": 35106
+},
+"xIEzjwReF2s": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 193,
+"published": "2026-10-19",
+"title": "Germany: This is the new ChatGPT Voice, powered by GPT Live",
+"track": {
+"chars": 2898,
+"kind": "manual",
+"lang": "de-DE"
+},
+"views": 8404325
+},
 "xRLuSE16aOo": {
 "channel": "Scale",
 "chapters": [],
@@ -9887,6 +19245,19 @@
 "lang": "en-orig"
 },
 "views": 79765
+},
+"xaHdyqGtG1M": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 184,
+"published": "2026-10-21",
+"title": "Introducing NVIDIA OpenShell Reference Architecture for Safer AI Agents",
+"track": {
+"chars": 2644,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 16670
 },
 "xatyxfEevZA": {
 "channel": "Anthropic",
@@ -9914,6 +19285,84 @@
 },
 "views": 37304
 },
+"xc2FTBGRSJo": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Intro"
+],
+[
+7,
+"Francois Chaubard: Why Alternative Compute?"
+],
+[
+218,
+"Beyond Backpropagation"
+],
+[
+488,
+"Zero-Order Optimization and SOMA"
+],
+[
+906,
+"Ilker Oguz: Computing With Light"
+],
+[
+1167,
+"Why Optical Computing Isn’t Everywhere Yet"
+],
+[
+1343,
+"Building a Diffusion Model With Light"
+],
+[
+1803,
+"Optical Computing Q&A"
+],
+[
+2340,
+"Alok Vasudev: What Is Neuromorphic Computing?"
+],
+[
+2723,
+"What the Brain Can Teach Us About Chips"
+],
+[
+2975,
+"Where Neuromorphic Computing Stands Today"
+],
+[
+3264,
+"Neuromorphic Computing Q&A"
+],
+[
+3864,
+"Sean Cole: Teaching Brain Cells to Play Doom"
+],
+[
+4068,
+"Training Biological Neurons With Reinforcement Learning"
+],
+[
+4348,
+"How Brain Cells Learn From Feedback"
+],
+[
+4540,
+"Biological Computing Q&A"
+]
+],
+"duration": 4835,
+"published": "2026-10-02",
+"title": "What If We Stopped Using GPUs? | YC Paper Club",
+"track": {
+"chars": 78987,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 76980
+},
 "xcTRTotS9-A": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -9926,6 +19375,19 @@
 "lang": "en"
 },
 "views": 40501
+},
+"xkeXefmxArU": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 129,
+"published": "2026-11-17",
+"title": "Making marketing feel local across 40 markets | Revolut’s Kim Maniovich",
+"track": {
+"chars": 2163,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 9951
 },
 "xmkSf5IS-zw": {
 "channel": "Dwarkesh Patel",
@@ -10011,6 +19473,19 @@
 },
 "views": 39862
 },
+"xs5EmF0Wg_g": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 77,
+"published": "2026-12-08",
+"title": "How Sierra used Codex to test 100+ pull requests",
+"track": {
+"chars": 1214,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 10794
+},
 "xySgVPLYnsc": {
 "channel": "NVIDIA",
 "chapters": [],
@@ -10019,6 +19494,134 @@
 "title": "NVIDIA Alpamayo 2 Super: The Frontier Open Model for Robotaxis and Autonomous Vehicle",
 "track": null,
 "views": 21517
+},
+"y1-9yeYLJUo": {
+"channel": "Y Combinator",
+"chapters": [
+[
+0,
+"Intro"
+],
+[
+216,
+"Giving Bots Real Jobs"
+],
+[
+409,
+"One Bot or a Team of Specialists"
+],
+[
+639,
+"Sharing Bots Across the Company"
+],
+[
+886,
+"Identity and Permissions for AI Coworkers"
+],
+[
+1117,
+"Bot-to-Bot Collaboration and Trust"
+],
+[
+1355,
+"The Workflow Behind 4,000 PRs a Month"
+],
+[
+1560,
+"Teaching Agents to Write Code You Trust"
+],
+[
+1741,
+"Building a Personal Software Factory"
+],
+[
+2024,
+"The Future of AI Coworkers"
+],
+[
+2207,
+"Rethinking the AI-Native Company"
+],
+[
+2413,
+"Teaching Agents to Check Their Own Work"
+],
+[
+2636,
+"How Much Code Review Is Enough?"
+],
+[
+2853,
+"Codebase Guardrails That Save Tokens"
+],
+[
+3140,
+"When Product Judgment Becomes the Bottleneck"
+],
+[
+3389,
+"From Finance to AI Engineering + Outro"
+]
+],
+"duration": 3606,
+"published": "2026-11-14",
+"title": "The Rise Of AI Coworkers",
+"track": {
+"chars": 64463,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 282883
+},
+"y9AALMeAeGI": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"<Untitled Chapter 1>"
+],
+[
+16,
+"Why guardrails inside the model aren’t enough"
+],
+[
+120,
+"The attack on Hugging Face, and why open models mattered"
+],
+[
+208,
+"Agent identity and the AI Passport"
+],
+[
+363,
+"Security as an unlocker for AI"
+],
+[
+513,
+"Why open source is more secure, not less"
+],
+[
+659,
+"Physical AI and the micro-duck"
+],
+[
+792,
+"Fine-tuning for everyone"
+],
+[
+851,
+"Who gets to build AI"
+]
+],
+"duration": 1000,
+"published": "2026-11-18",
+"title": "Can Open Source Make AI Agents Safer?",
+"track": {
+"chars": 17090,
+"kind": "manual",
+"lang": "en"
+},
+"views": 18234
 },
 "yC-TA-GsRLI": {
 "channel": "Microsoft Developer",
@@ -10069,6 +19672,98 @@
 "lang": "en-orig"
 },
 "views": 2879
+},
+"yC72iQx6rM0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 85,
+"published": "2026-11-03",
+"title": "Qodo brings company context into Codex code review",
+"track": {
+"chars": 1410,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 13912
+},
+"yJxZef1Ylok": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 154,
+"published": "2026-10-28",
+"title": "How Legora is transforming legal work with OpenAI",
+"track": {
+"chars": 2233,
+"kind": "manual",
+"lang": "en"
+},
+"views": 22007
+},
+"yLMjEpMio2w": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"Telecom Infrastructure’s Role in AI"
+],
+[
+507,
+"Deutsche Telekom’s Distributed Cloud and AI-RAN Pilot"
+],
+[
+583,
+"Edge AI Robotics with Agile Robots"
+],
+[
+689,
+"Orange’s Real-Time AI Translation Pilot with Nemotron"
+],
+[
+826,
+"European Telco AI Factories and AI Services"
+],
+[
+904,
+"AI-RAN: Moving to Software-Defined Radio Access Networks"
+],
+[
+1044,
+"NVIDIA Aerial RAN Computers: MGX Systems and DGX Spark"
+],
+[
+1258,
+"Elisa Demo: Running AI and RAN on Shared Infrastructure"
+],
+[
+1347,
+"BT’s Planned AI-RAN Trials and T-Mobile’s Commercial Call"
+],
+[
+1525,
+"Open 6G Research with NVIDIA Sionna and Aerial"
+],
+[
+1840,
+"Nemotron Models for Telecom Network Operations"
+],
+[
+1984,
+"Cisco and Nokia: AI Agents for Network Troubleshooting"
+],
+[
+2061,
+"Nokia and NVIDIA’s AI-RAN Partnership"
+]
+],
+"duration": 2280,
+"published": "2026-11-03",
+"title": "From AI Infrastructure to the 6G Future",
+"track": {
+"chars": 25280,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 24134
 },
 "yRKScx-TLmg": {
 "channel": "Microsoft Developer",
@@ -10220,6 +19915,19 @@
 },
 "views": 227875
 },
+"z-WZMjNsg-k": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 247,
+"published": "2026-10-28",
+"title": "Faster contract review. Broader legal analysis. | Legora’s Alex Fortescue-Webb",
+"track": {
+"chars": 4106,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 8658
+},
 "z1b8DRFwWgo": {
 "channel": "NVIDIA",
 "chapters": [
@@ -10285,6 +19993,32 @@
 "lang": "en-orig"
 },
 "views": 5346
+},
+"z1t-bp9UC3E": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 109,
+"published": "2026-10-01",
+"title": "Meet The Startup: Probabl: by the Creators of Scikit-Learn",
+"track": {
+"chars": 1716,
+"kind": "manual",
+"lang": "en"
+},
+"views": 11326
+},
+"z7tcQiyLK8E": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 136,
+"published": "2026-11-24",
+"title": "How Eli Lilly and Company Accelerates Drug Discovery with NVIDIA",
+"track": {
+"chars": 1848,
+"kind": "manual",
+"lang": "en"
+},
+"views": 30589
 },
 "zDuZmccxjlA": {
 "channel": "NVIDIA",
@@ -10368,6 +20102,104 @@
 "lang": "en-orig"
 },
 "views": 12374
+},
+"zUybw-9ejZ4": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 83,
+"published": "2026-10-26",
+"title": "Amp puts AI agents to work beyond code with OpenAI models",
+"track": {
+"chars": 1316,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 19435
+},
+"zi6kClQG76w": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Choosing a voice"
+],
+[
+22,
+"Custom voices"
+],
+[
+69,
+"Opening the call"
+],
+[
+109,
+"Prompting GPT-Live"
+]
+],
+"duration": 172,
+"published": "2026-12-04",
+"title": "Customizing GPT-Live",
+"track": {
+"chars": 2904,
+"kind": "manual",
+"lang": "en"
+},
+"views": 21711
+},
+"zjEKT_R5UaU": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 75,
+"published": "2026-12-02",
+"title": "Meet your dot in ChatGPT | Sarah",
+"track": {
+"chars": 1295,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 47005
+},
+"zoohZ1BiHs0": {
+"channel": "OpenAI",
+"chapters": [
+[
+0,
+"Introduction to Sophos"
+],
+[
+74,
+"The defenders window"
+],
+[
+150,
+"Technology and expertise"
+],
+[
+236,
+"Automating investigations"
+],
+[
+417,
+"Scaling talent efficiency"
+],
+[
+497,
+"Trust and human judgment"
+],
+[
+667,
+"Fundamentals of security"
+]
+],
+"duration": 823,
+"published": "2026-09-29",
+"title": "Building the partner ecosystem with Sophos",
+"track": {
+"chars": 13385,
+"kind": "manual",
+"lang": "en"
+},
+"views": 13073
 },
 "zrcCS9oHjtI": {
 "channel": "Anthropic",

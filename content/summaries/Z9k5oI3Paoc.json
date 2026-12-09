@@ -1,0 +1,26 @@
+{
+  "id": "Z9k5oI3Paoc",
+  "title_ja": "ChatGPTの「Businesses in ChatGPT」ベータ版を紹介",
+  "tldr": "事業者がChatGPT上で自社情報を管理し、言及状況の分析や顧客対応エージェントを使える新機能のベータ告知。",
+  "summary": "OpenAI による49秒の告知映像で、字幕は無い。概要欄によると、Business Hub で認証済みの事業者は自社情報や価格・在庫を含む商品フィードを更新でき、言及数やサイトへのクリックなどの集計を確認できる。米国の対象EC・オンラインサービス事業者は、ChatGPT 独自の回答とは区別された会話で顧客に答える Business Agent を作成できる。",
+  "points": [
+    "Business Hubで自社を登録した事業者は、情報更新と、価格・在庫を含む商品フィードの追加ができる（概要欄）",
+    "自社が引用された会話について、言及数・サイトクリック・よくある話題の集計を確認できる（概要欄）",
+    "米国の対象事業者はBusiness Agentを作れ、ChatGPTの独自回答とは明示的に区別された会話で顧客対応する（概要欄）"
+  ],
+  "moments": [],
+  "kind": "announcement",
+  "topics": [
+    "business"
+  ],
+  "audience": "ChatGPT上での自社の見え方を管理したい事業者",
+  "rating": 1,
+  "rating_reason": "字幕の無い短い告知映像で、情報は概要欄の機能説明に限られる",
+  "entities": [
+    "ChatGPT",
+    "OpenAI",
+    "Business Hub",
+    "Business Agent"
+  ],
+  "basis": "description"
+}

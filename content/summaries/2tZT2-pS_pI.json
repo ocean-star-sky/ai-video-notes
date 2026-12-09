@@ -1,0 +1,58 @@
+{
+  "id": "2tZT2-pS_pI",
+  "title_ja": "AIデザインがあふれる中で埋もれないサイトを作るには",
+  "tldr": "Magic Patterns共同創業者が自社ツールを実演し、スタートアップ4社のサイトを題材に「vibe coded」に見える要因と改善策を語る。",
+  "summary": "YCのAaron EpsteinがMagic Patterns（W23）CEOのAlex Danilowiczを迎えた回。非デザイナーの創業者2人が、テキストメッセージ分析アプリからピボットし約9か月でプロンプトからデザインを作るツールに至った経緯を語る。デモではCursorからMCP経由でキャンバスに描かせる操作や、画像やメモを置ける新キャンバスMagicOSで複数都市分の絵はがきを一括生成する例を示す。後半はEgo、Sentient OS、Cerenovus、Slashyのサイトを講評し、CTAが見つからない、スクロールジャック、過剰なグローや太字、定番フォント、投資家向けピッチ資料のような文面を「vibe coded」の兆候として挙げる。",
+  "points": [
+    "2023年10月のローンチ時、類似ツールはV0だけだった。社内ハッカソンで作ったMCPが今では主要な利用経路になったという",
+    "自社LPで入力欄を外したら転換率が大きく落ちた経験から、主要なCTAを最初の画面に置くよう勧める",
+    "スクロールジャック、強いグロー、無作為な太字、Instrument Serifなどの定番フォントをAI生成サイトの兆候として指摘",
+    "端末内のデータを扱う製品は、オンデバイス処理やデータの扱いを前面に示して信頼を得るべきだと両者が述べる",
+    "社員全員がサポート対応で利用者と話し、残り20%の仕上げに時間を使うことで速度と品質を両立させるという"
+  ],
+  "moments": [
+    {
+      "t": 277,
+      "label": "Magic PatternsとMCP連携のデモ開始"
+    },
+    {
+      "t": 592,
+      "label": "新キャンバスMagicOSの考え方"
+    },
+    {
+      "t": 1097,
+      "label": "サイト講評1: CTAが見えないEgo"
+    },
+    {
+      "t": 1472,
+      "label": "Sentient OSのスクロールジャックを批判"
+    },
+    {
+      "t": 1921,
+      "label": "Cerenovusの抽象的な文面を講評"
+    },
+    {
+      "t": 2219,
+      "label": "Slashyのデモ動画と社会的証明を講評"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "creative",
+    "startup",
+    "coding"
+  ],
+  "audience": "AIでサイトや試作を作る創業者・PM",
+  "rating": 2,
+  "rating_reason": "実在サイトに即したLP改善の指摘が具体的で、AI生成デザインを使う人に実用的",
+  "entities": [
+    "Magic Patterns",
+    "MagicOS",
+    "Alex Danilowicz",
+    "Aaron Epstein",
+    "Y Combinator",
+    "MCP",
+    "vibe coding"
+  ],
+  "basis": "transcript"
+}

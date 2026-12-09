@@ -1,0 +1,25 @@
+{
+  "id": "xAgq8ByWK0M",
+  "title_ja": "NVIDIA DGXの10年：単体システムからAIファクトリーへ",
+  "tldr": "NVIDIAがDGX-1発表から10年の歩みを、主な導入事例と世代ごとの製品を交えて振り返る記念映像。",
+  "summary": "NVIDIAがDGXシリーズ10周年を振り返るナレーション映像。新しいインターコネクトNVLinkと次世代GPUを備えたDGX-1を投入し、2016年に最初の1台をOpenAIへ届けたこと、2017年にMetaのFAIRがImageNetの学習を1時間で終えたことを紹介する。続いてDGX SuperPODで大規模クラスタを数日〜数週間で構築可能にし、Hopper、Blackwell、Grace Blackwell世代の事例としてMITRE、BNY、Lilly、DeepL、Foxconnを挙げる。最後にDGX Sparkと、推論トークンコストを最大10分の1にするとするVera Rubinのラック規模システムに触れる。",
+  "points": [
+    "2016年にDGX-1の最初の1台をOpenAIへ手渡しし、2017年にはMetaのFAIRがImageNetを1時間で学習した",
+    "DGX SuperPODにより、大規模AIクラスタを数か月〜数年ではなく数日〜数週間で構築できるようにしたと説明",
+    "導入例としてMITREの連邦AIサンドボックス、BNYのHopper搭載SuperPOD、Lillyの創薬を紹介",
+    "Grace Blackwell世代ではDeepLがWeb全体の翻訳時間を90%短縮し、FoxconnがスマートファクトリーのAIエージェントに使う",
+    "Vera Rubinのラック規模システムで推論トークンコストを最大10分の1に下げるとする"
+  ],
+  "moments": [
+    {"t": 37, "label": "最初のDGX-1をOpenAIへ届けた経緯"},
+    {"t": 68, "label": "DGX SuperPODによる大規模化"},
+    {"t": 160, "label": "DGX SparkとVera Rubinへの言及"}
+  ],
+  "kind": "promo",
+  "topics": ["infra", "business"],
+  "audience": "NVIDIAのAI基盤製品の歴史を知りたい人",
+  "rating": 1,
+  "rating_reason": "3分半の記念PR映像で、事例は列挙にとどまり詳しい説明はない",
+  "entities": ["NVIDIA DGX", "DGX-1", "DGX SuperPOD", "OpenAI", "Grace Blackwell", "Vera Rubin", "DGX Spark"],
+  "basis": "transcript"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "eojywvxqoLc",
+  "title_ja": "新しいフルスタックデザイナー：Shopifyデザイン責任者の制作手法",
+  "tldr": "Shopifyのデザインスタジオを率いるMarvin SchwaiboldがAIを使った制作工程を見せ、視聴者投稿サイト6件を講評する対談。",
+  "summary": "YCのAaron Epsteinが、Shopifyのプロダクトデザインスタジオを率いるMarvin Schwaiboldに聞く「Design Review」回。前半は元スタジオMollyの仕事、Sidekickの提案機能を組み込んだ管理画面の再設計、Codexとの往復で実写の草をシェーダーとして再現した週末プロジェクト、91回のプロンプトで作ったカルーセルを紹介。AIは出力を量産できるが良し悪しは判断できず、デザイナーは編集者として選別する役割になると語る。後半はEndstack、SkillSync、Instaplay、Mintlify、Knowlify、Instinct Spaceのサイトを、1ページ1目的、段階的開示、スクロールジャック回避の観点で講評する。",
+  "points": [
+    "制作の中心はFigmaからCodexなどのAIツールと端末へ移り、Figmaはアイデアを図で伝えるスクラッチパッドとして使う",
+    "AIは複雑な実装を書けるが見た目の良し悪しは分からない。課題を小さなサブタスクに分解して渡し、人が選別・編集する",
+    "草のシェーダーでは地形の起伏を示す地形図をAIに渡して精度が上がり、DialKitで変数を露出して誤りも見つけた",
+    "Sidekickの提案をホーム画面に出し、会話で商品説明の書き換えなどストアを直接操作させる管理画面を試作している",
+    "サイト講評の共通指摘は、主目的を1つに絞る、タブに情報を隠さない、AI生成の飾りを足さない、ネイティブスクロールを使う"
+  ],
+  "moments": [
+    {
+      "t": 935,
+      "label": "Sidekick提案を組み込んだ管理画面の試作"
+    },
+    {
+      "t": 1318,
+      "label": "実写の草をシェーダー化した過程の説明"
+    },
+    {
+      "t": 1616,
+      "label": "DialKitで変数を調整する仕組み"
+    },
+    {
+      "t": 1739,
+      "label": "創業者・デザイナーへの助言"
+    },
+    {
+      "t": 1993,
+      "label": "1ページ1目的の原則（Endstack講評）"
+    },
+    {
+      "t": 2196,
+      "label": "タブに情報を隠す問題（SkillSync）"
+    },
+    {
+      "t": 3366,
+      "label": "スクロールジャックへの批判"
+    },
+    {
+      "t": 3856,
+      "label": "Blossom Carouselの紹介"
+    }
+  ],
+  "kind": "interview",
+  "topics": [
+    "creative",
+    "coding",
+    "startup"
+  ],
+  "audience": "AIで試作まで行いたいデザイナーや創業者",
+  "rating": 3,
+  "rating_reason": "実際の制作工程と具体的なWeb講評が長尺で示され、実務に直結する",
+  "entities": [
+    "Marvin Schwaibold",
+    "Aaron Epstein",
+    "Shopify Sidekick",
+    "Codex",
+    "DialKit",
+    "Blossom Carousel",
+    "Mintlify"
+  ],
+  "basis": "transcript"
+}

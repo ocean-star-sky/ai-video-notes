@@ -1,0 +1,27 @@
+{
+  "id": "XvJmQjf80-4",
+  "title_ja": "SQL Server 2025：どこで動かしてもAIに対応",
+  "tldr": "SQL Server 2025のベクトル検索、エンジン内RAG、最適化ロック、開発者向け新機能、Azure Localでの主権クラウド構成が分かる。",
+  "summary": "Azure DataのプリンシパルアーキテクトBob Wardが、SQL Server 2025の新機能を解説する。T-SQLでモデル定義を宣言し、ローカルでもクラウドでも同じ方法で埋め込みを生成、ベクトル型とインデックスで既存のWHERE句と組み合わせた検索ができると説明。ストアドプロシージャ内でチャット補完モデルを呼ぶRAGパターンも示した。エンジン面では最適化ロックのデモでロックエスカレーションによるブロッキング解消を実演し、ネイティブJSON型、正規表現、変更イベントストリーミング、Data API builderを紹介。最後にAzure LocalとFoundry Localでデータ、アプリ、AIを主権環境内に収める構成を示した。",
+  "points": [
+    "ベクトル検索はモデル定義、ベクトル型への埋め込み生成、インデックス作成、プロンプトの埋め込み化、類似検索の5段階で構成される",
+    "ストアドプロシージャ内でRAGを組み、構造化JSONで応答を受け、台帳テーブルにAI操作を変更不能な記録として残せる",
+    "エンジンには40の新機能があり、最適化ロックを有効にすると1万行更新と別範囲の更新が互いにブロックしなくなった",
+    "Data API builderはJSON設定だけでMCPサーバーとして動き、ストアドプロシージャをエージェントのツールとして公開できる",
+    "Azure Local上でFoundry LocalのモデルをSQL Serverから呼ぶ構成なら、クラウド版へもエンドポイント変更だけで移行できるとした"
+  ],
+  "moments": [
+    {"t": 122, "label": "SQL Server内のベクトル検索の仕組み"},
+    {"t": 313, "label": "診療所の端末で動くAIアプリの構成例"},
+    {"t": 590, "label": "最適化ロックによるブロッキング解消のデモ"},
+    {"t": 713, "label": "Data API builderとMCPサーバー化"},
+    {"t": 1022, "label": "Azure Localで動く主権クラウド構成"}
+  ],
+  "kind": "explainer",
+  "topics": ["coding", "infra"],
+  "audience": "SQL Serverの移行やAI連携を検討するDB管理者・開発者",
+  "rating": 2,
+  "rating_reason": "新機能を構成例とデモで具体的に示すが、各機能の説明は概観にとどまる",
+  "entities": ["SQL Server 2025", "Bob Ward", "T-SQL", "RAG", "Data API builder", "Azure Local", "Foundry Local"],
+  "basis": "transcript"
+}

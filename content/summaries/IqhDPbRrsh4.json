@@ -1,0 +1,49 @@
+{
+  "id": "IqhDPbRrsh4",
+  "title_ja": "科学・製造・エンジニアリング向けスーパーAIエージェント（GTC Berlin 2026）",
+  "tldr": "NVIDIA Agent Toolkit製エージェントをLila Sciences、Siemens、Dassault Systèmesが創薬・生産計画・車両設計に使う例。",
+  "summary": "NVIDIAが、エージェントの構成要素（モデル、ハーネス、知識基盤、ツール、アクセスを制御するOpenShell）と、企業の知見を独自エージェントに変えるNVIDIA Agent Toolkitを紹介する。Lila SciencesではNemotron上のIrisエージェントがB細胞リンパ腫の治療法設計を実験計画に落とし、BioNeMoで仮想実験を回してロボットで検証する。SiemensのErlangen工場ではCosmosで合成データを作り検査モデルを学習し、生産計画をOmniverseで検証。Dassault Systèmesの事例では、AuraとLeoがVolkswagen Golfのドア設計をTiguan向けに改変し、振動の問題を見つけて修正する流れを示す。",
+  "points": [
+    "エージェントの要素をモデル、ハーネス、知識基盤、ツールとし、アクセスと実行の範囲をNVIDIA OpenShellで制御するとしている。",
+    "Lila SciencesのIrisエージェントはNemotron上で動き、BioNeMoのツールでタンパク質設計やRNA最適化の仮想実験を大量に行い、候補をロボットで作製・試験する。",
+    "SiemensのErlangen電子工場では、Cosmosで仮想試作と合成データを生成し、生産開始前に検査モデルを学習・検証する。",
+    "Dassault Systèmesの例では、ENOVIAで計画、CATIAでGolfのドアをTiguan向けに改変し、Simuliaのシミュレーションで振動問題を検出して設計を修正する。"
+  ],
+  "moments": [
+    {
+      "t": 1,
+      "label": "エージェントを構成する要素の説明"
+    },
+    {
+      "t": 50,
+      "label": "Lila Sciencesの治療法設計エージェント"
+    },
+    {
+      "t": 91,
+      "label": "Siemens Erlangen工場の生産準備"
+    },
+    {
+      "t": 121,
+      "label": "Dassault SystèmesのGolfドア設計改変"
+    }
+  ],
+  "kind": "demo",
+  "topics": [
+    "agents",
+    "business",
+    "science"
+  ],
+  "audience": "製造業や研究開発へのエージェント導入を検討する人",
+  "rating": 2,
+  "rating_reason": "3社の具体的な活用の流れが分かるが、成果の数値や詳細はない",
+  "entities": [
+    "NVIDIA Agent Toolkit",
+    "NVIDIA OpenShell",
+    "Lila Sciences",
+    "Siemens",
+    "Dassault Systèmes",
+    "Nemotron",
+    "BioNeMo"
+  ],
+  "basis": "transcript"
+}

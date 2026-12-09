@@ -1,0 +1,18 @@
+{
+  "id": "Jwp2aZDSVss",
+  "title_ja": "Copilot Workspacesの紹介（Microsoft Ignite 2026）",
+  "tldr": "共有プロジェクトやTeamsでのAutopilotとの協働など、複数人で使うCopilot WorkspacesをIgnite 2026で紹介する短い動画。",
+  "summary": "MicrosoftがIgnite 2026に合わせて公開した80秒の動画。字幕は無い。概要欄によれば、Satya NadellaがCopilot Workspacesを発表した。Copilotは「マルチプレイヤー」になり、Copilot Workspacesでの共有プロジェクトや、Microsoft TeamsでAutopilotと並んで働く形で、人とエージェントの両方のために作られたと説明する。",
+  "points": [
+    "Ignite 2026でSatya NadellaがCopilot Workspacesを発表したと概要欄は記す",
+    "共有プロジェクトや、Microsoft TeamsでAutopilotと協働する形でCopilotを複数人で使えるようにする"
+  ],
+  "moments": [],
+  "kind": "announcement",
+  "topics": ["agents", "business"],
+  "audience": "Microsoft 365 Copilotの新機能を追う人",
+  "rating": 1,
+  "rating_reason": "字幕が無い1分強の紹介動画で、機能の詳細は基調講演本編に譲られている",
+  "entities": ["Copilot Workspaces", "Microsoft Ignite 2026", "Satya Nadella", "Microsoft Teams", "Autopilot"],
+  "basis": "description"
+}

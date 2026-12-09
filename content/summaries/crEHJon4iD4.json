@@ -1,0 +1,19 @@
+{
+  "id": "crEHJon4iD4",
+  "title_ja": "Sullivan & CromwellがCodexで法務ツールを開発",
+  "tldr": "Sullivan & CromwellのJohn Savvaが、Codexで作った契約書レビューツールの流れを1分で説明する事例動画。",
+  "summary": "法律事務所Sullivan & CromwellのJohn Savvaが、Codexを使って独自の法務アプリケーションを作っていると語る1分の動画。相手方弁護士から受け取った契約書の草案を、取引に合った先例や、依頼者の立場・市場慣行・自らの見解を反映したプレイブックとともにAIモデルへ入力すると、弁護士が単独で行うより速く、論点をまとめたメモと修正履歴付きの修正案が返る。判断の根拠はすべて確認でき、弁護士が修正案を見直して変更・採否を決めたうえで依頼者に提供する。より深い分析と高度な成果物を依頼者に出せるようになったと述べる。",
+  "points": [
+    "Codexなどのコーディングツールで、事務所独自の法務アプリケーションを作っている",
+    "契約書草案、先例、依頼者の立場を反映したプレイブックを入力すると、論点メモと修正履歴付きの修正案が返る",
+    "判断の根拠を確認でき、弁護士が修正案を見直して採否を決めてから依頼者に提供する"
+  ],
+  "moments": [],
+  "kind": "case",
+  "topics": ["business", "coding"],
+  "audience": "法務業務へのAI導入を検討する弁護士・法務担当",
+  "rating": 1,
+  "rating_reason": "1分の事例紹介で、ツールの画面や精度の検証は示されない",
+  "entities": ["Sullivan & Cromwell", "John Savva", "Codex", "Agreement Analyzer", "OpenAI"],
+  "basis": "transcript"
+}

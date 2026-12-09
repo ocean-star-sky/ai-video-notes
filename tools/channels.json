@@ -1,0 +1,34 @@
+{
+  "_note": "Channels and selection rules carried over from the old youtube_summarizer_bot.py (WATCH_CHANNELS, check_ai_relevance, is_youtube_short). Edit this file to follow or drop a channel. specialist=true: every regular video is collected. specialist=false: only videos whose title matches a keyword.",
+  "channels": [
+    {"label": "Tesla", "handle": "@Tesla", "specialist": false},
+    {"label": "SpaceX", "handle": "@SpaceX", "specialist": false},
+    {"label": "OpenAI", "handle": "@OpenAI", "specialist": true},
+    {"label": "Google DeepMind", "handle": "@GoogleDeepMind", "specialist": true},
+    {"label": "Google", "handle": "@Google", "specialist": false},
+    {"label": "NVIDIA", "handle": "@NVIDIA", "specialist": true},
+    {"label": "Anthropic", "handle": "@anthropic-ai", "specialist": true},
+    {"label": "Meta", "handle": "@meta", "specialist": false},
+    {"label": "Microsoft", "handle": "@Microsoft", "specialist": false},
+    {"label": "Microsoft Developer", "handle": "@MicrosoftDeveloper", "specialist": false},
+    {"label": "Perplexity AI", "handle": "@perplexity_ai", "specialist": true},
+    {"label": "Figure AI", "handle": "@Figure_robot", "specialist": true},
+    {"label": "Scale AI", "handle": "@Scale_AI", "specialist": true},
+    {"label": "The Economist", "handle": "@TheEconomist", "specialist": false},
+    {"label": "Lex Fridman", "handle": "@lexfridman", "specialist": false},
+    {"label": "Dwarkesh Patel", "handle": "@DwarkeshPatel", "specialist": false},
+    {"label": "Y Combinator", "handle": "@ycombinator", "specialist": true}
+  ],
+  "keywords_en": [
+    "ai", "artificial intelligence", "fsd", "full self-driving", "autopilot", "optimus", "robot", "robotics",
+    "humanoid", "grok", "xai", "neural", "neuralink", "dojo", "supercomputer", "agi", "llm", "compute",
+    "autonomous", "machine learning", "agent", "agents", "agentic", "copilot", "gtc", "gemini", "chatgpt",
+    "gpt", "claude", "antigravity", "rubin", "blackwell", "spectrum", "semiconductor", "deepseek", "deepmind",
+    "prompt", "prompts", "diffusion", "transformer", "transformers", "o1", "o3", "rag", "mcp", "plugin",
+    "plugins", "megapack", "autobidder", "coder", "coding agent", "spec", "specs", "vla", "reasoning"
+  ],
+  "keywords_ja": [
+    "人工知能", "自動運転", "ロボット", "エージェント", "トークン", "半導体", "推論", "基盤モデル", "マルチモーダル",
+    "生成ai", "機械学習"
+  ]
+}

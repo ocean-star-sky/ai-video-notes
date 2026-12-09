@@ -1,0 +1,25 @@
+{
+  "id": "Y0TCFh57s2A",
+  "title_ja": "Siteに外部ツールをつなぐ（ChatGPT Sites入門 第3回）",
+  "tldr": "ChatGPT Sitesでプラグインを使い、作成者の接続でダッシュボードを作る方法と、訪問者が自分のアカウントをつなぐ方法を示す。",
+  "summary": "OpenAIのGabrielが、ChatGPT Sitesで外部ツールを使う2つの場面を説明する。仕組みはプラグインで、ChatGPTのディレクトリから探して接続する。1つ目はSite作成時の利用で、接続済みのStripe、HubSpot、Linearをタグ付けして指示し、支払い・営業パイプライン・製品マイルストーンをまとめた非公開ダッシュボードを作る。共有しても閲覧者が元のアカウントにアクセスできるわけではない。スケジュールタスクで毎朝9時に更新させ、適切なプラグインが無ければcomputer useも使えるとする。2つ目は訪問者による利用で、デザイン依頼時に本人のSlack接続でスレッドを投稿する例や、テンプレートからGmailの下書きを作る例を見せる。",
+  "points": [
+    "Sitesはプラグインで外部ツールとつながり、使い方はSite作成時と訪問者の利用時の2通り",
+    "Stripe、HubSpot、Linearをタグ付けして指示すると、作成者の接続から情報を集めたダッシュボードを生成できる",
+    "Siteを共有しても、閲覧者は表示された情報を見られるだけで、元のアカウントへのアクセス権は得ない",
+    "スケジュールタスクで定期更新でき、サイドバーでプロンプトや時刻を調整する。対応プラグインが無ければcomputer useで情報を取得する",
+    "訪問者は自分のSlack接続をSiteに許可し、投稿前にメッセージを確認できる。テンプレートからGmail下書きを作る例も示す"
+  ],
+  "moments": [
+    {"t": 39, "label": "接続済みツールでダッシュボードを作成"},
+    {"t": 96, "label": "毎朝9時の定期更新を設定"},
+    {"t": 127, "label": "訪問者が自分のSlackを接続して投稿"}
+  ],
+  "kind": "tutorial",
+  "topics": ["howto", "business"],
+  "audience": "ChatGPT Sitesで社内ツールを作りたい人",
+  "rating": 2,
+  "rating_reason": "誰のアカウントで外部ツールを使うかの区別を短く実演で示す入門回",
+  "entities": ["ChatGPT Sites", "OpenAI", "Stripe", "HubSpot", "Linear", "Slack", "scheduled tasks"],
+  "basis": "transcript"
+}

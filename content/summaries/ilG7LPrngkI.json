@@ -1,0 +1,32 @@
+{
+  "id": "ilG7LPrngkI",
+  "title_ja": "AI による検知と対応：Cloudflare の Mark Anderson",
+  "tldr": "Cloudflare の Mark Anderson が、社内のセキュリティチームが AI で検知と対応を自動化している考え方を短く語る。",
+  "summary": "OpenAI が公開した46秒の短いインタビュー。Cloudflare の Mark Anderson は、セキュリティ対策は誰かのオフィスにとどまらず、あらゆる場所に必要だと述べる。従来のセキュリティチームは次々に現れる脆弱性やアラートをもぐら叩きのように処理するしかなく、SOC に十分な人数を雇うことはできないと指摘する。Cloudflare 社内ではセキュリティチームが AI を大きく活用し、検知と対応を自動化しているという。OpenAI などが提供する自動化で単純作業を機械に任せ、人は重要な判断に集中できると語る。",
+  "points": [
+    "従来のセキュリティ運用は脆弱性やアラートへのもぐら叩きで、人手を増やしても追いつかないと指摘",
+    "Cloudflare のセキュリティチームは AI で検知と対応を自動化していると述べる",
+    "OpenAI などの自動化で単純作業を機械に任せ、人は最も重要な部分の判断に集中できるとする"
+  ],
+  "moments": [
+    {
+      "t": 30,
+      "label": "単純作業を機械に任せ人は判断に集中"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "safety",
+    "business"
+  ],
+  "audience": "セキュリティ運用への AI 導入を考える担当者",
+  "rating": 1,
+  "rating_reason": "46秒の短い証言で、導入方法や効果の具体的な説明が無いため",
+  "entities": [
+    "Cloudflare",
+    "Mark Anderson",
+    "OpenAI",
+    "SOC"
+  ],
+  "basis": "transcript"
+}

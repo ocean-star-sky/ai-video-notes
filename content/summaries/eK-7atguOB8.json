@@ -1,0 +1,27 @@
+{
+  "id": "eK-7atguOB8",
+  "title_ja": "Database Agents：Fabric でのデータベース管理の新しい方法",
+  "tldr": "Fabric Database Hub の Database Agent が問題を検出し SSMS や VS Code の調査へつなぐ流れと、自律化までのロードマップが分かる。",
+  "summary": "Microsoft の Patrick LeBlanc が、Fabric Database Hub に組み込まれた Database Agent をデモ付きで解説する。ダッシュボードを人が見張る従来型から、エージェントが黙って観察し重要な問題だけを証拠付きで知らせる形に変えると位置づけ、検出・理解・判断・結果の検証・記憶という運用ループを示す。デモでは監視対象と約8種類のシナリオの選択、負荷を再現するワークロードで起こしたブロッキングの検出、承認制のセッション停止、文脈付きで SSMS を開き GitHub Copilot で調査する流れを見せる。さらに VS Code の Copilot から環境全体を診断するスキルの試作と今後の計画を紹介する。",
+  "points": [
+    "監視シナリオはブロッキング、長時間クエリ、インデックス、CPU・メモリ・IO の高負荷、プランの退行など約8種類。現時点の対応は SQL Server のみ",
+    "検出にはしきい値を設けて雑音を抑える。ブロッキングでは先頭のブロッカーとなるストアドプロシージャ、ブロック関係、発生時間帯を示す",
+    "セッションの停止はユーザーの承認が必要で、エージェントが自律的に実行することは現時点ではない",
+    "試作スキルでは VS Code の GitHub Copilot に環境全体の状態を尋ねると、Hub のテレメトリから要注意のデータベースと次に使うプロンプトを提示する",
+    "ロードマップは Ignite で機能追加、FabCon で GA と結果の検証、その後に記憶を持たせ、監査・取り消し可能な制御のもとで自律化を目指す"
+  ],
+  "moments": [
+    {"t": 99, "label": "検出から検証・記憶までの運用ループ"},
+    {"t": 240, "label": "Database Agent の設定と監視シナリオ"},
+    {"t": 430, "label": "ブロッキングの検出と承認制の対処"},
+    {"t": 669, "label": "VS Code での環境全体の診断スキル"},
+    {"t": 840, "label": "自律化までのロードマップ"}
+  ],
+  "kind": "demo",
+  "topics": ["agents", "business"],
+  "audience": "SQL Server や Fabric を運用する DBA・開発者",
+  "rating": 2,
+  "rating_reason": "画面操作と今後の計画が具体的に分かるが、対象が SQL 運用者に限られる製品デモ",
+  "entities": ["Microsoft Fabric", "Fabric Database Hub", "Database Agent", "SSMS", "GitHub Copilot", "VS Code", "Patrick LeBlanc"],
+  "basis": "transcript"
+}

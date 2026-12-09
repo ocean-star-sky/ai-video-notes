@@ -1,0 +1,27 @@
+{
+  "id": "CkkL7RejIr8",
+  "title_ja": "Copilot導入とROIを高めるための現場の教訓",
+  "tldr": "元MicrosoftのStephen Roseが、Microsoft 365 Copilotで投資対効果を出すための目標設定、変革管理、データ整理、更新追跡の進め方を語る。",
+  "summary": "Envision TechnologiesのCTOで、Microsoftに15年在籍したStephen Roseによる短縮版講演。5,000人規模の企業ならCopilotに年約180万ドルを投じる計算になり、ITプロジェクトとして成功と見なされるにはROIの証明が必要だと述べる。よくある失敗として、ChatGPTやClaudeの個別契約や無料版の業務利用を挙げ、問うべきは「自社環境がAIに情報を扱わせられるほど安全か」だとする。続いて成功の定義を全社に共有すること、15/70/15の考え方で中間層に注力する変革管理、冗長・古い・瑣末なデータ（ROT）の整理とAzureのコールドストレージへの退避、Scoutを使ったロードマップ追跡の自動化を、顧客事例を交えて説明する。",
+  "points": [
+    "5,000人企業でCopilotの費用は1人年360ドル、計約180万ドル。ITプロジェクトは年20%のROIが求められ、約35万ドル分の効果を示す必要があるという",
+    "15/70/15ルール：熱心な15%と拒否する15%には時間をかけず、中間の70%に職種ごと2人以上のチェンジチャンピオンで働きかける",
+    "Takeda Pharmaceuticalsでは活用法の短い動画投稿に休暇やギフトカードを報奨とし、2万本超の動画ライブラリができた",
+    "メールは12〜18か月、文書は3年超かつ90日間アクセスのないものをアーカイブし、Azureコールドストレージへ移してコストと回答品質を改善する",
+    "2025年6月〜2026年5月にCopilotは316の機能を追加。ScoutでMicrosoftのロードマップを毎日確認し、Loopにまとめる。1回の実行コストは約3ドル"
+  ],
+  "moments": [
+    {"t": 108, "label": "ChatGPTやClaudeの個別契約という失敗"},
+    {"t": 206, "label": "問うべきは自社環境の安全性"},
+    {"t": 493, "label": "15/70/15ルールと変革管理"},
+    {"t": 676, "label": "データ品質とROTの整理"},
+    {"t": 920, "label": "Scoutで機能更新を追跡する方法"}
+  ],
+  "kind": "talk",
+  "topics": ["business", "howto"],
+  "audience": "Microsoft 365 Copilotの全社展開を担うIT・推進担当",
+  "rating": 2,
+  "rating_reason": "導入実務の具体的な数値と手順はあるが、短縮版の講演で論拠の説明は浅い",
+  "entities": ["Microsoft 365 Copilot", "Stephen Rose", "Envision Technologies", "SharePoint", "Azure", "Scout", "Takeda Pharmaceuticals"],
+  "basis": "transcript"
+}

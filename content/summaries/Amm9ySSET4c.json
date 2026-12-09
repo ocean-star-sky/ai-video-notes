@@ -1,0 +1,38 @@
+{
+  "id": "Amm9ySSET4c",
+  "title_ja": "CoinbaseとOpenAI Private Intelligence",
+  "tldr": "CoinbaseのRob Witoffが、ゼロデータ保持やガードレールを条件にOpenAIのモデルを全社で使う理由を語る約1分の事例紹介。",
+  "summary": "CoinbaseのRob Witoffが、OpenAIのモデルを社内で使う上での信頼の根拠を語る約1分の動画。Coinbaseでは全従業員が最新のOpenAIモデルを提供直後から使えるという。OpenAIを信頼する理由として、モデルのセキュリティへの投資とガードレールのバランスを挙げ、クエリやセッションに必要な範囲を超えてデータを保存しないゼロデータ保持を前提条件とする。AI活用の最初の取り組みは品質基準の引き上げで、適切なガードレールがあれば速く動けるとし、全社のエンジニアリングの速度がここ数年で3〜4倍になったと述べる。概要欄ではこれをOpenAI Private Intelligenceとして紹介している。",
+  "points": [
+    "Coinbaseでは全従業員が最新のOpenAIモデルを提供直後から使えるという",
+    "信頼の理由として、モデルのセキュリティ投資とガードレールのバランスを挙げる",
+    "クエリやセッションに必要な範囲を超えてデータを保存しないゼロデータ保持を前提条件とする",
+    "AI活用は品質基準の引き上げから始め、エンジニアリング速度が3〜4倍になったと語る"
+  ],
+  "moments": [
+    {
+      "t": 0,
+      "label": "全従業員が最新モデルを使える体制"
+    },
+    {
+      "t": 30,
+      "label": "品質向上とエンジニアリング速度3〜4倍の話"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "business",
+    "safety"
+  ],
+  "audience": "企業でのAI利用とデータ管理を検討する担当者",
+  "rating": 1,
+  "rating_reason": "データ管理の考え方は分かるが、1分程度の事例PRで具体策が少ないため。",
+  "entities": [
+    "Coinbase",
+    "Rob Witoff",
+    "OpenAI Private Intelligence",
+    "ゼロデータ保持",
+    "ガードレール"
+  ],
+  "basis": "transcript"
+}

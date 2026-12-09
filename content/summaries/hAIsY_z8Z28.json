@@ -1,0 +1,22 @@
+{
+  "id": "hAIsY_z8Z28",
+  "title_ja": "IntuitがNightFalconとOpenAIで脆弱性を調査する方法",
+  "tldr": "IntuitとOpenAIが作ったセキュリティレビュー基盤NightFalconの検出精度と使い方を、Intuitのサイバーセキュリティ担当VPが語る。",
+  "summary": "IntuitのVice President of CybersecurityであるErick Leeが、OpenAIと構築したAIによるセキュリティレビュー基盤NightFalconを紹介する。検出された脆弱性の87%が真陽性で、Intuitが修正したという。実際のユーザーセッションでログインし、製品の深い階層まで進む必要がある問題は多くのツールが苦手とするが、Codexを使うとコードを読むだけでなく製品を一歩ずつ操作して全体を検証できると説明する。チームは設計上の欠陥の検討や開発チームとの対話に時間を割けるようになったと述べる。",
+  "points": [
+    "NightFalconの検出結果の87%が実在する脆弱性で、Intuitが修正した",
+    "実ユーザーのログインが必要な深い階層の問題も、コードと実際の操作の両面から調べられる",
+    "概要欄によれば、Intuitの業務文脈とDaybreak Blue・Daybreak Red経由のOpenAIモデルを組み合わせている",
+    "自動化により、セキュリティチームは設計上の欠陥の検討や安全な製品づくりの議論に注力できる"
+  ],
+  "moments": [
+    {"t": 30, "label": "Codexでアプリ全体を検証できる理由"}
+  ],
+  "kind": "case",
+  "topics": ["safety", "coding", "business"],
+  "audience": "AIでセキュリティ診断を効率化したい担当者",
+  "rating": 2,
+  "rating_reason": "短い事例だが、検出精度の数値と検証の進め方が具体的に語られる",
+  "entities": ["Intuit", "NightFalcon", "Erick Lee", "Codex", "Daybreak Blue", "Daybreak Red"],
+  "basis": "transcript"
+}

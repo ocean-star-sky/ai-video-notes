@@ -1,0 +1,27 @@
+{
+  "id": "wZYnJfL4c2Y",
+  "title_ja": "ClawLabs：オープンソースを共同で作る（DevDay 2026）",
+  "tldr": "OpenClaw の開発チームがエージェントのセッションを共有して共同開発する方法と、OpenClaw Enterprise のオープンソース化が分かるセッション。",
+  "summary": "OpenAI DevDay 2026 のセッション。OpenClaw のメンテナー Peter が、CLI から Codex Desktop、複数マシンへと移った自身のワークフローを振り返り、チーム全員が互いのエージェントセッションを見て指示もできるチームサーバーを実演する。PR の「なぜ」がプロンプトから分かる利点、ダッシュボードやプラグインをサーバー上に集める運用、継続監視の loop と終了状態を持つ goal の使い分けを語る。後半は Kevin Lin が、マルチテナント化とセキュリティ境界を加える制御プレーン OpenClaw Enterprise（OCE）のオープンソース公開を発表し、エージェント作成をデモする。",
+  "points": [
+    "OpenClaw は OpenClaw Foundation（独立した非営利団体）が所有するオープンソースの常駐エージェント基盤で、OpenAI が支援していると説明",
+    "チームサーバーでは互いのセッションを閲覧・指示でき、プロンプトが見えることで衝突が減り、ミスの早期発見につながったという",
+    "非同期DBアクセスへの移行を進める goal は18日間動き続け、100件超の PR をマージしたと紹介",
+    "OCE は信頼済み処理とエージェントの分離、サンドボックス、別モデルによる auto-review、専用サービスアカウントで安全性を確保する",
+    "OpenAI 社内では400超の Claw が稼働し、Codex の issue のトリアージや修正のマージまで担っていると述べる"
+  ],
+  "moments": [
+    {"t": 205, "label": "OpenClaw の概要とガバナンス"},
+    {"t": 646, "label": "PR にプロンプトを残す試みと課題"},
+    {"t": 1173, "label": "loop と goal の使い分け"},
+    {"t": 1485, "label": "OpenClaw Enterprise の安全機構"},
+    {"t": 1660, "label": "プリセットでエージェントを作成するデモ"}
+  ],
+  "kind": "talk",
+  "topics": ["agents", "coding"],
+  "audience": "チームでコーディングエージェントを運用する開発者",
+  "rating": 2,
+  "rating_reason": "具体的な運用例と OCE 発表があるが、デモ中心で個々の解説は浅め",
+  "entities": ["OpenClaw", "OpenClaw Enterprise", "OpenClaw Foundation", "Codex", "Kevin Lin", "OpenAI DevDay 2026"],
+  "basis": "transcript"
+}

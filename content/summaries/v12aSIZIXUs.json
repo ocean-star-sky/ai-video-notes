@@ -1,0 +1,29 @@
+{
+  "id": "v12aSIZIXUs",
+  "title_ja": "ローンチ動画の本当の作り方",
+  "tldr": "Hey ClickyのFarza Majeedが、デモを毎日のローンチとして発信する方法、台本、チャネル別の転換率、機材を実例で語る。",
+  "summary": "YCのStartup Schoolで、Hey Clicky創業者でBuildspace元創業者のFarza MajeedがAaron Epsteinと対談する。高額な制作動画で一度に勝負するより、作ったものを短いデモ動画として頻繁に出すべきだと主張し、自身の投稿を画面に映して冒頭の掴みや構成、台本の書き方を解説する。再生数ではなくダウンロード数や継続利用者で成果を測り、Twitter、YouTube、Instagram、TikTokの転換率の違いを数字で示す。最初の採用を映像制作者にした理由、音声品質を最優先する機材選び、30日間毎日投稿する課題も提示する。",
+  "points": [
+    "Twitterで約300万再生のClicky動画は約7,000ダウンロード、5日連続で使ったのは約100人。再生数より利用者を見る",
+    "構成は「自分は誰か、何が起きているか、何を作っているか、見せる」。1分動画なら最初の10秒前後で何を・なぜを伝える",
+    "自然に話しているように見える動画も全編台本。3日前に書き、何度も口に出して練習してから撮る",
+    "転換率はTwitterが最低で、YouTubeは2万再生でも約20%がダウンロード。流入の約70%はInstagramで、デザイン会社向けTikTokで約50件の見込み客",
+    "機材はScreen Studio、iPhone、SonyのFXシリーズとDJIのマイク、DaVinci。最重要は音声品質で、最初の採用は映像制作者"
+  ],
+  "moments": [
+    {"t": 176, "label": "ローンチではなく毎週デモを出すという考え方"},
+    {"t": 428, "label": "300万再生より7,000DLと継続利用者100人"},
+    {"t": 598, "label": "自然に聞こえる台本の書き方"},
+    {"t": 1252, "label": "Instagramで2,100万再生の動画の掴みと構成"},
+    {"t": 1862, "label": "チャネル別の転換率の違い"},
+    {"t": 2498, "label": "音声品質が最も重要という機材の話"},
+    {"t": 2741, "label": "30日間毎日1本投稿する課題"}
+  ],
+  "kind": "interview",
+  "topics": ["startup", "creative", "business"],
+  "audience": "自社プロダクトを動画で発信したい創業者",
+  "rating": 3,
+  "rating_reason": "実際の投稿と転換率の数字を示しながら、台本、構成、機材まで実務的に語っている",
+  "entities": ["Farza Majeed", "Hey Clicky", "Buildspace", "Aaron Epstein", "Y Combinator", "Screen Studio", "DaVinci Resolve"],
+  "basis": "transcript"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "J9GDIAewjPY",
+  "title_ja": "産業エッジでAIエージェントを動かす方法",
+  "tldr": "設備をAIエージェントにつなぐフィジカルAIのハイブリッド構成を、Azure IoT OperationsやFoundry Localなどの構成要素に沿って説明する。",
+  "summary": "Microsoftのデジタルオペレーションチームのプロダクトマネージャー、Jason Farmerが、フィジカルAIを実現するアーキテクチャを図解する。クラウド接続デバイスはAzure IoT Hubへ直接つながり、現場デバイスはAzure LocalまたはArc対応サーバー上のArc対応Kubernetesで動くAzure IoT Operationsを経由する。同じ環境のFoundry LocalでAIワークロードをオンプレミス実行し、両経路のデータはMicrosoft Fabricに集まり、Azure Resource Managerで管理する。目的は「仮想同僚」で、クラウドが切れても現場で動き続けるOT仮想同僚と、FoundryやFabric上からTeamsやDynamicsで現場・情報系の従業員に届く仮想同僚の2種類を示す。",
+  "points": [
+    "クラウド接続デバイスはAzure IoT Hubへ、現場デバイスはArc対応Kubernetes上のAzure IoT Operations経由でつながる",
+    "Foundry LocalでAIワークロードをオンプレミス実行し、両経路のデータをMicrosoft Fabricに集約、Azure Resource Managerで一元管理する",
+    "OT仮想同僚はFoundry Local上のエージェントで、ネットワーク断でクラウドが切れても現場で動作を続ける",
+    "もう一方の仮想同僚はMicrosoft FoundryかFabric上で動き、TeamsやDynamics経由で現場作業者や情報系の従業員に届く"
+  ],
+  "moments": [
+    {"t": 33, "label": "クラウド接続と現場接続の2つの経路"},
+    {"t": 93, "label": "データがMicrosoft Fabricに集まる流れ"},
+    {"t": 123, "label": "仮想同僚とOT仮想同僚のオフライン動作"}
+  ],
+  "kind": "explainer",
+  "topics": ["agents", "infra", "business"],
+  "audience": "工場設備とAzureの連携構成を検討するエンジニア",
+  "rating": 2,
+  "rating_reason": "短いが構成要素とデータの流れを具体的に示しており、Azureで産業IoTを組む人には参考になる",
+  "entities": ["Azure IoT Operations", "Foundry Local", "Azure IoT Hub", "Microsoft Fabric", "Azure Arc", "Jason Farmer"],
+  "basis": "transcript"
+}

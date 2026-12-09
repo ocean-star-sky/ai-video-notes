@@ -1,0 +1,49 @@
+{
+  "id": "2lOcF3Gw39o",
+  "title_ja": "Code with Cosmos：Azure Cosmos DBでのAI支援開発",
+  "tldr": "空のフォルダと仕様書から、ローカルのCosmos DBエミュレーターとGitHub Copilotを使ってAI旅行プランナーを作る流れを紹介するシリーズ第1回。",
+  "summary": "MicrosoftのMarko HottiとPatty Chowが、Azure Cosmos DBアプリをAI支援で開発する手順を紹介するシリーズ初回。最初のデータモデルやパーティション設計が後のコストに響くという課題を示し、Linux用エミュレーター、VS CodeのGitHub Copilot、ベストプラクティスを教えるAgent Kit、データに接続するMCP Toolkitを組み合わせる構成を説明する。短いPRDを読ませてデータモデルとコンテナー設計を提案させ、データ層のコード生成、シードデータ投入、自然言語からのベクトルクエリ作成までをローカルで進める。Azureサブスクリプションは不要で、次回はベクトル・全文・ハイブリッド検索を扱うと予告する。",
+  "points": [
+    "構成はローカルのCosmos DBエミュレーター、VS CodeのGitHub Copilot、Agent Kit、MCP Toolkitの4つで、Azureサブスクリプションは不要",
+    "Agent Kitはコーディング支援にCosmos DBのベストプラクティスを教え、MCP Toolkitはエージェントをデータへ安全に接続する役割を担う",
+    "ユーザー・旅行・フライト・好みとクエリの想定を書いた短いPRDから、データモデル、パーティションキーの得失、インデックスを提案させる",
+    "生成コードはパーティションやRU効率、ベクトル検索を踏まえたものになり、旅行者・ホテル・レストランなどのシードデータも投入できると説明",
+    "エミュレーターは変更フィードやパーティションキーも備え、ローカルで検証したコードをそのままクラウドのCosmos DBで動かせるとする"
+  ],
+  "moments": [
+    {
+      "t": 92,
+      "label": "最初の設計判断が難しいという課題"
+    },
+    {
+      "t": 123,
+      "label": "エミュレーター、Agent Kit、MCP Toolkitの構成"
+    },
+    {
+      "t": 155,
+      "label": "PRDからデータモデルを設計させる"
+    },
+    {
+      "t": 278,
+      "label": "自然言語からベクトルクエリを生成"
+    }
+  ],
+  "kind": "tutorial",
+  "topics": [
+    "coding",
+    "howto"
+  ],
+  "audience": "Azure Cosmos DBでAIアプリを作りたい開発者",
+  "rating": 2,
+  "rating_reason": "製品寄りの短い紹介だが、ローカル開発の構成と流れは具体的",
+  "entities": [
+    "Azure Cosmos DB",
+    "Cosmos DB Emulator",
+    "GitHub Copilot",
+    "Agent Kit",
+    "MCP Toolkit",
+    "Visual Studio Code",
+    "vector search"
+  ],
+  "basis": "transcript"
+}

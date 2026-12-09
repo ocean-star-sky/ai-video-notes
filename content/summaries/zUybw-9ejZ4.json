@@ -1,0 +1,22 @@
+{
+  "id": "zUybw-9ejZ4",
+  "title_ja": "Amp、OpenAIのモデルでAIエージェントをコード以外にも活用",
+  "tldr": "コーディングエージェントAmpが、OpenAIのモデルとSign in with ChatGPTで開発の前後の仕事にまでエージェントを広げる考えを語る。",
+  "summary": "AIエージェント「Amp」を開発するチームの紹介映像。モデルが新しい能力を得たら、エージェントでいち早く使いこなすことを目指すと話す。利用者の多くはAmpをコードを書く前と後の作業にも使っており、Amp内のトークンの大半はOpenAIのモデルだという。Sign in with ChatGPTによってより多くのトークンとGPT-6 Astraが使え、トークンを気にせず使えることでエージェントの可能性が広がると述べる。Ultrafastを試験中で、速くて性能の高いモデルだと評価する。概要欄では音声アシスタントPuckへのGPT-Live-1採用にも触れる。",
+  "points": [
+    "Amp内で消費されるトークンの大半はOpenAIのモデルによるものだと説明する",
+    "Sign in with ChatGPTでより多くのトークンとGPT-6 Astraを使えるようになった",
+    "利用者はAmpを、何を作るか決める段階などコーディングの前後の作業にも使っていると話す",
+    "Ultrafastを試験中で、これほど速く高性能なモデルはなかったと評価する"
+  ],
+  "moments": [
+    {"t": 31, "label": "Sign in with ChatGPTとトークン"}
+  ],
+  "kind": "case",
+  "topics": ["coding", "agents"],
+  "audience": "コーディングエージェントの動向を追う開発者",
+  "rating": 1,
+  "rating_reason": "1分半弱の事例PRで、具体的な使い方や効果の数値は少ない",
+  "entities": ["Amp", "GPT-6 Astra", "Sign in with ChatGPT", "Ultrafast", "GPT-Live-1", "Puck"],
+  "basis": "transcript"
+}

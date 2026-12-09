@@ -1,0 +1,28 @@
+{
+  "id": "SXCfs7mitPo",
+  "title_ja": "OpenAI社内でのChatGPT業務活用（DevDay 2026）",
+  "tldr": "OpenAI社内のヘビーユーザー3人の事例を通して、ChatGPTのSpacesと常駐エージェントDotsに業務を任せる方法を紹介する講演。",
+  "summary": "OpenAIの開発者体験チームのNickとDanielleが、社内でChatGPTを特に使い込む3人の使い方を紹介する。開発者向けソーシャル担当のDaniは、ローンチ時のSNS反応の収集とSlackの監視をDotに任せ、経営陣向けのライブレポートを維持する。競合調査を2人で担うAdrianは調査手法をプラグイン化し、90日分の商談記録から失注理由を洗い出し、社内サイトCompete Cornerの更新までDotに任せる。最高人事責任者のCaseyは研究資料を共有ページに集め、リーダー向けコーチングサイトの知識源にする。後半では共同編集の場Spacesと、クラウド上に常駐するDotsの使い始め方を説明する。",
+  "points": [
+    "Daniのdotはクラウド上の専用PCとブラウザでSNSを巡回し、投稿とエンゲージメント指標をシートに記録し、急ぎの件をSlackで知らせる",
+    "Adrianは調査手順をプラグインにまとめ、90日分の商談記録からCRMの要約に載っていなかった失注理由を見つけた",
+    "Adrianのdotは、Slackで受けた競合に関する質問を調査し、人の承認後にCompete Cornerを更新する。通勤中にテキストで依頼することもできる",
+    "Spacesでは各自のチャットは非公開のままページ編集を共有し、agents.mdのようなページ指示でエージェントの書き方を揃えられる",
+    "Dotsは名前と担当業務、連絡手段（Slack、電話、テキスト）を設定して使い、使ううちに利用者の好みを学ぶという"
+  ],
+  "moments": [
+    {"t": 148, "label": "ChatGPT workをエージェント型の同僚として紹介"},
+    {"t": 236, "label": "Daniのローンチ監視の事例"},
+    {"t": 400, "label": "Adrianの競合調査プラグインの事例"},
+    {"t": 642, "label": "Caseyのリーダー向けコーチングサイト"},
+    {"t": 735, "label": "Spacesでの共同作業の説明"},
+    {"t": 873, "label": "常駐エージェントDotsの説明"}
+  ],
+  "kind": "case",
+  "topics": ["agents", "business"],
+  "audience": "ChatGPTに日常業務の一部を任せたい知識労働者",
+  "rating": 2,
+  "rating_reason": "社内事例で具体的な使い方は分かるが、自社製品の紹介色が強く技術的な深さはない",
+  "entities": ["ChatGPT", "ChatGPT Spaces", "Dots", "Compete Corner", "GPT-6 Astra", "OpenAI DevDay 2026"],
+  "basis": "transcript"
+}

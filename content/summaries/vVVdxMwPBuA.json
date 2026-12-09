@@ -1,0 +1,22 @@
+{
+  "id": "vVVdxMwPBuA",
+  "title_ja": "Check PointがDaybreakで脆弱性調査を高速化した方法",
+  "tldr": "Check PointのCTOが、OpenAIのDaybreakで脆弱性分析を数時間から数分に短縮した経緯と今後の構想を語る事例映像。",
+  "summary": "OpenAI のサイバーセキュリティ向け事例映像。Check Point の CTO Jonathan Zanger（概要欄による）が、世に出た脆弱性を専門アナリストが一件ずつ分析する作業は数時間かかり、アナリストの人数が制約だったと説明する。過去1年で Daybreak と OpenAI を活用して自動化し、数時間から数分に短縮したという。さらに OpenAI と自律型ネットワークセキュリティを共同開発しており、顧客環境を継続監視してギャップを把握し、顧客が定めた方針に沿いつつ重要な操作は顧客が承認する仕組みを目指すと語る。",
+  "points": [
+    "脆弱性ごとの専門家による分析は数時間かかり、アナリストの人数が処理量の上限になっていた",
+    "Daybreakを使った自動化で、このプロセスを数時間から数分に短縮したという",
+    "OpenAIと自律型ネットワークセキュリティを開発しており、Daybreakのモデルを利用している",
+    "顧客が保護方針を定め、重要な操作は顧客が承認する形で人の関与を残す設計を語る"
+  ],
+  "moments": [
+    {"t": 31, "label": "自律型ネットワークセキュリティの構想"}
+  ],
+  "kind": "case",
+  "topics": ["safety", "business"],
+  "audience": "セキュリティ業務へのAI導入を検討する担当者",
+  "rating": 1,
+  "rating_reason": "約1分の事例PRで、時間短縮の主張以外に具体的な手法の説明は少ない",
+  "entities": ["Check Point", "Jonathan Zanger", "Daybreak", "OpenAI", "脆弱性調査"],
+  "basis": "transcript"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vu3YlUMkvyg",
+  "title_ja": "CodexがHoliday Extrasにもたらしたもの",
+  "tldr": "旅行関連企業Holiday Extrasが全社員にCodexを使わせ、アプリを短期間で作り直すなど開発を速めた事例を経営陣らが語る",
+  "summary": "創業44年近い旅行関連企業Holiday Extrasの事例映像で、概要欄によればCEOのMatthew Pack、David Lee、Liam Thompsonが語る。Codexの最大の効果は社内の誰もが作れるようになったことで、CEOからコールセンターまで全員がCodexを使え、顧客に近い人が自ら問題を解決できる。Codexで作ったものを安全にデプロイできる社内基盤Builders platformも構築した。5回目となるアプリの作り直しは、前回は1年以上かかったが、今回はプロトタイプが2日、本番化が2週間で済み、公開後2週間で8回リリースし各回3機能以上を入れた。経理一筋の社員が高額な財務システムを作り直した例も挙げ、アイデアを形にする時間をゼロに近づけたいと語る。",
+  "points": [
+    "新アプリの公開後2週間で8回リリースし、各回に3つ以上の機能を入れたという",
+    "前回は1年以上かかったアプリ再構築が、今回はプロトタイプ2日、本番化まで2週間で済んだ",
+    "CEOからコールセンターまで全員がCodexを使え、社内基盤Builders platformで安全にデプロイできる",
+    "長年経理を担当してきた社員が、高額だった財務システムの一部を作り直し、より良いものにしたという"
+  ],
+  "moments": [
+    {
+      "t": 31,
+      "label": "全社員がCodexで作れるようになった話"
+    },
+    {
+      "t": 61,
+      "label": "アプリ再構築が2日と2週間で済んだ例"
+    }
+  ],
+  "kind": "case",
+  "topics": [
+    "coding",
+    "business"
+  ],
+  "audience": "非エンジニアにも開発を広げたい企業の担当者",
+  "rating": 2,
+  "rating_reason": "短いが、全社展開の仕組みや再構築にかかった期間など具体的な数字が示される",
+  "entities": [
+    "Holiday Extras",
+    "Codex",
+    "OpenAI",
+    "Builders platform",
+    "Matthew Pack"
+  ],
+  "basis": "transcript"
+}

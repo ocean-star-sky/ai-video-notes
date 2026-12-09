@@ -1,0 +1,25 @@
+{
+  "id": "7WAElql7uJM",
+  "title_ja": "SiteにAIを組み込む（ChatGPT Sites入門 第4回）",
+  "tldr": "ChatGPT SitesのSite自体にOpenAI APIでAI機能を加える手順を、API鍵の扱い、従量課金、作例、モデル選びとともに紹介する。",
+  "summary": "OpenAIのGabrielが、ChatGPTで作ったSiteの中でAIを使う方法を説明する。OpenAI Developersプラグインをタグ付けすれば、API Platformアカウントの作成とChatGPTへの接続、API鍵の発行と安全な管理まで案内してくれる。API課金はChatGPTのプランの枠とは異なり従量制だと注意する。作例として、写真をアップロードしてスタイルを選ぶとOpenAIの画像生成モデルでコミック風の肖像を作るパーティー用フォトブースを実演する。ほかにリアルタイム翻訳やメニュー翻訳、領収書からの情報抽出、Agents APIを使った店舗サイトの案内エージェントを挙げ、モデルは品質・速度・価格の条件を伝えてChatGPTに推薦させるとよいと述べる。",
+  "points": [
+    "OpenAI Developersプラグインをタグ付けすると、API Platformアカウントの設定とAPI鍵の発行・安全な保管を案内してくれる",
+    "API課金はChatGPTのプランに含まれる枠ではなく、使った分だけ払う従量制",
+    "写真から画像生成モデルでコミック風の肖像を作るフォトブースを実演。Sign in with ChatGPTで過去の生成物を見せる案も示す",
+    "音声のリアルタイム翻訳、メニュー写真の翻訳、領収書からの情報抽出、Agents APIによる店舗案内エージェントを作例に挙げる",
+    "モデルは価格・得意分野・品質・応答時間が異なるため、条件を伝えてChatGPTに推薦させる。AIが不要な機能もあると注意する"
+  ],
+  "moments": [
+    {"t": 33, "label": "OpenAI DevelopersプラグインとAPI鍵"},
+    {"t": 83, "label": "コミック風フォトブースのSiteを実演"},
+    {"t": 152, "label": "条件を伝えてモデルを選ぶ"}
+  ],
+  "kind": "tutorial",
+  "topics": ["howto", "creative"],
+  "audience": "ChatGPT SitesにAI機能を加えたい初心者",
+  "rating": 2,
+  "rating_reason": "API導入の流れと課金の違い、作例を短く確認できる入門回",
+  "entities": ["ChatGPT Sites", "OpenAI API", "OpenAI Developers plugin", "Agents API", "Sign in with ChatGPT"],
+  "basis": "transcript"
+}

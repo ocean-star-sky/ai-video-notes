@@ -1,0 +1,57 @@
+{
+  "id": "1NQwfImTseU",
+  "title_ja": "どのAIが一番の嘘つきか：Blood on the Clocktowerで比較",
+  "tldr": "社会的推理ゲームBlood on the ClocktowerでAI同士を対戦させ、欺瞞と集団推論の能力差と今年の進歩を示す動画。",
+  "summary": "Dwarkesh Patelが約2万ドル分のAPIクレジットを使い、人狼に似たBlood on the ClocktowerでAIモデル同士を368試合対戦させたベンチマークを紹介する。2月のClaude Opus 4.6と9月のGPT-6 Astraの差は約430 Eloで、Astraの勝率は約92%。悪側のAIが味方を犠牲にして信頼を得る作戦や、Saintを処刑させる罠など印象的な試合を解説する。OpenAIの新モデルは善側で証拠を懐疑的・総合的に扱う点が強く、Anthropicのモデルは報告をそのまま信じやすいと分析。ゲーム環境自体はClaudeが並列サブエージェントで試合を検証しつつ20回以上改訂して作ったと語る。",
+  "points": [
+    "同一モデルで善・悪チームを組む368試合からEloを算出。GPT-6 AstraはOpus 4.6に約430 Elo差で約92%勝つ",
+    "OpenAIはGPT-5.4からGPT-6 Astraまでの約6か月で580 Elo上昇。3月時点ではGPT-5.4がOpus 4.6に劣っていた",
+    "差は主に善側の推論で、Slayerの空振りを「無実の証拠」と即断するClaudeに対し、GPTは妨害の可能性を考え真の悪魔を処刑した",
+    "両陣営が賢くなっても悪側の勝率はほぼ変わらず、相手モデルが基準になるため飽和しにくいベンチマークだという",
+    "人間のストーリーテラーを確率表に置き換え、Claudeが並列サブエージェントで全試合を検証しながら環境を20回以上改訂した"
+  ],
+  "moments": [
+    {
+      "t": 30,
+      "label": "Blood on the Clocktowerのルール説明"
+    },
+    {
+      "t": 152,
+      "label": "368試合のEloランキングとモデルの進歩"
+    },
+    {
+      "t": 213,
+      "label": "味方を犠牲にして信頼を得た悪側の作戦"
+    },
+    {
+      "t": 429,
+      "label": "OpenAIのモデルが善側で強い理由の分析"
+    },
+    {
+      "t": 704,
+      "label": "AI主導でのゲーム環境構築の過程"
+    },
+    {
+      "t": 887,
+      "label": "今後試せる研究課題と人間との対戦サイト"
+    }
+  ],
+  "kind": "explainer",
+  "topics": [
+    "models",
+    "agents"
+  ],
+  "audience": "モデルの推論・欺瞞能力の比較に関心がある人",
+  "rating": 3,
+  "rating_reason": "独自ベンチマークの一次結果と具体的な試合分析があり、評価手法の構築過程も語られる。",
+  "entities": [
+    "Blood on the Clocktower",
+    "GPT-6 Astra",
+    "Claude Opus 4.6",
+    "Claude Opus 5.5",
+    "GPT-5.4",
+    "Elo",
+    "clocktowerbench.com"
+  ],
+  "basis": "transcript"
+}

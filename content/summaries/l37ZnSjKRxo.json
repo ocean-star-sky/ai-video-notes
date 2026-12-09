@@ -1,0 +1,26 @@
+{
+  "id": "l37ZnSjKRxo",
+  "title_ja": "ターミナルから出ずにAIエージェントを公開する",
+  "tldr": "GitHub Copilot CLIとMicrosoft Foundry・Azureのスキルで、カタログだけを根拠に答えるゲーム推薦エージェントを計画から本番公開まで作る手順を見せる。",
+  "summary": "開発者向けボードゲームのクラウドファンディングサイトTailspin Toysを題材に、GitHub Copilot CLIとMicrosoft Foundry・Azureのスキルで支援者向けの推薦エージェントを作る。21作品のカタログJSONを知識源とし、資金額やプレイ人数など載っていない情報は答えない境界を定める。プランモードで計画を立て、リソースグループとFoundryプロジェクトを作成するが、選んだリージョンが新規作成を拒否したため別リージョンで作り直す。GPT 5.4 Miniをデプロイして単体テストし、ホスト型エージェントを生成。7問の評価で4問しか通らなかった点をプロンプト修正とレート制限の引き上げで解消し、Foundryに公開してAzure Functionsのプロキシ経由でサイトのチャットにつなぐ。",
+  "points": [
+    "21作品のカタログJSONを唯一の知識源とし、資金額や支援者数、プレイ人数など載っていない情報は答えない「信頼の境界」を最初に定める",
+    "Copilotは引退日、機能、用途への適合、クォータを考慮してGPT 5.4 Mini、GPT 5.6 Luna、GPT 5.4 Nanoを推薦し、GPT 5.4 Miniを採用した",
+    "選んだリージョンでFoundryリソースの作成が拒否され、Copilotが作成済みリソースを削除して別リージョンで作り直した",
+    "7問の評価セットでは当初4問のみ合格。プロンプトの修正とFoundryポータルでのレート制限引き上げで全問合格にした",
+    "静的サイトのブラウザに認証情報を持たせないため、ローカルで動くAzure Functionsのプロキシを介してエージェントの回答だけを返す"
+  ],
+  "moments": [
+    {"t": 64, "label": "カタログに無い情報を答えない境界の設定"},
+    {"t": 188, "label": "Copilotによるモデルの推薦とデプロイ"},
+    {"t": 310, "label": "評価セットで7問中4問合格、改善へ"},
+    {"t": 372, "label": "Azure Functionsのプロキシでサイトに接続"}
+  ],
+  "kind": "tutorial",
+  "topics": ["agents", "coding", "howto"],
+  "audience": "Foundryでエージェントを作りたいAzure開発者",
+  "rating": 2,
+  "rating_reason": "計画から評価、公開、サイト連携までの流れが具体的で実務の参考になるが、各手順の細部は駆け足",
+  "entities": ["GitHub Copilot CLI", "Microsoft Foundry", "GPT 5.4 Mini", "Azure Functions", "Azure Developer CLI", "Tailspin Toys"],
+  "basis": "transcript"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "aWIz5oQiEfg",
+  "title_ja": "CopilotとエージェントがSharePointを拠点にする理由",
+  "tldr": "SharePointのスキル機能を使い、NDA確認、取引先登録、審査・承認、レポート作成までCopilotで自動化する流れをデモで示す。",
+  "summary": "SharePointのプリンシパルPMであるRK MenonとPMのJuliaが、Copilot in SharePointとSharePointスキルを調達業務のデモで紹介する。スキルは保存・共有できるプロンプトで、AI活用を「日常業務」「チーム規模」「業務変革」の3段階に分けて示す。サイト上のボタンからスキルを呼び出してNDAの有無と期限を確認し、取引先登録を手順どおり案内させる。さらに会社の審査ルールに照らして書類を自動審査し、契約額が閾値を超えればTeamsの承認アプリで副社長に承認依頼を送る。スキルは既存の手順書から約30分で作成でき、SharePointの権限を守ると説明。最後にHTMLレポートの生成も実演する。",
+  "points": [
+    "スキルは「保存して共有できるプロンプト」で、サイトのボタンから呼び出せば利用者はプロンプトや手順を知らなくてよい",
+    "審査スキルはNDA、セキュリティ質問票、保険条項など会社のルールごとに証拠と合否を示し、契約額75万ドルが閾値50万ドルを超えるとVP承認を求める",
+    "Copilotはサイトを変更する前に必ず確認を求め、承認依頼はTeamsの承認アプリで担当役員に理由付きで届く",
+    "既存の取引先審査プレイブックを選んで「スキルを作って」と頼むだけで作成でき、RKは約30分で作ったと語る",
+    "スキルはSharePointの権限に従い、編集権限で作成、閲覧権限で利用できる。個人スキルはOneDrive、サイトスキルはagent assetsライブラリに保存される"
+  ],
+  "moments": [
+    {
+      "t": 144,
+      "label": "SharePointスキルとは何か"
+    },
+    {
+      "t": 217,
+      "label": "NDAの有無を確認するスキルのデモ"
+    },
+    {
+      "t": 586,
+      "label": "審査ルールに基づく自動審査とVP承認"
+    },
+    {
+      "t": 891,
+      "label": "手順書から30分でスキルを作成"
+    },
+    {
+      "t": 1043,
+      "label": "権限と個人／サイトスキルの範囲"
+    },
+    {
+      "t": 1164,
+      "label": "HTMLレポートの自動生成"
+    }
+  ],
+  "kind": "demo",
+  "topics": [
+    "business",
+    "agents",
+    "howto"
+  ],
+  "audience": "SharePointで業務を自動化したい業務担当者やIT管理者",
+  "rating": 2,
+  "rating_reason": "調達業務での具体的なデモと権限設計の説明があり実務的だが、製品紹介の範囲にとどまる。",
+  "entities": [
+    "SharePoint",
+    "Microsoft 365 Copilot",
+    "SharePoint Skills",
+    "Microsoft Teams",
+    "OneDrive",
+    "RK Menon"
+  ],
+  "basis": "transcript"
+}

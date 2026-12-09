@@ -1,0 +1,23 @@
+{
+  "id": "ujmyzWSj8IU",
+  "title_ja": "ChatGPT ProとBusinessにAPIクレジットが付与",
+  "tldr": "ChatGPT Pro／Business契約に毎月APIクレジットが付く発表と、CodexでAPI連携のMacアプリを作るデモ。",
+  "summary": "OpenAIが、対象のChatGPT ProとBusiness契約に毎月APIクレジットを付与すると発表する。ChatGPTアプリの請求設定からAPI組織を連携するだけで、OpenAIプラットフォーム全体で使える。デモでは、入力中の文章を確認する自作Macアプリを、CodexのOpenAI Developersプラグインに口述で指示して仕上げる。Codexが使う組織の選択とアプリ専用APIキーの設定を手伝い、Decisions APIで送ってよい文章か判定し、Responses API経由のGPT-6.1 Terraで修正案を出す連携を組み込む。概要欄によると付与額はProが月100〜500ドル、Businessは席ごとでワークスペースあたり最大500ドル。",
+  "points": [
+    "ChatGPTの請求設定からAPI組織を連携すると、付与されたクレジットをOpenAIプラットフォーム全体で使える",
+    "CodexのOpenAI Developersプラグインが、API組織の選択やアプリ専用APIキーの設定を手伝う",
+    "デモはDecisions APIで文章の送信可否を判定し、GPT-6.1 Terraで修正案を出すMacアプリ",
+    "概要欄ではProが月100・200・500ドル、BusinessはStandard席20ドル・Premium席100ドルで最大500ドル"
+  ],
+  "moments": [
+    {"t": 0, "label": "APIクレジット付与と組織連携の手順"},
+    {"t": 61, "label": "CodexでDecisions APIとGPT-6.1 Terraを統合"}
+  ],
+  "kind": "announcement",
+  "topics": ["coding", "business"],
+  "audience": "ChatGPT契約者でAPIを試したい開発者",
+  "rating": 2,
+  "rating_reason": "付与条件と金額、Codexでの使い方が短く分かる実用的な発表",
+  "entities": ["ChatGPT Pro", "ChatGPT Business", "OpenAI API", "Codex", "Decisions API", "GPT-6.1 Terra", "Responses API"],
+  "basis": "transcript"
+}

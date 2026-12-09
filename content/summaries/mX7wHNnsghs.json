@@ -1,0 +1,18 @@
+{
+  "id": "mX7wHNnsghs",
+  "title_ja": "ShopifyでChatGPT上の自社ビジネスを登録する方法",
+  "tldr": "Business HubまたはShopify App StoreからShopifyストアをChatGPTに接続し、自社ビジネスを登録する手順の短いデモ。",
+  "summary": "OpenAIが公開した35秒のデモ動画。字幕は音楽とかけ声だけで、内容は概要欄による。Business HubかShopify App Storeから始め、ShopifyストアをChatGPTに直接接続して自社ビジネスを登録する流れを示す。接続後はビジネス情報を管理し、ChatGPT上での表示のされ方を整えられると説明する。",
+  "points": [
+    "入口はBusiness HubとShopify App Storeの2つ",
+    "ShopifyストアをChatGPTに接続すると、ビジネス情報を管理してChatGPT上の見え方を整えられる"
+  ],
+  "moments": [],
+  "kind": "demo",
+  "topics": ["business", "howto"],
+  "audience": "ChatGPTでの露出を考えるShopify出店者",
+  "rating": 1,
+  "rating_reason": "35秒の短いデモで、ナレーションが無く手順の詳細は分からない",
+  "entities": ["ChatGPT", "Shopify", "Business Hub", "Shopify App Store"],
+  "basis": "description"
+}

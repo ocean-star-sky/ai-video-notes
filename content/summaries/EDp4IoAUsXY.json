@@ -1,0 +1,23 @@
+{
+  "id": "EDp4IoAUsXY",
+  "title_ja": "Genie 4を搭載した新しいProject Genieの紹介",
+  "tldr": "Google DeepMindが、Genie 4で一文から探索・変更できる世界を作るProject Genieの新機能と提供範囲を紹介する",
+  "summary": "Google DeepMindが、最新のワールドモデルGenie 4を搭載したProject Genieを紹介する短い映像。一文から世界を作り、その中にいながら変更でき、キャラクターや音声も伴う。火星や海底、アリの巣の観察、写真から店舗を生成する例、実況付きのダウンヒルなどを見せる。Project Genieエージェントはアイデアの相談相手となり、作品はギャラリーで共有・リミックスできる。概要欄によると、自然言語で天候の変化などのイベントを起こせ、エージェントが初期映像とBGMを生成し、Geminiがセッション中にイベントを提案する。対象のGoogle AI Ultra加入者（18歳以上）へ順次提供し、Google AI Proはウェイトリスト登録となる。",
+  "points": [
+    "一文から世界を生成し、その中にいながらキャラクターや音声、細部を変更できる",
+    "写真をアップロードしてブランドの店舗を作る例や、実況付きのダウンヒルの例を示す",
+    "Project Genieエージェントが相談相手になり、作った世界はギャラリーで共有・リミックスできる",
+    "概要欄によると、対象のGoogle AI Ultra加入者（18歳以上）に順次提供し、Google AI Proはウェイトリスト登録"
+  ],
+  "moments": [
+    {"t": 32, "label": "写真からブランドの店舗を作る例"},
+    {"t": 63, "label": "Project Genieエージェントとギャラリー"}
+  ],
+  "kind": "announcement",
+  "topics": ["creative", "models"],
+  "audience": "生成AIで対話的な世界を作りたいクリエイター",
+  "rating": 1,
+  "rating_reason": "約1分半の発表映像で、機能の詳細は概要欄に頼っている",
+  "entities": ["Genie 4", "Project Genie", "Google DeepMind", "Gemini", "Google AI Ultra"],
+  "basis": "transcript"
+}

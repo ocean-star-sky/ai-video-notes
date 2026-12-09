@@ -1,0 +1,24 @@
+{
+  "id": "NrcM8Rq73Q4",
+  "title_ja": "フィジカルAIで機械を賢くする",
+  "tldr": "IoT、産業AI、フィジカルAIの役割分担と、Azure IoT Hub、Azure IoT Operations、Azure Device Registryの位置づけを説明する短い解説。",
+  "summary": "MicrosoftでAzure IoTとDigital Operationsのプロダクト管理を担うVP、Michael MacKenzieが、IoTとフィジカルAIの関係を説明する。IoTはテレメトリと可視化、産業AIはデータに基づく推論、フィジカルAIは実際の行動を担うと整理する。世界規模で多数のデバイスを接続・更新するAzure IoT Hubと、製造や石油・ガスの隔離された制御ネットワーク向けに現場近くでデータを整え判断するAzure IoT Operationsを併用する顧客が多いとし、両者をAzure Device Registryがつなぎ、IT側のポリシーやアクセス制御、証明書管理をOT機器に適用できると話す。従来の自動化と違い、フィジカルAIは実行のたびに学習する点を強調する。",
+  "points": [
+    "IoTは何が起きたかを伝え、産業AIは次に何をすべきかを示し、フィジカルAIがそれを実行するという3段の整理",
+    "Azure IoT Hubは多拠点の大量デバイスを安全に接続・保守・更新する用途、Azure IoT Operationsは隔離された制御ネットワークなどOT環境向け",
+    "Azure Device RegistryでIT側のポリシー、ロールベースのアクセス制御、証明書管理をOT機器に適用し、ITとOTの溝を埋める",
+    "フィジカルAIは従来の自動化と異なり、実行のたびに賢くなる学習ループを作れると説明する"
+  ],
+  "moments": [
+    {"t": 63, "label": "IoT・産業AI・フィジカルAIの役割分担"},
+    {"t": 125, "label": "Azure Device RegistryによるITとOTの橋渡し"},
+    {"t": 189, "label": "実行ごとに学習するフィジカルAI"}
+  ],
+  "kind": "explainer",
+  "topics": ["infra", "robotics", "business"],
+  "audience": "Azureで産業IoTを扱う担当者",
+  "rating": 1,
+  "rating_reason": "約4分で製品の位置づけを紹介するのみで、構成例や事例などの具体的な情報は少ない",
+  "entities": ["Michael MacKenzie", "Azure IoT Hub", "Azure IoT Operations", "Azure Device Registry", "フィジカルAI", "Microsoft Fabric"],
+  "basis": "transcript"
+}

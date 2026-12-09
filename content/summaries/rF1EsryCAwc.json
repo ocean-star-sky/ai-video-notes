@@ -1,0 +1,49 @@
+{
+  "id": "rF1EsryCAwc",
+  "title_ja": "NVIDIA GTC Berlin 2026 Jensen Huang基調講演ハイライト",
+  "tldr": "GTC Berlin 2026基調講演から、DSX Pod、OpenShell、Hyperion、Agile ONE、RTX Sparkなどの発表を約4分でまとめた映像。",
+  "summary": "NVIDIA CEOのJensen HuangがGTC Berlin 2026で行った基調講演のハイライト。AIファクトリーはモデルだけでなく、モデル、サンドボックス、ハーネス、知識、ツールの5要素から成るエージェントを動かすと述べ、次世代計算基盤DSX Podと、エージェントを安全に展開する新プラットフォームOpenShellを紹介する。オープンモデルやCUDA-Xライブラリにも触れ、フィジカルAIでは自動車の業界標準Hyperionに対応する車種、リファレンスロボットNVIDIA Agile ONE、Microsoftとの協業によるRTX Sparkを発表。欧州のAI経済づくりを呼びかけて締めくくる。",
+  "points": [
+    "エージェントの5要素をモデル、サンドボックス、ハーネス、知識、ツールと定義し、AIファクトリーはエージェント全体を動かすとした。",
+    "エージェントを安全に展開する新プラットフォームOpenShellを紹介し、主要企業の多くが採用したと述べた。",
+    "VWのバン、JLRの新車、Volvoのフリート、Mercedesの次世代車がHyperion対応になると発表した。",
+    "人型ロボット開発を加速するリファレンスロボットNVIDIA Agile ONEと、Microsoftとの4年の協業によるRTX Sparkを披露した。"
+  ],
+  "moments": [
+    {
+      "t": 47,
+      "label": "DSX Podとエージェントの5要素"
+    },
+    {
+      "t": 83,
+      "label": "OpenShellとオープンモデル"
+    },
+    {
+      "t": 148,
+      "label": "フィジカルAIとHyperion対応車"
+    },
+    {
+      "t": 181,
+      "label": "Agile ONEとRTX Sparkの発表"
+    }
+  ],
+  "kind": "announcement",
+  "topics": [
+    "infra",
+    "agents",
+    "robotics"
+  ],
+  "audience": "NVIDIAの新製品を手早く把握したい人",
+  "rating": 2,
+  "rating_reason": "発表の要点を短く追えるが、ハイライト編集で各製品の詳細はない",
+  "entities": [
+    "Jensen Huang",
+    "NVIDIA GTC Berlin",
+    "DSX Pod",
+    "OpenShell",
+    "Hyperion",
+    "NVIDIA Agile ONE",
+    "RTX Spark"
+  ],
+  "basis": "transcript"
+}

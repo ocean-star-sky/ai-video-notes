@@ -1,0 +1,53 @@
+{
+  "id": "qvcqTa01WhU",
+  "title_ja": "副操縦士から機長へ：Microsoft 365 Copilotのエージェント群",
+  "tldr": "Copilot、Work IQ、Scout、Agent 365などMicrosoftのAIツール群の役割分担と、AIに仕事を任せる際の進め方が分かる基調講演。",
+  "summary": "50都市ツアー「Fly with Copilot」の基調講演。登壇者は、AIはどのモデルを使うかより、使う人の文脈やドメイン知識が重要だと主張する。AIの働き方を、スペルチェックの変遷になぞらえて「Copilot（呼び出す）」「Cowork（AIが提案する）」「Autopilot（背景で動く）」の3段階で説明。後半は会場の参加者がMicrosoft 365 Copilot、Work IQ、SharePoint、Scout、Skill Builder、Copilot Studio、GitHub Copilot、Agent 365を演じる寸劇で、各ツールの役割と連携を示す。最後に、課題定義、適切なツールへの委任、反復作業の自動化、ガバナンスという手順と、職種別の宿題を示す。",
+  "points": [
+    "AIは一部のタスクを代替し、新しい職を生み、スキルを更新し続ける必要があるという3つの事実を前提に置く",
+    "AIの働き方はCopilot（人が呼び出す）、Cowork（AIが提案する）、Autopilot（背景で自動実行）の3段階に移行すると説明",
+    "寸劇でWork IQ（旧Microsoft Graph）が個人の業務文脈を提供し、Agent 365がエージェントの挙動を可視化・統制する役割を示す",
+    "四半期ごとに1か月かけていた報告書作成が、文脈とデータを整えたことでAIにより約90分になった事例を紹介",
+    "宿題は、利用者は反復作業と完了条件を定める、構築者は最小構成と毎回通るテストを作る、IT管理者は所有者と権限と停止手段を決めること"
+  ],
+  "moments": [
+    {
+      "t": 240,
+      "label": "ドメイン知識と文脈の価値"
+    },
+    {
+      "t": 402,
+      "label": "Copilot・Cowork・Autopilotの3段階"
+    },
+    {
+      "t": 614,
+      "label": "参加者によるツール群の寸劇が始まる"
+    },
+    {
+      "t": 1095,
+      "label": "AIに仕事を任せる手順とガバナンス"
+    },
+    {
+      "t": 1320,
+      "label": "AI Skills Navigatorの学習プレイリスト"
+    }
+  ],
+  "kind": "talk",
+  "topics": [
+    "agents",
+    "business"
+  ],
+  "audience": "Microsoft 365のAI機能の全体像を知りたい業務担当者",
+  "rating": 1,
+  "rating_reason": "寸劇中心の導入講演で各製品の機能説明は浅く、具体的なデモや新情報はほぼ無い。",
+  "entities": [
+    "Microsoft 365 Copilot",
+    "Work IQ",
+    "Copilot Studio",
+    "Agent 365",
+    "GitHub Copilot",
+    "Scout",
+    "SharePoint"
+  ],
+  "basis": "transcript"
+}

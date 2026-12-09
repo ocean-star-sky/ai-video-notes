@@ -1,0 +1,25 @@
+{
+  "id": "xaHdyqGtG1M",
+  "title_ja": "AIエージェントを安全にするNVIDIA OpenShell参照アーキテクチャ",
+  "tldr": "エージェントの外側でポリシーを強制するOpenShellと、BlueField 4上で監視するSentryの仕組みが分かる短い紹介映像。",
+  "summary": "NVIDIAが、自律型AIエージェントを保護するオープンなハードウェア・ソフトウェア構成OpenShell Reference Architectureを紹介する。エージェントに「消さないで」と頼むだけの現状を批判し、エージェントごとに触れてよい範囲をポリシーで定め、システムコール、ファイルアクセス、ネットワーク接続の単位で強制する仕組みを説明。各エージェントは隔離サンドボックスで動き、外向き通信はサンドボックス外のスーパーバイザーが検査し、鍵も外側で保持する。オプションのNVIDIA SentryはBlueField 4上で動作を監視し、異常時には数ミリ秒で隔離する。OpenShellはApache 2.0のオープンソースだ。",
+  "points": [
+    "OpenShellはエージェントごとのポリシーを、システムコール、ファイルアクセス、ネットワーク接続の粒度で強制する。",
+    "ポリシー変更は形式検証で権限の上限と照合され、エージェントが想定以上の権限を得ないようにする。",
+    "外向き通信はサンドボックス外のスーパーバイザーが検査し、鍵は承認済みの宛先への通信時にだけ付与するため、侵害されたエージェントも鍵を漏らせない。",
+    "NVIDIA SentryはBlueField 4上のハードウェア隔離領域でエージェントを監視し、異常時は数ミリ秒でモデルへの接続を切り記録を残す。",
+    "OpenShellはApache 2.0のオープンソースで、CLIを入れてサンドボックスを作る2コマンドで導入できるとする。"
+  ],
+  "moments": [
+    {"t": 31, "label": "OpenShellのポリシー強制と形式検証"},
+    {"t": 94, "label": "ゲートウェイ・スーパーバイザー・サンドボックスの構成"},
+    {"t": 124, "label": "BlueField 4上のNVIDIA Sentry"}
+  ],
+  "kind": "announcement",
+  "topics": ["safety", "agents", "infra"],
+  "audience": "AIエージェントの権限管理や安全対策を検討する開発者",
+  "rating": 2,
+  "rating_reason": "エージェント保護の構成要素が整理されているが、3分の紹介で実装例はない",
+  "entities": ["NVIDIA OpenShell", "NVIDIA Sentry", "BlueField 4", "サンドボックス", "形式検証", "Apache 2.0"],
+  "basis": "transcript"
+}

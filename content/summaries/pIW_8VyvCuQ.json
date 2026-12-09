@@ -1,0 +1,57 @@
+{
+  "id": "pIW_8VyvCuQ",
+  "title_ja": "ChatGPTのプラグインで次のものを作る",
+  "tldr": "ChatGPTとCodexのプラグイン拡張、Sign in with ChatGPT、MCPイベント、審査手続きの刷新をデモ付きで紹介するDevDay講演。",
+  "summary": "OpenAIの開発者体験チームのCoreyと、プラグイン開発者基盤のエンジニアリング責任者Max Neuberによる講演。Coreyは会話内でのプラグイン提案と、それを左右する転換率・利用数・継続率の3指標、ディレクトリに4000件あるという現状を説明する。新しいプラグイン拡張では、サイドバー、サイドパネル、コンポーザーの@メンション、ファイルビューアーに自社UIを置けるとし、会議メモ、Rosalind Workbench、Magic Pathのデモを見せる。Maxは拡張がMCPとMCP Appsの上に構築されていること、MCPイベント仕様への対応、申請フォームの廃止と審査の自動化を説明する。",
+  "points": [
+    "会話の中でプラグインを提案する機能を追加し、転換率・日次と週次の利用数・継続率の3つの指標をもとに表示する",
+    "プラグイン拡張でサイドバー、サイドパネル、コンポーザーの@メンション、ファイルビューアーに独自UIを置け、選択中の要素をモデルと共有できる",
+    "Sign in with ChatGPTを導入したSupabaseは週あたりのインストール数が3倍に増え、ユーザーはChatGPTの利用枠を外部ツールで使える",
+    "拡張は既存のMCPツールに入口の設定を足すだけで使え、オンボーディング用スキルや設定画面もMCPツールで提供できる",
+    "ChatGPTはMCPイベント仕様に対応し、署名付きwebhookで自動処理を起動できる。申請はplugin.jsonに集約し、審査の一部を自動化した"
+  ],
+  "moments": [
+    {
+      "t": 86,
+      "label": "発見・体験・構築の3つの更新"
+    },
+    {
+      "t": 391,
+      "label": "プラグイン拡張の発表と概要"
+    },
+    {
+      "t": 547,
+      "label": "会議メモプラグインのデモ"
+    },
+    {
+      "t": 979,
+      "label": "Sign in with ChatGPTとSupabaseの事例"
+    },
+    {
+      "t": 1404,
+      "label": "MCPイベント仕様への対応"
+    },
+    {
+      "t": 1472,
+      "label": "申請フォーム廃止と審査の自動化"
+    }
+  ],
+  "kind": "announcement",
+  "topics": [
+    "coding",
+    "business"
+  ],
+  "audience": "ChatGPT向けプラグインやMCPサーバーを作る開発者",
+  "rating": 2,
+  "rating_reason": "新機能と実装方法が具体的だが、プラグインを作る開発者以外には関係が薄い",
+  "entities": [
+    "ChatGPT",
+    "Codex",
+    "plugin extensions",
+    "MCP",
+    "Sign in with ChatGPT",
+    "Magic Path",
+    "Supabase"
+  ],
+  "basis": "transcript"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "3Pdpo0Ps4kI",
+  "title_ja": "Megapackをより早く稼働させる方法",
+  "tldr": "TeslaがCHILで蓄電所全体を系統接続前にリアルタイム模擬し、Megapack 444台の試運転を短縮した事例を紹介する。",
+  "summary": "Teslaが、Melbourne近郊の600MW／1.6GWhの蓄電所Melbourne Renewable Energy Hub（MREH）で、Controller-Hardware-In-the-Loop（CHIL）を使った試運転を紹介する。グリッドフォーミング型Megapack 444台からなる設備について、発電所コントローラー、インバーター制御、メーター、SCADAまで実機コントローラーで全体をリアルタイムに模擬し、故障、周波数変動、通信断、倒木による送電線事故などを再現した。AIを使ったスクリプトで試験の実行と異常検知、報告を自動化し、約30時間で1,000の検証項目を確認した。事業者側は予定どおり予算内で完成したと語り、概要欄では予定より数か月早い引き渡しとしている。",
+  "points": [
+    "MREHは600MW／1.6GWhで、グリッドフォーミング型Megapack 444台で構成される",
+    "CHILは発電所コントローラーからSCADAまで実機の制御装置を使い、系統接続前に蓄電所全体を模擬する",
+    "故障、周波数変動、通信断、倒木などの事象を再現し、約30時間で1,000の検証項目を試験した",
+    "AIを使ったスクリプトで試験を自動化し、異常の検出と推奨事項付きの報告を出す"
+  ],
+  "moments": [
+    {"t": 35, "label": "試運転の難しさとCHILの導入"},
+    {"t": 98, "label": "約30時間、1,000項目の検証"}
+  ],
+  "kind": "case",
+  "topics": ["infra"],
+  "audience": "系統用蓄電池の導入や試運転に関わる技術者",
+  "rating": 2,
+  "rating_reason": "短いが、試験の仕組みと規模、検証項目数が具体的に分かる",
+  "entities": ["Tesla Megapack", "CHIL", "Melbourne Renewable Energy Hub", "グリッドフォーミング", "SCADA"],
+  "basis": "transcript"
+}

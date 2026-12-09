@@ -1,0 +1,44 @@
+{
+  "id": "sFfPkUJd_Jk",
+  "title_ja": "Genie 4：新世代のワールドシミュレーション",
+  "tldr": "Google DeepMindの世界モデルGenie 4の発表映像。画像や文章から操作できる世界を生成し、音声付きで実時間に変化させる様子を見せる。",
+  "summary": "Google DeepMindが、Geminiモデルを基盤とする世界モデルGenie 4を発表した。映像では、文章の指示で環境を作り、キーボードで移動やカメラを操作しながら、プロンプトで場面をその場で変えていく様子を見せる。1枚の写真を環境音付きの探索できる空間に変える例、キャラクターを操作して城攻めをする対話型の体験、登場人物が話して反応する場面、ロボットが仮想空間で作業を練習する用途も紹介する。概要欄によれば映像はすべて実時間の操作記録で、信頼できるテスター向けの研究プレビューとして提供を始め、Google AI UltraのProject GenieやGemini API、Google AI Studioの早期アクセス先にも順次提供する。",
+  "points": [
+    "Gemini上に作られ、文章や画像から操作可能な世界を生成し、プロンプトで場面を実時間に変えられる",
+    "生成される世界には環境音が付き、登場人物が動いたり話したり反応したりする",
+    "ロボットが仮想空間で作業を練習し、将来は実世界で働けるようにするシミュレーション用途も示す",
+    "まず信頼できるテスター向け研究プレビューとして提供し、Project GenieやGemini APIにも順次広げる"
+  ],
+  "moments": [
+    {
+      "t": 31,
+      "label": "写真を環境音付きの空間に変換"
+    },
+    {
+      "t": 62,
+      "label": "文章で対話型の体験を生成し操作"
+    },
+    {
+      "t": 96,
+      "label": "ロボットの作業練習に使う例"
+    }
+  ],
+  "kind": "announcement",
+  "topics": [
+    "models",
+    "creative",
+    "robotics"
+  ],
+  "audience": "世界モデルや生成型の対話体験に関心がある人",
+  "rating": 2,
+  "rating_reason": "重要な新モデルの発表だが、2分半の紹介映像で技術的な詳細は少ない",
+  "entities": [
+    "Genie 4",
+    "Google DeepMind",
+    "Gemini",
+    "Project Genie",
+    "Google AI Studio",
+    "world model"
+  ],
+  "basis": "transcript"
+}

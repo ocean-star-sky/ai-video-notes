@@ -1,0 +1,24 @@
+{
+  "id": "qDF7ARVxbWU",
+  "title_ja": "電力と水の使用を抑え数日で構築できるAIファクトリー NVIDIA DSX",
+  "tldr": "AIファクトリーの参照設計NVIDIA DSXの電力・冷却の工夫と、コンテナで納品するDSX Podの概要が分かる短い紹介映像。",
+  "summary": "NVIDIAが、計算、ネットワーク、ストレージ、ソフトウェア、電力、冷却を一体で設計するAIファクトリー参照アーキテクチャNVIDIA DSXを紹介する。建設前にOmniverseのデジタルツインで性能や電力、水を検証し、PTC、Dassault Systèmes、Schneider Electric、Jacobs、Siemens、Procoreが各工程を担う。DSX MaxLPSは同じ出力で電力を30%削減し、乾式冷却により2GW規模で1日5,400万リットルの水を節約するという。新発表のDSX PodはVera Rubin NVL72の7ラックを工場で配線・試験しコンテナで届け、現地展開を数か月から数日に短縮するとしている。",
+  "points": [
+    "DSXは建設前にOmniverseのデジタルツインで性能、電力、水、規模を検証する。PTCやSchneider Electric、Siemensなどが設計・シミュレーションを分担する。",
+    "DSX MaxLPSは負荷に合わせて電力を動的に配分する制御ループで、同じ出力で電力を30%削減するという。",
+    "Vera Rubinは冷却液温度45°Cまでの閉ループ液冷に対応し、乾式冷却で2GWあたり1日5,400万リットル（18万世帯分）の水を節約できるとする。",
+    "DSX PodはVera Rubin NVL72の7ラックを17kmのSpectrum-Xケーブルで接続し、工場で試験済みのままコンテナで納品。現地展開を数日にする。"
+  ],
+  "moments": [
+    {"t": 32, "label": "デジタルツインでの事前検証と協業各社"},
+    {"t": 62, "label": "DSX MaxLPSで電力30%削減"},
+    {"t": 124, "label": "DSX Podの発表"}
+  ],
+  "kind": "announcement",
+  "topics": ["infra"],
+  "audience": "データセンター設計やAI基盤の調達に関わる人",
+  "rating": 2,
+  "rating_reason": "電力・水・工期の数値が示されるが、3分の紹介で技術的な詳細は少ない",
+  "entities": ["NVIDIA DSX", "DSX Pod", "DSX MaxLPS", "Vera Rubin NVL72", "Omniverse", "Spectrum-X"],
+  "basis": "transcript"
+}

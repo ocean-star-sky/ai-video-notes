@@ -1,0 +1,28 @@
+{
+  "id": "5O7ZsSHhzpg",
+  "title_ja": "Web IQ：エージェントを実世界の最新情報でグラウンディングする",
+  "tldr": "MicrosoftのWeb IQがエージェントに最新のWeb情報を出典付きで渡す仕組みと、検索モードやScopes、デモの内容が分かる。",
+  "summary": "Microsoftのプロダクトマネージャーが、AIエージェント向けのWebグラウンディングAPI「Web IQ」を解説する。学習時点以降の情報を持たないモデルは古い事実を自信を持って答え、多段のエージェントではその誤りが後続処理に伝わると問題提起。Web IQはBingの約20年の検索技術を基盤とし、Web、ニュース、画像、動画、Browse、Placesで出典付きの結果を返す。REST APIとホスト型MCPサーバーで提供され、Azure顧客向けに一般提供中。パッセージ単位の取得、参照先を絞るScopes、検索先を自動で選ぶAutoとFast/Advancedモードを説明し、米国エネルギー市場を調べるエージェントのデモで引用元の確認方法を示した。",
+  "points": [
+    "Microsoftの社内比較で、グラウンディング満足度79.05（次点75.7）、P95で164ミリ秒と次点の約2.5倍の速さ、トークン数は50%少ないとした",
+    "content formatをpassageにすると、ページ全体ではなく質問に関連する一節とURL、クロール日時が返り、コンテキストを節約できる",
+    "ScopesでURL、ドメイン、パス単位に参照先を含めたり除外したりでき、全エージェントで同じ情報源ポリシーを適用できる",
+    "Autoは1回の呼び出しで検索先を選び結果を統合する。Fastは1回で済む低コスト型、Advancedは評価と再検索を繰り返す深掘り型",
+    "robots.txtなど公開元の制御を尊重し、すべての結果に引用元を付けることを企業利用での信頼性の根拠に挙げた"
+  ],
+  "moments": [
+    {"t": 279, "label": "Web IQの概要と6種類のグラウンディング手段"},
+    {"t": 396, "label": "品質・速度・トークン効率の比較数値"},
+    {"t": 495, "label": "パッセージ単位の取得の仕組み"},
+    {"t": 689, "label": "参照先を制御するScopesの説明"},
+    {"t": 887, "label": "FastモードとAdvancedモードの使い分け"},
+    {"t": 1151, "label": "米国エネルギー市場を調べるエージェントのデモ"}
+  ],
+  "kind": "explainer",
+  "topics": ["agents", "coding"],
+  "audience": "エージェントにWeb検索の根拠を持たせたい開発者",
+  "rating": 2,
+  "rating_reason": "API設計や使い分けは具体的だが、性能比較は自社測定で製品紹介の色が濃い",
+  "entities": ["Microsoft Web IQ", "Bing", "MCP", "Azure OpenAI", "Microsoft Entra ID", "grounding"],
+  "basis": "transcript"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "XWYMvOFMacA",
+  "title_ja": "英国のAI: 創薬、ロボティクス、AIファクトリー",
+  "tldr": "NVIDIAが英国との歴史的なつながりと、英国で進む創薬・ロボット・AIファクトリーの取り組みを紹介するブランド映像。",
+  "summary": "NVIDIAが英国のAI開発者や研究者、企業をたたえる約3分の映像。約30年前にBristolの技術者が同社初のチップ設計に協力したこと、1999年のGPU、CUDAの登場、Isaac Newtonにちなむロボット基盤Isaac、Alan TuringにちなむTuringアーキテクチャに触れる。AIは電気やインターネットのような必須インフラだとし、英国の創薬、物流ロボット、音声・動画の取り組みと、建設中のAIファクトリーに言及する。具体的な製品情報や数値はほぼない。",
+  "points": [
+    "約30年前、Bristolの技術者がNVIDIA初のチップ設計に協力したと紹介",
+    "IsaacはIsaac Newton、TuringアーキテクチャはAlan Turingにちなむと述べる",
+    "英国での創薬、物流ロボット、音声・動画ツールの取り組みと、新たなAIファクトリー建設に触れる"
+  ],
+  "moments": [
+    {"t": 40, "label": "GPUとCUDAの登場、英国の科学者にちなむ命名"}
+  ],
+  "kind": "promo",
+  "topics": ["infra", "society"],
+  "audience": "NVIDIAの英国での展開に関心がある人",
+  "rating": 1,
+  "rating_reason": "ブランド映像で、具体的な発表内容や数値はほとんど語られない",
+  "entities": ["NVIDIA", "CUDA", "Isaac", "Turing", "AIファクトリー", "Alan Turing"],
+  "basis": "transcript"
+}

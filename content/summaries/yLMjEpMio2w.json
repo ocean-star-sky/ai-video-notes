@@ -1,0 +1,28 @@
+{
+  "id": "yLMjEpMio2w",
+  "title_ja": "AIインフラから6Gの未来へ",
+  "tldr": "NVIDIAのRonnie VasishtaがGTC Berlinで、通信事業者のAIファクトリー、AI-RAN、6G研究、運用エージェントの現状を事例とともに語る講演。",
+  "summary": "NVIDIAの通信担当SVP、Ronnie VasishtaによるGTC Berlinの通信特別講演。通信網には約100ギガワットの電力と約10万拠点があり、分散AIの基盤になると主張する。Deutsche TelekomのAI-RANパイロット、エッジ推論で動くAgile Robotsのロボット、OrangeのNemotronによる緊急通報のリアルタイム翻訳を紹介し、欧州の通信9社のAIファクトリー拡張を発表した。Aerial RANコンピューターの新機種を発表し、Elisaのデモ、T-Mobileの商用通話に触れた。さらに6G研究向けのSionnaとAerial、Nemotronを使うCiscoとNokiaの障害対応エージェントを紹介した。",
+  "points": [
+    "Deutsche TelekomはNokiaのソフトでAI-RANを試験し、ラボで上り性能が10〜15%向上したと紹介された",
+    "AI-RANのRANコンピューターとしてSupermicroのMGX 4UとDellのMGX 2Uを発表。DGX Sparkでも100MHzの6セルを処理できるとした",
+    "ElisaはMGX 2U shortでRANと映像のテキスト化を同時に動かし、GPU使用率は約30%にとどまった",
+    "AI-RAN Allianceは147会員に達し、BTは2027年にバーミンガムで実地試験を予定、T-Mobileは初の商用通話に成功した",
+    "Ciscoは障害対応のCrosswork AIをNemotronで構築し、Nokiaはスペクトル効率を翌年50%、その翌年2倍改善する目標を示した"
+  ],
+  "moments": [
+    {"t": 507, "label": "Deutsche TelekomのAI-RANパイロット"},
+    {"t": 691, "label": "OrangeのNemotronによるリアルタイム翻訳"},
+    {"t": 1044, "label": "Aerial RANコンピューター新機種の発表"},
+    {"t": 1258, "label": "ElisaのAIとRANの共用基盤デモ"},
+    {"t": 1525, "label": "SionnaとAerialによる6G研究基盤"},
+    {"t": 1984, "label": "CiscoとNokiaの障害対応エージェント"}
+  ],
+  "kind": "talk",
+  "topics": ["infra", "business", "agents"],
+  "audience": "通信事業者のAI戦略やAI-RANを追う技術者・企画担当",
+  "rating": 2,
+  "rating_reason": "通信業界の事例と発表を数値付きで俯瞰できるが、技術的な掘り下げは浅い",
+  "entities": ["Ronnie Vasishta", "AI-RAN", "NVIDIA Aerial", "Sionna", "Nemotron", "Nokia", "6G"],
+  "basis": "transcript"
+}

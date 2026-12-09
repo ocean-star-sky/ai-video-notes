@@ -23,7 +23,8 @@ AI 関連の公式動画・長尺対談を、YouTube の字幕をもとに日本
 | `content/summaries/<動画ID>.json` | 字幕ベースの日本語要約（1動画1ファイル） |
 | `content/digests.json` | テーマ別ダイジェスト（任意） |
 | `tools/` | 取得・要約準備・検査・ビルドのスクリプトと要約手順書 |
-| `2026-…html`, `notes_index.json` など | 旧ボットが生成したノート（過去リンク互換のため残置。本文はテンプレート生成で内容の正確さは保証されません） |
+| `2026-…html`, `FEATURED_…html` | 旧ノートの URL を保つための転送ページ（`index.html#v=<動画ID>` へ移動）。`tools/make_redirects.py` が生成。ファイル名の日付（収集日）とページ内の YouTube URL はビルドが参照するので消さない |
+| `notes_index.json`, `*.md`, `daily_briefing.*` | 旧ボットの成果物（収集日の引き継ぎ用などで残置。画面からは参照しない） |
 
 ## 動画を追加・更新する手順
 
@@ -49,6 +50,8 @@ python3 tools/build_site.py --cache /path/to/cache
 # 6. ローカル確認
 python3 -m http.server 8765
 ```
+
+旧ノートの転送ページを作り直す場合（題名が変わったときなど）: `python3 tools/make_redirects.py --write`
 
 10万字を大きく超える字幕（数時間の対談）は、分割して部分ごとにノートを取り、それを基に要約を書きます。
 

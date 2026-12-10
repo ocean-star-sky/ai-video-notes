@@ -1,0 +1,28 @@
+{
+  "id": "wPoXRWqbUe4",
+  "title_ja": "AI で量子コンピューティングを加速する方法",
+  "tldr": "NVIDIA の Sam Stanwick が、シミュレーション・エージェント・エッジ計算で誤り耐性量子計算の実現を早める取り組みを語る。",
+  "summary": "GTC Washington, D.C. で NVIDIA の量子製品ディレクター Sam Stanwick が講演する。量子ビットは千回に一回程度誤るため量子誤り訂正が必要だが、その負担は大きいと説明し、DOE が掲げる2028年に論理量子ビット100個・10万演算という目標と、応用に必要な規模との差を示す。差を縮める手段として、設計を早めるシミュレーション、較正やアーキテクチャ探索を担うエージェント、誤り訂正を実時間で行うエッジ計算の3つを挙げ、オープンモデルと CUDA-Q、NVQLink を基盤に Jülich、Atom Computing などの事例を紹介する。低遅延推論プロセッサ LPU で誤り訂正のデコードを行い、FPGA を上回る初期結果も発表した。",
+  "points": [
+    "DOE の目標は2028年に論理量子ビット100個・10万演算、2030年代初めに1,000個・1,000万演算",
+    "Jülich のスーパーコンピュータ JUPITER で、104量子ビットの magic state cultivation を現実的な雑音下でシミュレーションした",
+    "Atom Computing は NVIDIA のオープンな較正モデル上にエージェントを作り、誤りの診断と修正を自律的に行った",
+    "CUDA-Q QEC のデコーダはこの1か月の更新で、同じ B200 上のスループットが計6倍に向上したという",
+    "LPU による誤り訂正デコードが、Gross 符号と Surface 符号で最先端の FPGA を上回る初期結果を示した"
+  ],
+  "moments": [
+    {"t": 551, "label": "DOE・DARPA の論理量子ビットの目標"},
+    {"t": 641, "label": "シミュレーション・エージェント・エッジ計算の3つの加速要因"},
+    {"t": 947, "label": "JUPITER での104量子ビットのシミュレーション"},
+    {"t": 1195, "label": "Atom Computing のエージェントによる自律較正"},
+    {"t": 1529, "label": "CUDA-Q QEC デコーダの性能向上"},
+    {"t": 1718, "label": "LPU で誤り訂正を行う成果の発表"}
+  ],
+  "kind": "talk",
+  "topics": ["science", "infra", "agents"],
+  "audience": "量子計算と GPU・AI の接点を追う研究者や技術者",
+  "rating": 3,
+  "rating_reason": "量子誤り訂正の課題と目標値、具体的な事例、新しい成果の発表が含まれる約40分の講演。",
+  "entities": ["NVIDIA", "Sam Stanwick", "CUDA-Q", "NVQLink", "量子誤り訂正", "LPU", "Atom Computing"],
+  "basis": "transcript"
+}

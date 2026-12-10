@@ -1,0 +1,28 @@
+{
+  "id": "-bVgfKB3t-g",
+  "title_ja": "米国の医療を支える超知能：アクセス拡大と研究加速",
+  "tldr": "GTC Washington, D.C.の医療特別講演で、NVIDIAが医療向け専門エージェント、医療ロボット、創薬モデルの取り組みと導入事例を紹介する。",
+  "summary": "NVIDIAのヘルスケア・ライフサイエンス担当グローバルディレクターRory Kelleherによる講演。医療向けの「スーパーエージェント」をモデル、知識、専門ツール、ハーネス、安全な実行環境で構成するものと説明し、Parabricks、MONAIなどのライブラリをエージェントのツールとして提供していると述べる。OpenEvidence、Verily、Aidocなどの事例を挙げ、AidocのJesse Ehrenfeldが画像診断AIで血栓を見つけた患者の例を語る。後半は院内搬送ロボットや遠隔血栓除去のロボット開発、BioNeMoのRFdiffusionと新モデルCodonFM-5B、希少疾患の個別化医薬を3週間で設計した例、自律ラボの紹介映像を取り上げる。",
+  "points": [
+    "医療向けスーパーエージェントは、モデル、知識、専門ツール、エージェントループを回すハーネス、安全な実行環境で構成すると説明する。",
+    "Parabricksにより新生児のゲノム解析が1週間以上から4時間以内に短縮された例や、MONAIが1300万ダウンロードに達したことを紹介する。",
+    "AidocのJesse Ehrenfeldが、追跡CTで命に関わる血栓をAIが検出し、82歳の患者が当日中に治療を受けて帰宅できた事例を語る。",
+    "WHOの予測で2030年に医療従事者が1100万人不足するとして、院内搬送ロボットやARPA-HのAIRプログラムによる遠隔血栓除去ロボットの開発を挙げる。",
+    "BioNeMoの新モデルCodonFM-5Bを発表し、mRNAワクチンやCAR-T療法に関わるコドン最適化に使えると説明する。"
+  ],
+  "moments": [
+    {"t": 401, "label": "医療向けスーパーエージェントの構成要素"},
+    {"t": 553, "label": "ParabricksやMONAIなど専門ツールの紹介"},
+    {"t": 924, "label": "AidocのJesse Ehrenfeldとの対話"},
+    {"t": 1202, "label": "医療従事者不足と医療ロボットの事例"},
+    {"t": 1662, "label": "新モデルCodonFM-5Bの発表"},
+    {"t": 1754, "label": "希少疾患の個別化医薬に取り組むCEOとの対話"}
+  ],
+  "kind": "talk",
+  "topics": ["science", "agents", "robotics"],
+  "audience": "医療・創薬分野でのAI活用動向を追う人",
+  "rating": 2,
+  "rating_reason": "医療AIの事例と新モデル発表を幅広く紹介するが、自社と提携先の紹介が中心で技術的な詳細は少ない。",
+  "entities": ["NVIDIA BioNeMo", "CodonFM-5B", "RFdiffusion", "Parabricks", "MONAI", "Aidoc", "Verily"],
+  "basis": "transcript"
+}

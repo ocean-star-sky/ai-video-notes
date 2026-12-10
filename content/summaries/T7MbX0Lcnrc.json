@@ -1,0 +1,24 @@
+{
+  "id": "T7MbX0Lcnrc",
+  "title_ja": "NVIDIA Halos で自動運転車の安全性を高める",
+  "tldr": "Volvo Cars、TÜV Rheinland、dSPACE、Bolt の担当者が、NVIDIA Halos を使った自動運転の安全への取り組みを語る。",
+  "summary": "業界4社の担当者が NVIDIA Halos との関わりを短く語る約2分半の動画。Volvo Cars は2017年に NVIDIA と高性能計算で提携し、大規模 AI モデルを堅牢に動かすため Halos OS 上に基盤を作ったと説明する。TÜV Rheinland は Halos SAFE と Halos AI Systems Inspection Lab の評価者を務め、安全評価は開発の最後ではなくライフサイクル全体で行うものになったと述べる。dSPACE は Halos SAFE での役割を「ソフトウェア工場」に試験・検証用の機械を納めることと表現する。安全文化の構築や透明性の確保に Halos を役立てるという発言もある。",
+  "points": [
+    "Volvo Cars は2017年に NVIDIA と高性能計算で提携し、Halos OS 上に基盤を構築した",
+    "TÜV Rheinland は Halos SAFE と Halos AI Systems Inspection Lab の安全評価者を務める",
+    "安全性の評価は SIL テスト、シミュレーション、実走試験のデータでライフサイクル全体にわたり行う",
+    "dSPACE は Halos SAFE に試験・検証の環境を提供し、完全なセットアップを目指す",
+    "Halos を安全文化づくりと、全員に透明性を求めるための手段とみる発言もある"
+  ],
+  "moments": [
+    {"t": 36, "label": "TÜV Rheinland がライフサイクル全体の安全評価を語る"},
+    {"t": 73, "label": "dSPACE の「ソフトウェア工場」という見方"}
+  ],
+  "kind": "interview",
+  "topics": ["robotics", "safety"],
+  "audience": "自動運転の安全認証に関わる人",
+  "rating": 1,
+  "rating_reason": "各社の短いコメントを並べた紹介で、技術的な詳細はほとんど無い。",
+  "entities": ["NVIDIA Halos", "Halos SAFE", "Volvo Cars", "TÜV Rheinland", "dSPACE", "Bolt"],
+  "basis": "transcript"
+}

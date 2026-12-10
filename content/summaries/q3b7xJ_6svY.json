@@ -1,0 +1,23 @@
+{
+  "id": "q3b7xJ_6svY",
+  "title_ja": "Codex などのコーディングエージェントが Netlify の利用者層を広げている",
+  "tldr": "Netlify CEO の Matt Biilmann が、Codex などのエージェントで新規利用者が1日平均9万5千人に増えたと語る短い事例紹介。",
+  "summary": "Netlify の共同創業者で CEO の Matt Biilmann が、コーディングエージェントによる変化を語る約1分半の OpenAI 制作動画。Codex などのツールにより、Netlify の対象は1,700万人のプロ開発者から数十億人へ広がり、現在は1日平均9万5千人の新規ユーザーを迎えているという。公開後の改善向けには Agent Runners という製品があり、Netlify 内で Codex を使って「商品検索機能を追加して」と指示すると、サイトとデータのコピー上でプレビューを作り、確認後に公開できる。社内ヘルプデスクの Netlify Desk もサポートチームが Codex などと直接作っており、新しい利用者層へのサポート拡大を可能にしたと述べる。",
+  "points": [
+    "対象利用者が1,700万人のプロ開発者から数十億人に広がったと CEO が述べる",
+    "Netlify の新規ユーザーは現在1日平均9万5千人に達しているという",
+    "Agent Runners で Netlify 内から Codex を使い、サイトとデータのコピー上で変更を試してから公開できる",
+    "ヘルプデスクの Netlify Desk はサポートチームが Codex などと内製し、サポート拡大に役立てている"
+  ],
+  "moments": [
+    {"t": 31, "label": "Agent Runners で Codex を使い機能追加する流れ"},
+    {"t": 62, "label": "Netlify Desk の内製とサポート拡大"}
+  ],
+  "kind": "case",
+  "topics": ["coding", "business", "agents"],
+  "audience": "コーディングエージェントの事業への影響を知りたい人",
+  "rating": 1,
+  "rating_reason": "約1分半の事例 PR で、数値は示すが具体的な手順や詳細は少ない。",
+  "entities": ["Netlify", "Matt Biilmann", "Codex", "Agent Runners", "Netlify Desk", "OpenAI"],
+  "basis": "transcript"
+}

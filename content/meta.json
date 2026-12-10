@@ -362,6 +362,19 @@
 },
 "views": 21065
 },
+"-bVgfKB3t-g": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 2313,
+"published": "2026-12-09",
+"title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
+"track": {
+"chars": 35951,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2606
+},
 "-ieJwYq4j-o": {
 "channel": "Y Combinator",
 "chapters": [
@@ -2845,6 +2858,19 @@
 },
 "views": 38841
 },
+"7af1WflDD2U": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 2925,
+"published": "2026-12-09",
+"title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+"track": {
+"chars": 36555,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1176
+},
 "7yJ3U57vyaA": {
 "channel": "Scale",
 "chapters": [],
@@ -3038,6 +3064,19 @@
 "lang": "en-orig"
 },
 "views": 2680
+},
+"8Goad9DKtM0": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 68,
+"published": "2026-12-09",
+"title": "Build decision workflows with Decisions API",
+"track": {
+"chars": 1022,
+"kind": "manual",
+"lang": "en"
+},
+"views": 5147
 },
 "8NPgswgbTnE": {
 "channel": "Google",
@@ -9721,6 +9760,19 @@
 },
 "views": 5875
 },
+"T7MbX0Lcnrc": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 162,
+"published": "2026-12-09",
+"title": "Advancing Autonomous Vehicle Safety with NVIDIA Halos",
+"track": {
+"chars": 2373,
+"kind": "manual",
+"lang": "en"
+},
+"views": 6099
+},
 "TRHV_Ze4x5M": {
 "channel": "Microsoft Developer",
 "chapters": [
@@ -12952,6 +13004,60 @@
 "lang": "en-orig"
 },
 "views": 18352
+},
+"dZ47mLPSqGY": {
+"channel": "NVIDIA",
+"chapters": [
+[
+0,
+"Why drug discovery takes so long"
+],
+[
+128,
+"How Boltz started, from AlphaFold to open source"
+],
+[
+321,
+"How protein-folding models work"
+],
+[
+519,
+"Could AI shorten the path to market?"
+],
+[
+619,
+"Fine-tuning open models on pharma data"
+],
+[
+812,
+"Boltz's platform and agents"
+],
+[
+994,
+"Compute as the bottleneck"
+],
+[
+1213,
+"What AI means for everyday health"
+],
+[
+1354,
+"What's next for Boltz"
+],
+[
+1432,
+"How to get started with Boltz"
+]
+],
+"duration": 1487,
+"published": "2026-12-09",
+"title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
+"track": {
+"chars": 22543,
+"kind": "manual",
+"lang": "en"
+},
+"views": 2999
 },
 "dfAZbuAQxi8": {
 "channel": "OpenAI",
@@ -16586,6 +16692,19 @@
 },
 "views": 25595
 },
+"q3b7xJ_6svY": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 82,
+"published": "2026-12-09",
+"title": "How coding agents like Codex are expanding Netlify’s audience",
+"track": {
+"chars": 1372,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 6615
+},
 "q9TPE7pKkIo": {
 "channel": "OpenAI",
 "chapters": [],
@@ -19044,6 +19163,19 @@
 },
 "views": 9679
 },
+"wPoXRWqbUe4": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 2431,
+"published": "2026-12-09",
+"title": "How to Use AI to Accelerate Quantum Computing",
+"track": {
+"chars": 38220,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 4705
+},
 "wYVHxw2-DP4": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -20115,6 +20247,15 @@
 "lang": "en-orig"
 },
 "views": 19435
+},
+"zWJG0_u9ClU": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 2459,
+"published": "2026-12-10",
+"title": "Driving Mission Impact in Government With Accelerated Computing",
+"track": null,
+"views": 16
 },
 "zi6kClQG76w": {
 "channel": "OpenAI",

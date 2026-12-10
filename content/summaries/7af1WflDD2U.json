@@ -1,0 +1,28 @@
+{
+  "id": "7af1WflDD2U",
+  "title_ja": "ギガスケールのネットワーク設計：100万GPU規模AIファクトリーの通信",
+  "tldr": "NVIDIAのネットワーク担当者が、AIファクトリーを構成する5種類のネットワーク、マルチプレーン構成、Co-packaged Opticsの効果を解説する講演。",
+  "summary": "GTC Washington, D.C.のセッションで、NVIDIAのネットワーク担当者が、GPU群を1台のコンピュータとして動かすには用途別の5つのネットワークが必要だと説明する。NVLinkによるscale up、Spectrum-XとInfiniBandのscale out、拠点間を結ぶSpectrum-XGSのscale across、KVキャッシュ向けストレージ基盤、エージェント時代のセキュリティを担うscale inを順に解説。InfiniBandの機能をEthernetに持ち込んだSpectrum-Xの設計、8ポートNICのマルチプレーン構成、新しい高密度光モジュール、Co-packaged Opticsを紹介し、Lambdaの担当者が1万基規模のBlackwell Ultraクラスタでの比較結果を語る。終盤はBlueFieldによるエージェント保護とAI運用基盤Minervaに触れる。",
+  "points": [
+    "scale outで最も重要なのは数十万GPUの同期を乱すジッタの除去だとし、Spectrum-Xは単一ワークロードで約40万GPUを支えると述べる。",
+    "8ポートNICのマルチプレーン構成で2段構成のまま64倍の規模に拡張でき、スイッチ数を1.7分の1に減らせる。ポート障害時の再分散はハードウェア処理で約2ミリ秒だという。",
+    "スケールアウト用の光ネットワークは計算機全体の約10%の電力を占め、Co-packaged Opticsでこれを削減してGPUに回せると説明する。",
+    "Lambdaは同じクラスタ内でCo-packaged Opticsと従来のプラガブル光モジュールを比較し、遅延が10%低下、光部品が15℃低温、エラー率が16ラックまで横ばいだったと報告した。",
+    "scale inはエージェント、LLM、ストレージの多様な通信を扱う最も複雑な基盤で、BlueField DPUがゲートウェイやパケット検査を担うと説明する。"
+  ],
+  "moments": [
+    {"t": 125, "label": "AIファクトリーに必要な5種類のネットワーク"},
+    {"t": 735, "label": "InfiniBandからSpectrum-X Ethernetへの経緯"},
+    {"t": 1385, "label": "マルチプレーン構成によるスイッチ削減"},
+    {"t": 1571, "label": "Co-packaged Opticsで電力を削減する仕組み"},
+    {"t": 1857, "label": "LambdaのCo-packaged Optics導入事例"},
+    {"t": 2354, "label": "BlueFieldによるscale inとエージェント保護"}
+  ],
+  "kind": "talk",
+  "topics": ["infra"],
+  "audience": "大規模GPUクラスタの設計・運用に関わるインフラ技術者",
+  "rating": 3,
+  "rating_reason": "NVIDIA自身が大規模ネットワークの設計思想と新技術を数値つきで具体的に語り、導入事例の実測値もある。",
+  "entities": ["Spectrum-X", "InfiniBand", "NVLink", "Co-packaged Optics", "BlueField", "Lambda", "Minerva"],
+  "basis": "transcript"
+}

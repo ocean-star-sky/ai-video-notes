@@ -2,7 +2,7 @@
   "id": "_2VmshgnBWQ",
   "title_ja": "NVIDIA Agent Toolkitで企業の専門知識を生かすスーパーエージェント",
   "tldr": "Synopsys、Danaher、Rockwell AutomationがNVIDIA Agent Toolkitで作った領域特化のスーパーエージェントの例を紹介する。",
-  "summary": "NVIDIA は、スーパーエージェントを構成する5要素を NVIDIA Agent Toolkit で最適化すると説明し、3社の例を示す。Synopsys の AMS AgentEngineer は回路図から検証済みレイアウトを作り、Switchyard でモデルコストを30%削減、回路テストを18倍高速化して、テストと修正の周期を数週間から数日に縮めた。Danaher は Leica 顕微鏡と Claude、BioNeMo Proteina を OpenShell 上で結び、クマムシのタンパク質が放射線に耐える仕組みを研究する。Rockwell Automation は Nemotron で制御コードを生成し、3Dデジタルツインで試験して展開する。",
+  "summary": "NVIDIA は、スーパーエージェントを構成する5要素を NVIDIA Agent Toolkit で最適化すると説明し、3社の例を示す。Synopsys の AMS AgentEngineer は回路図から検証済みレイアウトを作り、Switchyard でモデルコストを30%削減し、NVIDIAで高速化したPrimeSimで回路テストを18倍高速化して、テストと修正の周期を数週間から数日に縮めた。Danaher は Leica 顕微鏡と Claude、BioNeMo Proteina を OpenShell 上で結び、クマムシのタンパク質が放射線に耐える仕組みを研究する。Rockwell Automation は Nemotron で制御コードを生成し、3Dデジタルツインで試験して展開する。",
   "points": [
     "スーパーエージェントは、トレースから学ぶハーネス、安全なランタイム、領域特化モデル、専門知識、高速化ツールの5要素で構成されるとする",
     "SynopsysのAMS AgentEngineerは回路図から検証済みレイアウトを作成し、Switchyardでモデルコストを30%削減、検証周期を数週間から数日に短縮",

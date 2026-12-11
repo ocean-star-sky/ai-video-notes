@@ -23,6 +23,6 @@
   "audience": "Codexで複数のエージェントを並行して動かす開発者",
   "rating": 2,
   "rating_reason": "新機能を実演付きで網羅しているが、紹介中心で各機能の掘り下げは浅い",
-  "entities": ["Codex", "Codex Cloud", "Dots", "@ChatGPT", "Tailscale", "ChatGPT Spaces", "OpenAI DevDay 2026"],
+  "entities": ["Codex", "Codex Cloud", "Dots", "@ChatGPT", "Tailscale", "Space", "OpenAI DevDay 2026"],
   "basis": "transcript"
 }

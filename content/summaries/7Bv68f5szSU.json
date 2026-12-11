@@ -21,6 +21,6 @@
   "audience": "クラウドでコーディングエージェントを動かす開発チーム",
   "rating": 2,
   "rating_reason": "環境設定の共有やスナップショットなど実務に関わる変更点が具体的に分かる",
-  "entities": ["Codex Cloud", "Codex", "Astra", "dots", "OpenAI"],
+  "entities": ["Codex Cloud", "Codex", "Astra", "Dot", "OpenAI"],
   "basis": "transcript"
 }

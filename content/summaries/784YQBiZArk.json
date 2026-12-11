@@ -8,7 +8,7 @@
     "Process Preparation XのエージェントがNVIDIA Cosmosで仮想試作品と合成データを作り、市場投入時間を40%短縮",
     "部品の予期しない変更には、プロンプトとインコンテキスト学習で検査モデルを数分で適応させる",
     "Factory Operations Blueprintで作ったエージェントが受注・資材・ライン設定を考慮した計画を数分で提案し、20%のコスト削減可能性",
-    "Digital Twin ComposerとNVIDIA Omniverseのライブラリで、物理シミュレーションと実データを使い計画を検証する"
+    "Digital Twin ComposerとNVIDIA Omniverseのライブラリで、物理シミュレーションとリアルタイムデータを組み合わせて計画を検証する"
   ],
   "moments": [
     {

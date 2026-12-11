@@ -6,7 +6,7 @@
   "points": [
     "Supabaseは5,000万超のDBを管理し、週100万超を新規デプロイ。新規DBの70%はAIエージェントが作成している",
     "原題の「real-time Postgres」は伝わらず、「open source Firebase alternative」の4語に変えた途端にHacker News首位になった",
-    "FlutterFlowとの連携を機にダッシュボードと同等のAPIを整備し、Lovableが無断で統合してストックホルムに大量のDBを立てた",
+    "FlutterFlowとの連携を機にダッシュボードと同等のAPIを整備し、LovableはSupabaseに相談することなく自前で統合し、ストックホルムに100万ものDBを立てた",
     "pgvectorの付帯率はピークでも約13%と第1の波の収益効果は限定的。直近12か月でユーザーは約400万から1,300万に増えた",
     "次の章ではChatGPTやClaude、個人エージェント経由の利用が増え、Supabaseは裏側でエコシステムを支えると予想する"
   ],

@@ -5,7 +5,7 @@
   "summary": "番組 MVP Unplugged で、司会の Justin Garrett が Microsoft MVP の Mahmoud A. Atallah に話を聞く。Atallah は VS Code 上の GitHub Copilot カスタムエージェント「Azure Delivery Factory」を紹介し、入力を Markdown に変換、要件を抽出、Azure MCP Server と Microsoft Learn MCP Server で Well-Architected Framework に沿って補強し、計画書やランブック、キックオフ用の質問、エグゼクティブサマリーを出力する流れを説明する。ダミーの通話記録と提案書PDFで実演し、JSON・Python・PowerShell による定型処理化で生成時間を短縮した工夫も語る。",
   "points": [
     "入力が PDF なら先に Markdown へ変換し、スキル単位で要件抽出、MCP による補強、成果物生成と段階的に処理する",
-    "成果物はデリバリーチーム向け（計画、ランブック）と PM 向け（キックオフ質問、一枚の要約）の2系統に並行して作られる",
+    "成果物はデリバリーチーム向けとプロジェクト管理側向けの2系統に並行して作られ、計画、キックオフ質問、一枚の要約、Well-Architected Framework の推奨などが出力される",
     "JSON の定型値とスクリプトを用意したことで、15〜30分かかっていた生成が数分に縮み、トークン消費も減ったという",
     "既存のプロジェクトフォルダを確認し、過去の成果物との差分（サーバー台数や計画の変更）を反映して更新する",
     "Microsoft Learn を参照させたことで、自身が知らなかったセキュリティ推奨を約100件追加で得られた経験を紹介"

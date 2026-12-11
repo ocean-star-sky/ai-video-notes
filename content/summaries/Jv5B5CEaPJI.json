@@ -1,6 +1,6 @@
 {
   "id": "Jv5B5CEaPJI",
-  "title_ja": "ロボット操作エージェント：汎用モデルがロボティクスで勝つ理由",
+  "title_ja": "ロボット操作エージェント：汎用モデルがロボティクスで勝つかもしれない理由",
   "tldr": "汎用LLMがロボットを直接操作する「ロボット操作エージェント」の研究的背景と、ハーネス・評価・実用化までの課題が分かる対談。",
   "summary": "Y Combinator の番組 Decoded で、LLM にロボットを操作させるハーネスを作る Waddle Labs と、物理AIの評価を手がける RoboCurve の創業者が議論する。RT-2 による VLA の確立、Code as Policies や Voyager を経て、コーディング能力の高い汎用モデルが追加のロボットデータなしでロボットを制御できるようになった流れを整理。インコンテキスト学習の限界、学習した動作をスキルとして再利用する設計、Platonic Representation Hypothesis、computer use データが空間理解に効く理由を論じ、Astra が画像を見ながらブロックを器に入れるデモも示す。",
   "points": [

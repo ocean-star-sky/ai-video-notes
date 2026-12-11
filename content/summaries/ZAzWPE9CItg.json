@@ -2,7 +2,7 @@
   "id": "ZAzWPE9CItg",
   "title_ja": "数学におけるAIの危機：Navier-Stokes、Riemann予想、計算量理論",
   "tldr": "AIが数学の難問を相次いで解いたとされる状況を、3人の数学者が各結果の中身と研究・教育への影響から論じる対談。",
-  "summary": "Lex Fridmanが数学者3人と、AIが数学の難問を相次いで解いたとされる状況を語り合う対談。OpenAIが約700問の解を公開し、Navier-Stokes、quasi-Riemann hypothesis、unique games conjectureが含まれたこと、AnthropicによるFermat's Last Theoremの約1300万行のLean形式化を受け、整数論のAlex Kontorovich、流体力学のSteven Brunton、理論計算機科学のAnkur Moitraが各結果の中身と意味を解説する。AIの解法は既知手法の組み合わせか新しい発想か、査読や論文、学生指導はどう変わるか、P vs NPなど残る難問、若者への助言まで議論が及ぶ。",
+  "summary": "Lex Fridmanが数学者3人と、AIが数学の難問を相次いで解いたとされる状況を語り合う対談。OpenAIが約700問の解を公開し、quasi-Riemann hypothesisやunique games conjectureが含まれたこと、それに先立ってNavier-Stokesに関する結果も出ていたこと、AnthropicによるFermat's Last Theoremの約1300万行のLean形式化を受け、整数論のAlex Kontorovich、流体力学のSteven Brunton、理論計算機科学のAnkur Moitraが各結果の中身と意味を解説する。AIの解法は既知手法の組み合わせか新しい発想か、査読や論文、学生指導はどう変わるか、P vs NPなど残る難問、若者への助言まで議論が及ぶ。",
   "points": [
     "quasi-RHの証明は実部が7/8から1の間に零点がない縦の帯を示した。既知の手法の長い連鎖で、1/2には届かず新しいアイデアが必要だとAlexは述べる",
     "Fermat's Last TheoremのLean形式化は約1300万行で、関与した人間は2〜3人とされる。Alexは自動形式化は事実上解決したと評価する",

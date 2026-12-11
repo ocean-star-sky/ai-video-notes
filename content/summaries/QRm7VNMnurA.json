@@ -22,6 +22,6 @@
   "audience": "社内ツールや Web アプリを手早く作りたい開発者",
   "rating": 2,
   "rating_reason": "新機能を実演で具体的に示すが、Sites 利用者向けの製品紹介が中心",
-  "entities": ["OpenAI Sites", "Codex", "ChatGPT", "WebMCP", "Sign-in with ChatGPT", "Linear", "DevDay 2026"],
+  "entities": ["ChatGPT Sites", "Codex", "ChatGPT", "WebMCP", "Sign-in with ChatGPT", "Linear", "DevDay 2026"],
   "basis": "transcript"
 }

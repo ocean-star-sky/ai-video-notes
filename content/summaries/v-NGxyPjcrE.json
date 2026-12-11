@@ -2,7 +2,7 @@
   "id": "v-NGxyPjcrE",
   "title_ja": "Jensen HuangによるNVIDIA GTC Berlin 2026基調講演",
   "tldr": "Jensen Huangが欧州のAIエコノミー構築を軸に、Vera Rubin、DSX POD、OpenShell、Hyperion、RTX Sparkなどの製品と提携を発表する基調講演。",
-  "summary": "NVIDIA CEOのJensen Huangがベルリンで、エネルギーからアプリケーションまでの「5層のケーキ」でAIエコノミーを説明し、欧州との33年の関係と今年約100億ドルの投資を語る。量産段階のVera Rubinの実機、CPO採用のSpectrum-X、工場で組み立てて出荷するDSX PODを紹介。エージェントをモデル・ハーネス・サンドボックス・知識・ツールの5要素に分け、安全なランタイムOpenShellとBlueField-4 Sentry、Nemotronなどのオープンモデルを示す。後半はHyperionへの新規参加ブランド、リファレンスロボットAgile ONE、Microsoftと開発したRTX Sparkを発表し、RTX Spark上のエージェントでMicroduckを訓練するデモで締める。",
+  "summary": "NVIDIA CEOのJensen Huangがベルリンで、エネルギーからアプリケーションまでの「5層のケーキ」でAIエコノミーを説明し、欧州との33年の関係と今年約100億ドルの投資を語る。量産段階のVera Rubinの実機、CPO採用のSpectrum-X、工場で組み立てて出荷するDSX PODを紹介。エージェントをモデル・ハーネス・サンドボックス・知識・ツールの5要素に分け、安全なランタイムOpenShellとBlueField-4 Sentry、Nemotronなどのオープンモデルを示す。後半はHyperionへの新規参加ブランド、リファレンスロボットAgile ONEを発表し、Microsoftと開発し先日発表したRTX Sparkを紹介し、RTX Spark上のエージェントでMicroduckを訓練するデモで締める。",
   "points": [
     "Vera Rubinは100%液冷で、1ノードの組み立てはGrace Blackwellの2時間から5分未満に短縮。Blackwellは対Hopperで約30倍、Vera Rubinは2年で対Blackwellさらに30倍とする。",
     "DSX PODはVera Rubin NVL72の7ラックを17kmのSpectrum-Xケーブルで接続し、工場で統合・試験してコンテナで出荷する。導入期間を4〜5か月から約1か月に縮めたいと語る。",
@@ -17,7 +17,7 @@
     {"t": 2532, "label": "エージェント向け安全ランタイムOpenShell"},
     {"t": 2941, "label": "Nemotronなどのオープンモデル群"},
     {"t": 4218, "label": "Hyperionに新たに加わる車両ブランド"},
-    {"t": 4629, "label": "Microsoftと開発したRTX Sparkを発表"},
+    {"t": 4629, "label": "Microsoftと開発したRTX Sparkを紹介"},
     {"t": 4822, "label": "RTX SparkでMicroduckを訓練するデモ"}
   ],
   "kind": "talk",

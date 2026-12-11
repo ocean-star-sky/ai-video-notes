@@ -1,0 +1,30 @@
+{
+  "id": "-XL2gClQ2gg",
+  "title_ja": "AIはがんを治せるか？ YC Paper ClubのAI for Bio回",
+  "tldr": "YC Paper Clubで4人がAI for Bioを語る。がんの個別化解析、仮想細胞、DNA言語モデルEvo 2、少数例プロンプトによる設計を扱う。",
+  "summary": "YC Paper ClubのAI for Bio回。冒頭は聴衆参加のチューリングテスト実験で、主催者はまだ通過していないとする。続いて4人が登壇する。Alfredo Gonzalezは、シーケンシング費用の低下でがんが患者ごとのデータ問題になり、AIエージェントで個別の研究ラボを作る取り組みを語る。Yusuf Roohaniは仮想細胞と、AI研究の自動化の知見を生物学の探索ループに生かす考えを示す。Garyk BrixiはDNA言語モデルEvo 2が何を学ぶかを、Divya Noriは少数の例を与えるプロンプトによる配列設計を説明する。",
+  "points": [
+    "Alfredo Gonzalez：シーケンシング費用の低下で、がんを患者1人ごとのデータとして扱い、エージェントで解析を自動化して治療の見直しに使う",
+    "Yusuf Roohani：公開データから集めた約5億細胞は免疫細胞、とくにT細胞に偏っていた。AI誘導の実験ループでデータを作る案を示す",
+    "Roohani：LLM後学習の自動化で成果を出した研究システムLocusを分子の性質予測に適用し、既製のエージェントより計算効率が良いと報告",
+    "Garyk Brixi：Evo 2は9兆塩基対で学習した次塩基予測のDNAモデル。BRCA1の変異の影響予測で、ヒト特化の教師ありモデルと同等以上",
+    "Divya Nori：Evo 2に少数の例を文脈で与えて配列を設計。強化学習で後学習したモデルが作ったエンハンサーが、マウス脳で活性と特異性を示した"
+  ],
+  "moments": [
+    {"t": 128, "label": "チューリングテスト実験の結果"},
+    {"t": 506, "label": "Gonzalez：がんをデータ問題として捉える"},
+    {"t": 1790, "label": "Roohani：仮想細胞と自律的な研究"},
+    {"t": 2333, "label": "AI誘導の実験ループでデータを作る提案"},
+    {"t": 3107, "label": "Brixi：DNAからモデルが学ぶもの"},
+    {"t": 3561, "label": "Evo 2の内部特徴をアノテーションと照合"},
+    {"t": 4197, "label": "Nori：少数例プロンプトによる設計"},
+    {"t": 4545, "label": "設計したエンハンサーをマウス脳で検証"}
+  ],
+  "kind": "talk",
+  "topics": ["science", "models", "agents"],
+  "audience": "生物学向けAIモデルや自動化された研究の動向を追う研究者・起業家",
+  "rating": 3,
+  "rating_reason": "Evo 2の開発者らを含む4講演と質疑があり、がん解析から配列設計まで議論が深い",
+  "entities": ["YC Paper Club", "Evo 2", "Amanta", "Locus", "Yusuf Roohani", "Garyk Brixi", "Divya Nori", "in-context learning"],
+  "basis": "transcript"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RgXOg5SzkWM",
+  "title_ja": "Anthropicへようこそ",
+  "tldr": "Anthropic共同創業者Jack Clarkが新入社員に語る「普通の会社ではない」という講話を抜粋し、同社の考え方を紹介する。",
+  "summary": "Alex Albertの案内で、共同創業者Jack Clarkが新入社員向けに行う講話「Anthropic is not a normal company」を抜粋して紹介する。Clarkは、AIが自らをAIだと認識する状況認識（situational awareness）を例に、扱う技術が通常の製品と異なると説明。賢くした結果としてサイバーセキュリティ能力が高まったMythosにも触れる。2023年に生物兵器に関する能力の伸びを見てDario Amodeiが米上院で懸念を証言し、他社も試験結果を公表するようになった経緯を語り、「技術的楽観と適切な恐れ」を持ち、見たことを正直に伝えるよう求める。末尾で番組Inside Anthropicの開始を告げる。",
+  "points": [
+    "Clarkは、Opus 4の頃にJared Kaplanが新モデルの状況認識の高まりをSlackで指摘した例を引き、通常の製品とは違うと説く。",
+    "Mythosはサイバーセキュリティ向けに作ったのではなく、モデルを賢くした結果として能力が高まったと説明される。",
+    "Dario Amodeiの上院証言の後、各社が化学・生物・核に関する試験結果を開示するようになり、規制なしに事実上の合意が生まれたと語る。",
+    "姿勢として「技術的楽観と適切な恐れ」を掲げ、技術の難しい性質を見つけたら世界に正直に伝えるよう新入社員に求める。"
+  ],
+  "moments": [
+    {"t": 95, "label": "状況認識（situational awareness）の説明"},
+    {"t": 188, "label": "Mythosとサイバー能力の向上"},
+    {"t": 278, "label": "生物兵器の懸念と上院証言の経緯"},
+    {"t": 369, "label": "「技術的楽観と適切な恐れ」という姿勢"}
+  ],
+  "kind": "talk",
+  "topics": ["safety", "society"],
+  "audience": "Anthropicの安全性への姿勢や社風を知りたい人",
+  "rating": 2,
+  "rating_reason": "創業者の講話という一次情報だが抜粋中心で、新しい事実は限られる。",
+  "entities": ["Anthropic", "Jack Clark", "Alex Albert", "Dario Amodei", "Mythos", "situational awareness", "Inside Anthropic"],
+  "basis": "transcript"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "BFF6z6n0skU",
+  "title_ja": "AI の悪用防止を巡る専門家パネル：AI Safety Can't Wait",
+  "tldr": "Microsoft のイベントで元 CIA 副長官らが、金融規制の教訓を AI の悪用防止にどう生かすかを議論したパネル。",
+  "summary": "Brad Smith の講演に続くパネルで、字幕は無い。概要欄によると司会は Semafor の Ashley Gold、登壇者は元 CIA 副長官 David Cohen、Wharton 教授 Christina Skinner、Frontier Model Forum の Chris Meserole。金融規制の教訓を AI の悪用防止に生かす方法や、産業界と政府の役割を論じたという。",
+  "points": [
+    "顧客確認（know-your-customer）規則など金融規制の教訓を AI の悪用防止に応用できるかが論点とされる。",
+    "産業界と政府それぞれの役割と、国内外で共通の標準を持つ重要性が取り上げられたという。",
+    "登壇者は David Cohen、Christina Skinner、Chris Meserole の3人で、司会は Ashley Gold。"
+  ],
+  "moments": [],
+  "kind": "talk",
+  "topics": [
+    "safety"
+  ],
+  "audience": "AI の悪用対策と規制設計に関心がある政策担当者",
+  "rating": 1,
+  "rating_reason": "字幕が無く、各登壇者の具体的な発言内容を確認できないため。",
+  "entities": [
+    "David Cohen",
+    "Christina Skinner",
+    "Chris Meserole",
+    "Ashley Gold",
+    "Frontier Model Forum",
+    "Microsoft",
+    "KYC"
+  ],
+  "basis": "description"
+}

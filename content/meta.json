@@ -524,6 +524,19 @@
 },
 "views": 47697
 },
+"0WppbTW8nb4": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 75,
+"published": "2026-12-11",
+"title": "GPT-6.3 Astra can perceive motion and sound directly.",
+"track": {
+"chars": 32,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 105437
+},
 "0XLGisanEAs": {
 "channel": "OpenAI",
 "chapters": [],
@@ -760,6 +773,80 @@
 "lang": "en-orig"
 },
 "views": 10137
+},
+"1MwdP7SNazg": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction"
+],
+[
+66,
+"Recap: the bank and today’s question"
+],
+[
+116,
+"Five steps in this episode"
+],
+[
+186,
+"Can the agent just close the alerts?"
+],
+[
+243,
+"Where we left the bank"
+],
+[
+320,
+"Define the boundary in four levels"
+],
+[
+385,
+"What exactly is the decision?"
+],
+[
+458,
+"Weighing speed against accountability"
+],
+[
+534,
+"Five tests for a defensible boundary"
+],
+[
+612,
+"Three anti-patterns to avoid"
+],
+[
+675,
+"Exit artifact: the decision boundary record"
+],
+[
+765,
+"Turn the boundary into acceptance tests"
+],
+[
+826,
+"How the decision feeds every later gate"
+],
+[
+870,
+"Three things to remember"
+],
+[
+918,
+"Up next: who owns the agent when it goes wrong?"
+]
+],
+"duration": 978,
+"published": "2026-12-10",
+"title": "Path to Production for Agents: Defining the Decision Boundary",
+"track": {
+"chars": 12914,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2000
 },
 "1NQwfImTseU": {
 "channel": "Dwarkesh Patel",
@@ -1036,6 +1123,19 @@
 "lang": "en-orig"
 },
 "views": 9779
+},
+"2JThQ9PPw7s": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 207,
+"published": "2026-12-10",
+"title": "Getting started with ChatGPT Space",
+"track": {
+"chars": 4348,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 52649
 },
 "2MJDdzSXL74": {
 "channel": "Anthropic",
@@ -2613,6 +2713,15 @@
 },
 "views": 323630
 },
+"6sewricHfnE": {
+"channel": "Microsoft",
+"chapters": [],
+"duration": 1668,
+"published": "2026-12-11",
+"title": "Why AI safety needs to happen now | Microsoft Vice Chair and President Brad Smith",
+"track": null,
+"views": 13593
+},
 "6wNqpZdHE_s": {
 "channel": "OpenAI",
 "chapters": [],
@@ -3544,6 +3653,36 @@
 },
 "views": 6350
 },
+"AMhMZsPBm-g": {
+"channel": "The Economist",
+"chapters": [
+[
+0,
+"AI risks and impacts"
+],
+[
+1820,
+"Control and governance"
+],
+[
+2301,
+"Power and responsibility"
+],
+[
+3230,
+"The future of innovation"
+]
+],
+"duration": 4072,
+"published": "2026-12-10",
+"title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist",
+"track": {
+"chars": 56737,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 783359
+},
 "AMxLLFeUyRM": {
 "channel": "Microsoft Developer",
 "chapters": [
@@ -3873,6 +4012,15 @@
 "lang": "en-orig"
 },
 "views": 95522
+},
+"BFF6z6n0skU": {
+"channel": "Microsoft",
+"chapters": [],
+"duration": 1752,
+"published": "2026-12-11",
+"title": "Expert panel on preventing AI misuse | AI Safety Can't Wait",
+"track": null,
+"views": 5493
 },
 "BOTAeAU5ExQ": {
 "channel": "OpenAI",
@@ -4510,6 +4658,19 @@
 },
 "views": 341388
 },
+"DGDYHz6j2-8": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 151,
+"published": "2026-12-11",
+"title": "Audio and Video Understanding in GPT-6.3 Astra",
+"track": {
+"chars": 2277,
+"kind": "manual",
+"lang": "en"
+},
+"views": 160790
+},
 "DLV3XRdJAog": {
 "channel": "OpenAI",
 "chapters": [],
@@ -4677,6 +4838,19 @@
 "lang": "en"
 },
 "views": 183643
+},
+"DqJv5m-Tr6s": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 129,
+"published": "2026-12-11",
+"title": "Introducing GPT-6.3 Astra",
+"track": {
+"chars": 1444,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 1451468
 },
 "E-AO0-1Ig74": {
 "channel": "Microsoft Developer",
@@ -9494,6 +9668,19 @@
 },
 "views": 14150
 },
+"RgXOg5SzkWM": {
+"channel": "Anthropic",
+"chapters": [],
+"duration": 525,
+"published": "2026-12-11",
+"title": "Welcome to Anthropic",
+"track": {
+"chars": 7964,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 54558
+},
 "Rk4VyQxDq5s": {
 "channel": "OpenAI",
 "chapters": [],
@@ -9592,6 +9779,36 @@
 "lang": "en-orig"
 },
 "views": 8546
+},
+"SWKQIBD2AQc": {
+"channel": "The Economist",
+"chapters": [
+[
+0,
+"Who is responsible for autonomous weapons?"
+],
+[
+131,
+"When automated weaponry goes wrong"
+],
+[
+279,
+"What the power shift in Washington means for Anduril"
+],
+[
+392,
+"The risk of assassination for defence bosses"
+]
+],
+"duration": 524,
+"published": "2026-12-11",
+"title": "Anduril CEO: Who's responsible when AI weapons kill?",
+"track": {
+"chars": 8504,
+"kind": "manual",
+"lang": "en"
+},
+"views": 23761
 },
 "SXCfs7mitPo": {
 "channel": "OpenAI",
@@ -10081,6 +10298,19 @@
 "lang": "en"
 },
 "views": 125305
+},
+"UbFxwXOqi9Y": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 2383,
+"published": "2026-12-11",
+"title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+"track": {
+"chars": 37050,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 8625
 },
 "Uh98_aGhAuY": {
 "channel": "Anthropic",
@@ -12222,6 +12452,19 @@
 },
 "views": 14410
 },
+"aR-FiR0kMeQ": {
+"channel": "NVIDIA",
+"chapters": [],
+"duration": 2468,
+"published": "2026-12-10",
+"title": "Turn Forecasts Into Action: SI for Disaster Readiness",
+"track": {
+"chars": 41375,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 7760
+},
 "aSY_vFFmkW0": {
 "channel": "Google DeepMind",
 "chapters": [
@@ -12615,6 +12858,19 @@
 "lang": "en-orig"
 },
 "views": 27417
+},
+"bh7FcWQdr7A": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 137,
+"published": "2026-12-11",
+"title": "Breaking world records with ChatGPT",
+"track": {
+"chars": 2014,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 29749
 },
 "bl2eGejkbaU": {
 "channel": "OpenAI",
@@ -13345,6 +13601,19 @@
 },
 "views": 20959
 },
+"eog15BLdmh4": {
+"channel": "Anthropic",
+"chapters": [],
+"duration": 2165,
+"published": "2026-12-11",
+"title": "What could AI help us discover?",
+"track": {
+"chars": 34186,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 32124
+},
 "eojywvxqoLc": {
 "channel": "Y Combinator",
 "chapters": [
@@ -13573,6 +13842,76 @@
 },
 "views": 266177
 },
+"ffIzLfEg2zQ": {
+"channel": "Microsoft Developer",
+"chapters": [
+[
+0,
+"Introduction"
+],
+[
+77,
+"What challenges do you face with agents in production?"
+],
+[
+96,
+"Why this series: from features to stakeholder questions"
+],
+[
+150,
+"Meet the customer: a multi-jurisdiction bank"
+],
+[
+224,
+"The business challenge: alert overload and a prototype"
+],
+[
+285,
+"Where do organizations get stuck?"
+],
+[
+320,
+"The proposed solution: a multi-agent workflow"
+],
+[
+366,
+"Who does what in the workflow?"
+],
+[
+445,
+"The agent recommends, the analyst decides"
+],
+[
+472,
+"Why financial crime operations?"
+],
+[
+505,
+"Business need, ROI, and KPIs"
+],
+[
+640,
+"Meet the stakeholders"
+],
+[
+704,
+"Why tune in: six pillars, one checklist"
+],
+[
+773,
+"Up next: can the agent just close the alerts?"
+]
+],
+"duration": 823,
+"published": "2026-12-08",
+"title": "Path to Production for Agents: Introduction to the Customer Scenario",
+"track": {
+"chars": 10840,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 2114
+},
 "fo9WirRIaVs": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -13785,6 +14124,19 @@
 "lang": "en-orig"
 },
 "views": 11290
+},
+"hIdVlOdnvuE": {
+"channel": "Microsoft",
+"chapters": [],
+"duration": 112,
+"published": "2026-12-10",
+"title": "How AI is helping more people experience Swan Lake",
+"track": {
+"chars": 1688,
+"kind": "manual",
+"lang": "en"
+},
+"views": 6321
 },
 "hJOwOkLHRN0": {
 "channel": "OpenAI",
@@ -14002,6 +14354,19 @@
 "lang": "en-orig"
 },
 "views": 48253
+},
+"i-dwTuumiPA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 76,
+"published": "2026-12-11",
+"title": "GPT-6.3 Astra made this entire video",
+"track": {
+"chars": 18,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 505887
 },
 "i8IZfeuQypc": {
 "channel": "Microsoft",
@@ -14688,6 +15053,19 @@
 "lang": "en-orig"
 },
 "views": 803237
+},
+"jgPRijtENYI": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 26,
+"published": "2026-12-11",
+"title": "GPT-6.3 Astra at work",
+"track": {
+"chars": 15,
+"kind": "auto",
+"lang": "ja-orig"
+},
+"views": 161475
 },
 "jzmNh8lbSp8": {
 "channel": "OpenAI",
@@ -19137,6 +19515,19 @@
 },
 "views": 12380
 },
+"w8gtRpm40QA": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 40,
+"published": "2026-12-11",
+"title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+"track": {
+"chars": 588,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 40618
+},
 "wIE3-E9EN4g": {
 "channel": "Google DeepMind",
 "chapters": [],
@@ -19896,6 +20287,19 @@
 "lang": "en-orig"
 },
 "views": 24134
+},
+"yMjaeaVdmm8": {
+"channel": "OpenAI",
+"chapters": [],
+"duration": 60,
+"published": "2026-12-10",
+"title": "You & Dot",
+"track": {
+"chars": 752,
+"kind": "auto",
+"lang": "en-orig"
+},
+"views": 63833
 },
 "yRKScx-TLmg": {
 "channel": "Microsoft Developer",

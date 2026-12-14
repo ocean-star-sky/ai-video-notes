@@ -1,0 +1,30 @@
+{
+  "id": "yMjaeaVdmm8",
+  "title_ja": "あなたと Dot",
+  "tldr": "ChatGPT の「Dot」が仕事や生活の用事を次々に代行する場面を並べた、OpenAI の60秒の CM。",
+  "summary": "ChatGPT 内の「Dot」を紹介する OpenAI の60秒の CM。Dot が利用者に代わって用事をこなす短い場面が続く。海岸侵食の試験結果をプロジェクトのデータベースへ追加する、未払い請求書2件を見つけて催促を申し出る、レタスの仕入れ先に以前の価格で合意させる、アルバムのティザー2本を仕上げる、在庫が戻ったチャイルドシートの注文を尋ねる、撮影時刻の変更を伝える、メーリングリストを解除する、7時の二重予約を直す、といった例だ。最後に「Hi, I'm your Dot」と名乗る。概要欄によれば Plus、Pro、Business、Enterprise の利用者に提供中。機能の仕組みや操作方法の説明は無い。",
+  "points": [
+    "未払い請求書2件の催促、仕入れ先との価格交渉、二重予約の修正など、Dot が代行する場面を並べている。",
+    "ワインクラブ以外のメーリングリストをすべて解除したと Dot が報告する場面がある。",
+    "概要欄によれば ChatGPT の Plus、Pro、Business、Enterprise 利用者に提供されている。"
+  ],
+  "moments": [
+    {
+      "t": 2,
+      "label": "Dot が用事を代行する場面の連続が始まる"
+    }
+  ],
+  "kind": "promo",
+  "topics": [
+    "agents"
+  ],
+  "audience": "ChatGPT の Dot が何をするものか雰囲気を知りたい人",
+  "rating": 1,
+  "rating_reason": "場面を並べた60秒の CM で、機能の仕組みや使い方の説明が無いため。",
+  "entities": [
+    "Dot",
+    "ChatGPT",
+    "OpenAI"
+  ],
+  "basis": "transcript"
+}

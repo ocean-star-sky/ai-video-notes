@@ -1,0 +1,25 @@
+{
+  "id": "jgPRijtENYI",
+  "title_ja": "仕事で使う GPT-6.3 Astra",
+  "tldr": "GPT-6.3 Astra の業務での用途を紹介する26秒の OpenAI の PR 映像。概要欄にベンチマークの言及がある。",
+  "summary": "OpenAI による26秒の PR 映像で字幕は無い。概要欄は GPT-6.3 Astra を同社で最も強力なモデルと紹介し、3D モデルから技術図面を起こす例や、世界の出荷状況を追跡する対話型ダッシュボードを作る例を挙げる。Terminal-Bench 4.1 で競合モデルを上回り、タスクあたりのコストは最大91%低いとしている。",
+  "points": [
+    "用途の例として、3D モデルからの技術図面作成と、世界の出荷を追跡する対話型ダッシュボード構築が挙がる。",
+    "概要欄は Terminal-Bench 4.1 で競合を上回り、タスクあたり最大91%低コストだと主張する。"
+  ],
+  "moments": [],
+  "kind": "promo",
+  "topics": [
+    "models",
+    "business"
+  ],
+  "audience": "GPT-6.3 Astra の位置づけを一目で知りたい人",
+  "rating": 1,
+  "rating_reason": "26秒の PR 映像で字幕が無く、情報は概要欄の主張に限られるため。",
+  "entities": [
+    "GPT-6.3 Astra",
+    "OpenAI",
+    "Terminal-Bench 4.1"
+  ],
+  "basis": "description"
+}

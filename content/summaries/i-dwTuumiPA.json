@@ -1,0 +1,28 @@
+{
+  "id": "i-dwTuumiPA",
+  "title_ja": "GPT-6.3 Astra がこの動画をすべて作った",
+  "tldr": "GPT-6.3 Astra 自身が制作したとされる76秒の PR 映像。概要欄で提供先と利用枠の拡大が案内されている。",
+  "summary": "OpenAI による76秒の映像で字幕は無い。概要欄によると映像全体を GPT-6.3 Astra が制作した。コーディング、ビジュアルデザイン、専門業務で性能を伸ばし、共有済みの文脈を踏まえて協働できるとする。同日から ChatGPT Work と Codex で提供を始め、Plus・Pro・Business では同じプランで GPT-6.2 Astra の3倍の利用枠になるという。",
+  "points": [
+    "概要欄は、この映像全体を GPT-6.3 Astra が作ったと説明している。",
+    "ChatGPT Work と Codex で同日から順次提供されると案内している。",
+    "Plus・Pro・Business は同じプランのまま GPT-6.2 Astra 比で3倍の利用枠になるという。"
+  ],
+  "moments": [],
+  "kind": "promo",
+  "topics": [
+    "models",
+    "creative"
+  ],
+  "audience": "GPT-6.3 Astra の提供範囲と利用枠を知りたい人",
+  "rating": 1,
+  "rating_reason": "字幕の無い短い PR 映像で、得られる情報は概要欄の案内に限られるため。",
+  "entities": [
+    "GPT-6.3 Astra",
+    "OpenAI",
+    "ChatGPT Work",
+    "Codex",
+    "GPT-6.2 Astra"
+  ],
+  "basis": "description"
+}
